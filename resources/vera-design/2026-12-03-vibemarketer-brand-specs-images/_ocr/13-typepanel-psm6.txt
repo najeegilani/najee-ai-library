@@ -1,0 +1,14 @@
+TYPE SCALE EDITORIAL SERIF + FIGTREE
+l
+
+Display H1 ee
+
+-@.03em
+Section Heading 26px / 600
+
+-@.@2em
+Interface Body - Figtree 15px / 400
+VOICE «+ 0123456789 1lpx / 500
+
++0.@6em
+UI PRIMITIVES RADIUS & CONTROLS

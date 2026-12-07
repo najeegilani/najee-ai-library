@@ -1,0 +1,19 @@
+58px / 700
+
+-Q@.@4em
+
+26px / 600
+
+-@.@3em
+
+15px / 400
+
+1.50 lh
+
+llpx / 500
+
++@.@6em
+
+RADIUS & CONTROLS
+
+Soft

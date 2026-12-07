@@ -1,0 +1,19 @@
+68px / 500
+
+-@.@2em
+
+28px / 500
+
+-@.@2em
+
+16px / 400
+
+1.55 lh
+
+lipx / 500
+
++Q.@6em
+
+RADIUS & CONTROLS
+
+Paper

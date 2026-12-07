@@ -1,0 +1,11 @@
+TYPE SCALE ROUNDED GROTESK + INTER
+isplay H
+Display HI] =
+-@.04em
+Section Heading 28px / 600
+-@.02em
+Data UI - Inter 15px / 400
+1.50 lh
+ENRICH - 0123456789 llpx / 500
++0.@6em
+UT PRIMITIVES RADIUS & CONTROLS

@@ -1,0 +1,17 @@
+TYPE SCALE TWK LAUSANNE + MONO
+e
+
+-Q.04em
+
+Two-tone Heading 28px / 400
+
+60% Ink
+
+Ledger Body - Lausanne 15px / 400
+
+$4,820.00 - TABULAR 12px / 500
+
+Tnum
+
+UI PRIMITIVES RADIUS & CONTROLS
+, pf S

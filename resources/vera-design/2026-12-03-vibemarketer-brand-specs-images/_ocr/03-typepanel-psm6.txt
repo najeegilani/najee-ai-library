@@ -1,0 +1,17 @@
+TYPE SCALE IBM PLEX SANS + MONO
+ispl
+
+Display H1 Sine Pi
+-0.03em
+
+Section Heading 26px / 700
+-0.02em
+
+Docs Body - IBM Plex 15px / 400
+1255: ih
+
+CLI - 0123456789 12px / 500
+Code
+
+UI PRIMITIVES RADIUS & CONTROLS
+[nay]

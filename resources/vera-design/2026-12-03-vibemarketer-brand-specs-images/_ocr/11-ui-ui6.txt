@@ -1,0 +1,2 @@
+4px 8px 12px 999px
+Weight 400 | 8% Yellow Rule Two-Tone Type

@@ -1,0 +1,13 @@
+TYPE SCALE ACID GROTESK + INTER
+a a
+
+Section Heading 2epx / 700
+
+-@.03em
+Interface Body : Inter 15px / 500
+META + 0123456789 llpx / 500
+
++@.@8em
+UI PRIMITIVES RADIUS & CONTROLS
+
+Primary Secondary Outline
