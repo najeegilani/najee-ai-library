@@ -1,0 +1,2071 @@
+{
+  "posts": {
+    "2125292701021290649": {
+      "author_id": "1934002382779875328",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:17:20.000Z",
+      "edit_history_tweet_ids": [
+        "2125292701021290649"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125292701021290649",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI honestly picking who to email was always the hard part. ranking leads before sending makes a lot of sense",
+      "url": "https://x.com/0xrinx/status/2125292701021290649"
+    },
+    "2125292452638527841": {
+      "author_id": "43298358",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:16:21.000Z",
+      "edit_history_tweet_ids": [
+        "2125292452638527841"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125292452638527841",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI That's some impressive intelligence which will help both save money AND get actual replies.",
+      "url": "https://x.com/AlxTurovski/status/2125292452638527841"
+    },
+    "2125292119573381475": {
+      "author_id": "2044824830021623808",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:15:01.000Z",
+      "edit_history_tweet_ids": [
+        "2125292119573381475"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125292119573381475",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI problem solution on this one is outstanding. i guess, everyone chases the leads but no one really qualifies them. this is definitely a game-changer",
+      "url": "https://x.com/unfairintern/status/2125292119573381475"
+    },
+    "2125291774889337125": {
+      "author_id": "1826956083866284032",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:13:39.000Z",
+      "edit_history_tweet_ids": [
+        "2125291774889337125"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125291774889337125",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI damn, 2.2x more replies is a big jump for cold outreach",
+      "url": "https://x.com/CodeByNZ/status/2125291774889337125"
+    },
+    "2125291446018429361": {
+      "author_id": "8522512",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:12:21.000Z",
+      "edit_history_tweet_ids": [
+        "2125291446018429361"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125291446018429361",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI if i give PULSE-1 the same 1,000 leads and change only what i'm selling, how many people stay in the top 200?",
+      "url": "https://x.com/vladzima/status/2125291446018429361"
+    },
+    "2125291433909420442": {
+      "author_id": "1544211562126344192",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:12:18.000Z",
+      "edit_history_tweet_ids": [
+        "2125291433909420442"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125291433909420442",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI can't wait to test it out. we're in perpetual state of finding better leads",
+      "url": "https://x.com/unfairdotso/status/2125291433909420442"
+    },
+    "2125291321812271317": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:11:51.000Z",
+      "edit_history_tweet_ids": [
+        "2125291321812271317"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "26743780",
+            "start": 0,
+            "username": "iamlukethedev"
+          }
+        ]
+      },
+      "id": "2125291321812271317",
+      "in_reply_to_user_id": "26743780",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288786808766848",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iamlukethedev let's gooo! keep us posted 🙌",
+      "url": "https://x.com/InstantlyAI/status/2125291321812271317"
+    },
+    "2125291306096189806": {
+      "author_id": "3014388155",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:11:48.000Z",
+      "edit_history_tweet_ids": [
+        "2125291306096189806"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125291306096189806",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI gtm for free sounds like brrrrr",
+      "url": "https://x.com/antinertia/status/2125291306096189806"
+    },
+    "2125291137229361582": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:11:07.000Z",
+      "edit_history_tweet_ids": [
+        "2125291137229361582"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1891125676368900096",
+            "start": 0,
+            "username": "aaayandev"
+          }
+        ]
+      },
+      "id": "2125291137229361582",
+      "in_reply_to_user_id": "1891125676368900096",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125289255413157999",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@aaayandev you could say we've learned a thing or two from billions of sales interactions 😎",
+      "url": "https://x.com/InstantlyAI/status/2125291137229361582"
+    },
+    "2125290976809832753": {
+      "author_id": "1840280870101626881",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:10:29.000Z",
+      "edit_history_tweet_ids": [
+        "2125290976809832753"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125290976809832753",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI lets fucking go",
+      "url": "https://x.com/RosoAI/status/2125290976809832753"
+    },
+    "2125290905783677381": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:10:12.000Z",
+      "edit_history_tweet_ids": [
+        "2125290905783677381"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1971121582652248064",
+            "start": 0,
+            "username": "mathieuhq"
+          }
+        ]
+      },
+      "id": "2125290905783677381",
+      "in_reply_to_user_id": "1971121582652248064",
+      "lang": "qme",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125289261888921600",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mathieuhq 🚀🚀🚀",
+      "url": "https://x.com/InstantlyAI/status/2125290905783677381"
+    },
+    "2125290871897932061": {
+      "author_id": "1634798590613938179",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:10:04.000Z",
+      "edit_history_tweet_ids": [
+        "2125290871897932061"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/DtKgBXJMJn",
+            "end": 57,
+            "expanded_url": "https://x.com/shub0414/status/2125290871897932061/photo/1",
+            "media_key": "16_2125290861361790976",
+            "start": 34,
+            "url": "https://t.co/DtKgBXJMJn"
+          }
+        ]
+      },
+      "id": "2125290871897932061",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI Otw to claim my spot https://t.co/DtKgBXJMJn",
+      "url": "https://x.com/shub0414/status/2125290871897932061"
+    },
+    "2125290842718109982": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:09:57.000Z",
+      "edit_history_tweet_ids": [
+        "2125290842718109982"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2940321003",
+            "start": 0,
+            "username": "shiri_shh"
+          }
+        ]
+      },
+      "id": "2125290842718109982",
+      "in_reply_to_user_id": "2940321003",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125290192072560681",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@shiri_shh keep us posted on your experience 👌",
+      "url": "https://x.com/InstantlyAI/status/2125290842718109982"
+    },
+    "2125290750816502270": {
+      "author_id": "1518878154005237760",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:09:35.000Z",
+      "edit_history_tweet_ids": [
+        "2125290750816502270"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125290750816502270",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI free till Dec 1, what's the catch? 🤑",
+      "url": "https://x.com/khtx1505/status/2125290750816502270"
+    },
+    "2125290396175516147": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:08:11.000Z",
+      "edit_history_tweet_ids": [
+        "2125290396175516147"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2048765416558735360",
+            "start": 0,
+            "username": "NovaXCode"
+          }
+        ]
+      },
+      "id": "2125290396175516147",
+      "in_reply_to_user_id": "2048765416558735360",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125289562645868945",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@NovaXCode always!",
+      "url": "https://x.com/InstantlyAI/status/2125290396175516147"
+    },
+    "2125290283440996474": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:07:44.000Z",
+      "edit_history_tweet_ids": [
+        "2125290283440996474"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1696542879735222272",
+            "start": 0,
+            "username": "aymanemsi"
+          }
+        ]
+      },
+      "id": "2125290283440996474",
+      "in_reply_to_user_id": "1696542879735222272",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125289762873372857",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@aymanemsi that's exactly why we built it 🫡",
+      "url": "https://x.com/InstantlyAI/status/2125290283440996474"
+    },
+    "2125290192072560681": {
+      "author_id": "2940321003",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:07:22.000Z",
+      "edit_history_tweet_ids": [
+        "2125290192072560681"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125290192072560681",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 29,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI free till dec 1 so yeah im trying it this week",
+      "url": "https://x.com/shiri_shh/status/2125290192072560681"
+    },
+    "2125290162443682247": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:07:15.000Z",
+      "edit_history_tweet_ids": [
+        "2125290162443682247"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1496737000384344069",
+            "start": 0,
+            "username": "Denche2005"
+          }
+        ]
+      },
+      "id": "2125290162443682247",
+      "in_reply_to_user_id": "1496737000384344069",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125289694254784994",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Denche2005 let us know how it goes! 🙌",
+      "url": "https://x.com/InstantlyAI/status/2125290162443682247"
+    },
+    "2125289992255938755": {
+      "author_id": "1935015267693985792",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:06:34.000Z",
+      "edit_history_tweet_ids": [
+        "2125289992255938755"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289992255938755",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI This is an interesting move. Better lead targeting can make a huge difference in outbound. Excited to see how PULSE-1 performs!",
+      "url": "https://x.com/droidbuilds/status/2125289992255938755"
+    },
+    "2125289762873372857": {
+      "author_id": "1696542879735222272",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:05:40.000Z",
+      "edit_history_tweet_ids": [
+        "2125289762873372857"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289762873372857",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI GTM people need this",
+      "url": "https://x.com/aymanemsi/status/2125289762873372857"
+    },
+    "2125289694254784994": {
+      "author_id": "1496737000384344069",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:05:23.000Z",
+      "edit_history_tweet_ids": [
+        "2125289694254784994"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289694254784994",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 26,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI I will be trying this out for my cold outreach!",
+      "url": "https://x.com/Denche2005/status/2125289694254784994"
+    },
+    "2125289562645868945": {
+      "author_id": "2048765416558735360",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:04:52.000Z",
+      "edit_history_tweet_ids": [
+        "2125289562645868945"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289562645868945",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 33,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI Better targeting &gt; better cold email copy.",
+      "url": "https://x.com/NovaXCode/status/2125289562645868945"
+    },
+    "2125289261888921600": {
+      "author_id": "1971121582652248064",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:03:40.000Z",
+      "edit_history_tweet_ids": [
+        "2125289261888921600"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289261888921600",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 41,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI it’s fucking free so let’s go !",
+      "url": "https://x.com/mathieuhq/status/2125289261888921600"
+    },
+    "2125289255413157999": {
+      "author_id": "1891125676368900096",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:03:39.000Z",
+      "edit_history_tweet_ids": [
+        "2125289255413157999"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125289255413157999",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 28,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI proprietary model is pretty cool for knowing the best leads, ig you guys got loads of interesting data haha",
+      "url": "https://x.com/aaayandev/status/2125289255413157999"
+    },
+    "2125288786808766848": {
+      "author_id": "26743780",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:01:47.000Z",
+      "edit_history_tweet_ids": [
+        "2125288786808766848"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125288786808766848",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 53,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125288554951520645",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@InstantlyAI Free until December 1 is a no brainer. Running my next campaign through this.",
+      "url": "https://x.com/iamlukethedev/status/2125288786808766848"
+    },
+    "2125288554951520645": {
+      "author_id": "1507766880483753984",
+      "conversation_id": "2125288554951520645",
+      "created_at": "2026-11-24T18:00:52.000Z",
+      "edit_history_tweet_ids": [
+        "2125288554951520645"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PULSE-1 is Instantly’s AI model that scores and ranks leads by reply likelihood, so AI Sales Agent contacts top prospects first. 2.2× more positive replies.",
+            "display_url": "refer.instantly.ai/PULSE-1",
+            "end": 235,
+            "expanded_url": "https://refer.instantly.ai/PULSE-1",
+            "images": [
+              {
+                "height": 1728,
+                "url": "https://pbs.twimg.com/news_img/2125288562656440321/B22aeNkn?format=jpg&name=orig",
+                "width": 3072
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2125288562656440321/B22aeNkn?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 212,
+            "status": 200,
+            "title": "PULSE-1: AI Lead Scoring Model for Sales | Instantly",
+            "unwound_url": "https://instantly.ai/pulse-1?utm_campaign=nov24-launch&utm_content=x-launch-post&utm_id=xfenosuzvkjbW9&utm_medium=organic-social&utm_source=instantly-x&pscd=refer.instantly.ai&ps_partner_key=YjYyYzFjZjE1ZTI1&ps_xid=xfenosuzvkjbW9&gsxid=xfenosuzvkjbW9&gspk=YjYyYzFjZjE1ZTI1",
+            "url": "https://t.co/tduxSqaAqL"
+          },
+          {
+            "display_url": "pic.x.com/CszAOHU1iJ",
+            "end": 259,
+            "expanded_url": "https://x.com/InstantlyAI/status/2125288554951520645/video/1",
+            "media_key": "13_2125288434914766848",
+            "start": 236,
+            "url": "https://t.co/CszAOHU1iJ"
+          }
+        ]
+      },
+      "id": "2125288554951520645",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 19,
+        "impression_count": 1121,
+        "like_count": 28,
+        "quote_count": 15,
+        "reply_count": 18,
+        "retweet_count": 3
+      },
+      "text": "PULSE-1 is here! 💥\n\nOur proprietary AI Sales model trained on billions of GTM data which gets you up to 2.2x more positive replies.\n\nOnly available in Instantly and now free to try until December 1. Try it here: https://t.co/tduxSqaAqL https://t.co/CszAOHU1iJ"
+    },
+    "2125292370434363446": {
+      "author_id": "2044824830021623808",
+      "conversation_id": "2125292370434363446",
+      "created_at": "2026-11-24T18:16:01.000Z",
+      "edit_history_post_ids": [
+        "2125292370434363446"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 200,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 177,
+            "url": "https://t.co/JLpiD2U7AM"
+          }
+        ]
+      },
+      "id": "2125292370434363446",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "absolutely magnificient and underrated feature. in your gtm strategy you always thrive for leads but rarely qualify them. this model does it.\n\ni'll repeat myself. magnificient. https://t.co/JLpiD2U7AM",
+      "url": "https://x.com/unfairintern/status/2125292370434363446"
+    },
+    "2125292253165846579": {
+      "author_id": "1840280870101626881",
+      "conversation_id": "2125292253165846579",
+      "created_at": "2026-11-24T18:15:33.000Z",
+      "edit_history_post_ids": [
+        "2125292253165846579"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 302,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 279,
+            "url": "https://t.co/VscFzQIZiT"
+          }
+        ]
+      },
+      "id": "2125292253165846579",
+      "lang": "fr",
+      "note_post": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "refer.instantly.ai/PULSE-1",
+              "end": 890,
+              "expanded_url": "http://refer.instantly.ai/PULSE-1",
+              "start": 867,
+              "url": "https://t.co/rjRTkilSq1"
+            }
+          ]
+        },
+        "text": "Bon les gars, tout le monde essaie d'écrire des meilleurs mails de prospection avec l'IA, alors que le vrai levier c'est peut-être juste de choisir les bonnes personnes à qui écrire vous voyez ?\n\nC'est ce que fait PULSE-1, le nouveau modèle d'Instantly : avant même d'envoyer ta campagne, il note chacun de tes leads et te dit lesquels ont le plus de chances de te répondre positivement\n\nCe qui est pas mal c'est que dans leur test à l'aveugle, sur les mêmes campagnes et sans changer un seul mot des mails, il a fait mieux que Fable 5.1 et GPT-6-Astra, avec jusqu'à 2,2x plus de réponses positives qu'une liste pas triée\n\nFranchement ça confirme ce que je pense depuis un moment, un modèle entraîné sur un seul job avec des données que personne d'autre a, ça peut battre les gros modèles généralistes et c'est logique\n\nC'est gratuit à tester jusqu'au 1er décembre 👇\nhttps://t.co/rjRTkilSq1"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Bon les gars, tout le monde essaie d'écrire des meilleurs mails de prospection avec l'IA, alors que le vrai levier c'est peut-être juste de choisir les bonnes personnes à qui écrire vous voyez ?\n\nC'est ce que fait PULSE-1, le nouveau modèle d'Instantly : avant même d'envoyer ta https://t.co/VscFzQIZiT",
+      "url": "https://x.com/RosoAI/status/2125292253165846579"
+    },
+    "2125292104461275165": {
+      "author_id": "3430217871",
+      "conversation_id": "2125292104461275165",
+      "created_at": "2026-11-24T18:14:58.000Z",
+      "edit_history_post_ids": [
+        "2125292104461275165"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21252…",
+            "end": 300,
+            "expanded_url": "https://twitter.com/i/status/2125288554951520645",
+            "start": 277,
+            "url": "https://t.co/GHj0i8hZsh"
+          }
+        ]
+      },
+      "id": "2125292104461275165",
+      "lang": "en",
+      "note_post": {
+        "text": "Most outbound advice is about writing better emails.\n\nInstantly's new PULSE-1 doesn't change a single word of the copy. It ranks the leads first, and in Instantly's blind test its top picks got 2.2x more positive replies than an unranked list.\n\nSame emails. Better recipients.\n\nWould you rather perfect the email or pick the right person?"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Most outbound advice is about writing better emails.\n\nInstantly's new PULSE-1 doesn't change a single word of the copy. It ranks the leads first, and in Instantly's blind test its top picks got 2.2x more positive replies than an unranked list.\n\nSame emails. Better recipients. https://t.co/GHj0i8hZsh",
+      "url": "https://x.com/master_jpma/status/2125292104461275165"
+    },
+    "2125291725144870960": {
+      "author_id": "2030003122391937024",
+      "conversation_id": "2125291725144870960",
+      "created_at": "2026-11-24T18:13:27.000Z",
+      "edit_history_post_ids": [
+        "2125291725144870960"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "8522512",
+            "start": 3,
+            "username": "vladzima"
+          },
+          {
+            "end": 29,
+            "id": "1507766880483753984",
+            "start": 17,
+            "username": "InstantlyAI"
+          }
+        ]
+      },
+      "id": "2125291725144870960",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2125289783077552537",
+          "type": "reposted"
+        }
+      ],
+      "text": "RT @vladzima: in @InstantlyAI's blind test, 4 models ranked leads from past cold email campaigns. the email did not change. PULSE-1's top 2…",
+      "url": "https://x.com/IamVolna/status/2125291725144870960"
+    },
+    "2125291332675809411": {
+      "author_id": "1544211562126344192",
+      "conversation_id": "2125291332675809411",
+      "created_at": "2026-11-24T18:11:54.000Z",
+      "edit_history_post_ids": [
+        "2125291332675809411"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/ETJcduAic5",
+            "end": 61,
+            "expanded_url": "https://x.com/unfairdotso/status/2125291332675809411/photo/1",
+            "media_key": "3_2125291282289319936",
+            "start": 38,
+            "url": "https://t.co/ETJcduAic5"
+          },
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 85,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 62,
+            "url": "https://t.co/HOuXHMXURd"
+          }
+        ]
+      },
+      "id": "2125291332675809411",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "my newest advent calendar is now open https://t.co/ETJcduAic5 https://t.co/HOuXHMXURd",
+      "url": "https://x.com/unfairdotso/status/2125291332675809411"
+    },
+    "2125291134528442521": {
+      "author_id": "3014388155",
+      "conversation_id": "2125291134528442521",
+      "created_at": "2026-11-24T18:11:07.000Z",
+      "edit_history_post_ids": [
+        "2125291134528442521"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/instantlyai/st…",
+            "end": 303,
+            "expanded_url": "https://twitter.com/instantlyai/status/2125288554951520645",
+            "start": 280,
+            "url": "https://t.co/xjqmB2ZVUL"
+          }
+        ]
+      },
+      "id": "2125291134528442521",
+      "lang": "en",
+      "note_post": {
+        "text": "Cold email isn’t a copywriting problem anymore. It’s a targeting problem.\n\nInstantly just trained an AI model on billions of sales interactions to predict who’s most likely to reply positively.\n\nThe result? 2.2x more positive replies without changing a single word of the emails.\n\nTheir new model, PULSE-1, even outperformed GPT-6-Astra and other leading AI models in their benchmark.\n\nSame emails. Same sending volume. Better leads.\n\nThe next big unlock in outbound won’t be sending more emails. \nIt’ll be knowing exactly who to send them to."
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 119,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Cold email isn’t a copywriting problem anymore. It’s a targeting problem.\n\nInstantly just trained an AI model on billions of sales interactions to predict who’s most likely to reply positively.\n\nThe result? 2.2x more positive replies without changing a single word of the emails. https://t.co/xjqmB2ZVUL",
+      "url": "https://x.com/antinertia/status/2125291134528442521"
+    },
+    "2125290786183090595": {
+      "author_id": "2001862524581593088",
+      "conversation_id": "2125290786183090595",
+      "created_at": "2026-11-24T18:09:44.000Z",
+      "edit_history_post_ids": [
+        "2125290786183090595"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2048765416558735360",
+            "start": 3,
+            "username": "NovaXCode"
+          }
+        ]
+      },
+      "id": "2125290786183090595",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2125289276976062785",
+          "type": "reposted"
+        }
+      ],
+      "text": "RT @NovaXCode: 99% of AI sales tools just write more cold emails.\n\n​PULSE-1 scores leads before sending and pulled 2.2x more positive repli…",
+      "url": "https://x.com/Jerry_codes/status/2125290786183090595"
+    },
+    "2125290598793941069": {
+      "author_id": "1826956083866284032",
+      "conversation_id": "2125290598793941069",
+      "created_at": "2026-11-24T18:08:59.000Z",
+      "edit_history_post_ids": [
+        "2125290598793941069"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1507766880483753984",
+            "start": 0,
+            "username": "InstantlyAI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/instantlyai/st…",
+            "end": 207,
+            "expanded_url": "https://twitter.com/instantlyai/status/2125288554951520645",
+            "start": 184,
+            "url": "https://t.co/tYqfJ5zfgE"
+          }
+        ]
+      },
+      "id": "2125290598793941069",
+      "in_reply_to_user_id": "1507766880483753984",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 164,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 3,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "@InstantlyAI just beat Jev, Fable 5.1 and GPT-6-Astra with a narrow model trained on billions of their own sales interactions\n\nproprietary data is still one of the biggest moats in AI https://t.co/tYqfJ5zfgE",
+      "url": "https://x.com/CodeByNZ/status/2125290598793941069"
+    },
+    "2125290299346043298": {
+      "author_id": "2045627289992323072",
+      "conversation_id": "2125290299346043298",
+      "created_at": "2026-11-24T18:07:48.000Z",
+      "edit_history_post_ids": [
+        "2125290299346043298"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 201,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 178,
+            "url": "https://t.co/2yJQXMogrs"
+          }
+        ]
+      },
+      "id": "2125290299346043298",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 44,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 6,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Instantly says PULSE-1 picked leads that got more positive replies in its test on past campaigns, with the email copy held fixed. I'd like to see what those leads had in common. https://t.co/2yJQXMogrs",
+      "url": "https://x.com/KI_Vater/status/2125290299346043298"
+    },
+    "2125290205439811929": {
+      "author_id": "1935015267693985792",
+      "conversation_id": "2125290205439811929",
+      "created_at": "2026-11-24T18:07:25.000Z",
+      "edit_history_post_ids": [
+        "2125290205439811929"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 303,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 280,
+            "url": "https://t.co/uZpHLaaHxy"
+          }
+        ]
+      },
+      "id": "2125290205439811929",
+      "lang": "en",
+      "note_post": {
+        "text": "A specialized sales model trained on billions of real outreach interactions just beat GPT-6-Astra and Fable 5.1 in a blind test.\n\nInstead of generating more cold email copy, Instantly's PULSE-1 scores and ranks leads before a campaign even launches pulling 120.8 positive replies per 1,000 leads compared to 102.5 for GPT-6-Astra and 110.7 for Fable 5.1 using the exact same emails.\n\nNarrow models trained on deep proprietary data quietly outperforming giant general models is where applied AI gets really interesting."
+      },
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 212,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 14,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "A specialized sales model trained on billions of real outreach interactions just beat GPT-6-Astra and Fable 5.1 in a blind test.\n\nInstead of generating more cold email copy, Instantly's PULSE-1 scores and ranks leads before a campaign even launches pulling 120.8 positive replies https://t.co/uZpHLaaHxy",
+      "url": "https://x.com/droidbuilds/status/2125290205439811929"
+    },
+    "2125290197034402016": {
+      "author_id": "874626622988603392",
+      "conversation_id": "2125290197034402016",
+      "created_at": "2026-11-24T18:07:23.000Z",
+      "edit_history_post_ids": [
+        "2125290197034402016"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 105,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 82,
+            "url": "https://t.co/TBEw4r4tQu"
+          }
+        ]
+      },
+      "id": "2125290197034402016",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 87,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "2.2x more positive replies is a big claim, running an A/B test this week to check https://t.co/TBEw4r4tQu",
+      "url": "https://x.com/krinza/status/2125290197034402016"
+    },
+    "2125289996793905332": {
+      "author_id": "1496737000384344069",
+      "conversation_id": "2125289996793905332",
+      "created_at": "2026-11-24T18:06:35.000Z",
+      "edit_history_post_ids": [
+        "2125289996793905332"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 291,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 268,
+            "url": "https://t.co/y5yHrWwjN6"
+          }
+        ]
+      },
+      "id": "2125289996793905332",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 107,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "last night i asked \"how are ppl finding clients now?\" and got 200+ replies.\n\nmost answers: cold email, but it barely works anymore.\n\nInstantly's new model says the problem isn't the email. it's who you send it to.\n\nsame copy, better leads: 2.2x more positive replies. https://t.co/y5yHrWwjN6",
+      "url": "https://x.com/Denche2005/status/2125289996793905332"
+    },
+    "2125289820444647834": {
+      "author_id": "1934002382779875328",
+      "conversation_id": "2125289820444647834",
+      "created_at": "2026-11-24T18:05:53.000Z",
+      "edit_history_post_ids": [
+        "2125289820444647834"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 67,
+            "id": "1507766880483753984",
+            "start": 55,
+            "username": "InstantlyAI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 304,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 281,
+            "url": "https://t.co/2wav1eO9aP"
+          }
+        ]
+      },
+      "id": "2125289820444647834",
+      "lang": "en",
+      "note_post": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 67,
+              "id": "1507766880483753984",
+              "start": 55,
+              "username": "InstantlyAI"
+            }
+          ]
+        },
+        "text": "everyone's trying to write better cold emails with AI\n\n@InstantlyAI did the opposite. PULSE-1 doesn't touch the copy, it just ranks who to send to. result: 2.2x more positive replies\n\na model trained only on sales beating frontier models at this is the real story. narrow ai might be winning the focused jobs"
+      },
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 118,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 6,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "everyone's trying to write better cold emails with AI\n\n@InstantlyAI did the opposite. PULSE-1 doesn't touch the copy, it just ranks who to send to. result: 2.2x more positive replies\n\na model trained only on sales beating frontier models at this is the real story. narrow ai might https://t.co/2wav1eO9aP",
+      "url": "https://x.com/0xrinx/status/2125289820444647834"
+    },
+    "2125289783077552537": {
+      "author_id": "8522512",
+      "conversation_id": "2125289783077552537",
+      "created_at": "2026-11-24T18:05:44.000Z",
+      "edit_history_post_ids": [
+        "2125289783077552537"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1507766880483753984",
+            "start": 3,
+            "username": "InstantlyAI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/KUucTNBcs9",
+            "end": 274,
+            "expanded_url": "https://x.com/vladzima/status/2125289783077552537/photo/1",
+            "media_key": "3_2125289572598726657",
+            "start": 251,
+            "url": "https://t.co/KUucTNBcs9"
+          },
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 298,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 275,
+            "url": "https://t.co/wEVpBfrYgf"
+          }
+        ]
+      },
+      "id": "2125289783077552537",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 14,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "in @InstantlyAI's blind test, 4 models ranked leads from past cold email campaigns. the email did not change. PULSE-1's top 20% averaged 120.8 positive replies per 1,000 leads vs 102.5 for GPT-6-Astra.\n\nplease put me in the other 80% for SEO pitches. https://t.co/KUucTNBcs9 https://t.co/wEVpBfrYgf",
+      "url": "https://x.com/vladzima/status/2125289783077552537"
+    },
+    "2125289276976062785": {
+      "author_id": "2048765416558735360",
+      "conversation_id": "2125289276976062785",
+      "created_at": "2026-11-24T18:03:44.000Z",
+      "edit_history_post_ids": [
+        "2125289276976062785"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/InstantlyAI/st…",
+            "end": 217,
+            "expanded_url": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+            "start": 194,
+            "url": "https://t.co/TOKKqTf1Xa"
+          }
+        ]
+      },
+      "id": "2125289276976062785",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 156,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 3,
+        "repost_count": 1
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "99% of AI sales tools just write more cold emails.\n\n​PULSE-1 scores leads before sending and pulled 2.2x more positive replies without changing a single word.\n\n​Targeting beats copy every time. https://t.co/TOKKqTf1Xa",
+      "url": "https://x.com/NovaXCode/status/2125289276976062785"
+    },
+    "2125289131982872751": {
+      "author_id": "1971121582652248064",
+      "conversation_id": "2125289131982872751",
+      "created_at": "2026-11-24T18:03:09.000Z",
+      "edit_history_post_ids": [
+        "2125289131982872751"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/instantlyai/st…",
+            "end": 299,
+            "expanded_url": "https://twitter.com/instantlyai/status/2125288554951520645",
+            "start": 276,
+            "url": "https://t.co/3WnthbAzKh"
+          }
+        ]
+      },
+      "id": "2125289131982872751",
+      "lang": "fr",
+      "note_post": {
+        "text": "un modèle ia entraîné uniquement pour la vente vient de battre Jev, Fable 5.1 et GPT-6-Astra sur la prospection\n\nPULSE-1, chez Instantly, a un seul job : repérer quels leads ont le plus de chances de dire oui\n\nsur les mêmes campagnes, en aveugle, ses choix ont généré plus de réponses positives que ceux des trois gros modèles\n\nje pense que les modèles spécialisés sur un problème précis vont devenir de plus en plus compétitifs"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 82,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "un modèle ia entraîné uniquement pour la vente vient de battre Jev, Fable 5.1 et GPT-6-Astra sur la prospection\n\nPULSE-1, chez Instantly, a un seul job : repérer quels leads ont le plus de chances de dire oui\n\nsur les mêmes campagnes, en aveugle, ses choix ont généré plus de https://t.co/3WnthbAzKh",
+      "url": "https://x.com/mathieuhq/status/2125289131982872751"
+    },
+    "2125289015519990182": {
+      "author_id": "26743780",
+      "conversation_id": "2125289015519990182",
+      "created_at": "2026-11-24T18:02:41.000Z",
+      "edit_history_post_ids": [
+        "2125289015519990182"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/instantlyai/st…",
+            "end": 303,
+            "expanded_url": "https://twitter.com/instantlyai/status/2125288554951520645",
+            "start": 280,
+            "url": "https://t.co/EmEXSXaxpd"
+          }
+        ]
+      },
+      "id": "2125289015519990182",
+      "lang": "en",
+      "note_post": {
+        "text": "Most outbound advice is about the email. Subject lines, openers, personalization.\n\nPULSE-1 did not change a single word. It ranked the leads before the first send, and its top picks got 2.2x more positive replies than an unranked list.\n\nThe biggest lever in outbound might be who you contact, not what you write."
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 205,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_posts": [
+        {
+          "id": "2125288554951520645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Most outbound advice is about the email. Subject lines, openers, personalization.\n\nPULSE-1 did not change a single word. It ranked the leads before the first send, and its top picks got 2.2x more positive replies than an unranked list.\n\nThe biggest lever in outbound might be who https://t.co/EmEXSXaxpd",
+      "url": "https://x.com/iamlukethedev/status/2125289015519990182"
+    }
+  },
+  "users": {
+    "1934002382779875328": {
+      "description": "GSoC’26 @RocketChat | Engineer | 20",
+      "id": "1934002382779875328",
+      "name": "RinX 🪐",
+      "public_metrics": {
+        "followers_count": 4420,
+        "following_count": 707,
+        "like_count": 32234,
+        "listed_count": 20,
+        "media_count": 1872,
+        "post_count": 8385
+      },
+      "username": "0xrinx",
+      "verified": false
+    },
+    "1507766880483753984": {
+      "description": "Instantly connects you to 555M+ B2B leads, local businesses, creators and automates your outreach.\n\nPowering GTM for 700.000 businesses worldwide.",
+      "id": "1507766880483753984",
+      "name": "Instantly.ai",
+      "public_metrics": {
+        "followers_count": 3402,
+        "following_count": 393,
+        "like_count": 1618,
+        "listed_count": 29,
+        "media_count": 684,
+        "post_count": 2080
+      },
+      "username": "InstantlyAI",
+      "verified": true
+    },
+    "43298358": {
+      "description": "Dad of 1 and a longtime SaaS founder. One SaaS exit, one solo exit. Building with AI and sharing what I know about business, product, APIs & software.",
+      "id": "43298358",
+      "name": "Alex Turovski",
+      "public_metrics": {
+        "followers_count": 1408,
+        "following_count": 741,
+        "like_count": 24815,
+        "listed_count": 28,
+        "media_count": 610,
+        "tweet_count": 14218
+      },
+      "username": "AlxTurovski",
+      "verified": false
+    },
+    "2044824830021623808": {
+      "description": "Capture attention on X. Turn it into revenue.\n\nMain account - @unfairdotso",
+      "id": "2044824830021623808",
+      "name": "unfair.so intern",
+      "public_metrics": {
+        "followers_count": 529,
+        "following_count": 1051,
+        "like_count": 7648,
+        "listed_count": 1,
+        "media_count": 596,
+        "post_count": 4895
+      },
+      "username": "unfairintern",
+      "verified": false
+    },
+    "1826956083866284032": {
+      "description": "AI Insider / Tracking the race to AGI\nStartups • Agents • Open Source\nSharing what matters before it goes mainstream",
+      "id": "1826956083866284032",
+      "name": "NZ",
+      "public_metrics": {
+        "followers_count": 19052,
+        "following_count": 768,
+        "like_count": 64093,
+        "listed_count": 94,
+        "media_count": 4314,
+        "post_count": 19742
+      },
+      "username": "CodeByNZ",
+      "verified": false
+    },
+    "8522512": {
+      "description": "CTO and AI engineer. 20 years shipping; ex-@yandex, @Mapbox; founding engineer",
+      "id": "8522512",
+      "name": "VLAD ARBATOV ㊙️",
+      "public_metrics": {
+        "followers_count": 9527,
+        "following_count": 1670,
+        "like_count": 16412,
+        "listed_count": 171,
+        "media_count": 1200,
+        "post_count": 24734
+      },
+      "username": "vladzima",
+      "verified": false
+    },
+    "1544211562126344192": {
+      "description": "https://t.co/IK6K82zf3e. grow revenue the warm way.\n\nwarm your buyers up where they already talk. \nopen the conversation once they've noticed you.",
+      "id": "1544211562126344192",
+      "name": "unfair.so",
+      "public_metrics": {
+        "followers_count": 2516,
+        "following_count": 433,
+        "like_count": 2461,
+        "listed_count": 17,
+        "media_count": 122,
+        "post_count": 1344
+      },
+      "username": "unfairdotso",
+      "verified": false
+    },
+    "26743780": {
+      "description": "I'm a Hermes Builder\n\n- Hermes Bots Mobile App\n- Hermes Agora\n- Hermes Bible\n- Hermes 3D\n\nChristian • Dad • Life Lover\n\nhttps://t.co/htQ7bCae8A - https://t.co/jRAxxZ5GSt",
+      "id": "26743780",
+      "name": "Luke The Dev",
+      "public_metrics": {
+        "followers_count": 16775,
+        "following_count": 260,
+        "like_count": 26602,
+        "listed_count": 191,
+        "media_count": 907,
+        "post_count": 15470
+      },
+      "username": "iamlukethedev",
+      "verified": false
+    },
+    "3014388155": {
+      "description": "growth for AI startups ❖ curr. @polsia @heygen @withbeside @pixa @morphic @vibedotco & more ❖ worked with @twin_labs @arcads_ai @fabric_vc",
+      "id": "3014388155",
+      "name": "Jeddi",
+      "public_metrics": {
+        "followers_count": 21979,
+        "following_count": 8976,
+        "like_count": 47475,
+        "listed_count": 447,
+        "media_count": 1021,
+        "post_count": 15387
+      },
+      "username": "antinertia",
+      "verified": false
+    },
+    "1891125676368900096": {
+      "description": "~ Solving Inventory Stock Management | https://t.co/Dd9Uduf0cA | \n\n19 | i luv exquisite UI/UX & useful software ^^",
+      "id": "1891125676368900096",
+      "name": "Aayan",
+      "public_metrics": {
+        "followers_count": 1043,
+        "following_count": 899,
+        "like_count": 36831,
+        "listed_count": 3,
+        "media_count": 632,
+        "tweet_count": 3861
+      },
+      "username": "aaayandev",
+      "verified": false
+    },
+    "1840280870101626881": {
+      "description": "ShortCrew : L'app qui crée tes shorts à ta place : https://t.co/4Kxyq45l6f\n\nla commu Discord : https://t.co/vAY2OA1fkB",
+      "id": "1840280870101626881",
+      "name": "Roso",
+      "public_metrics": {
+        "followers_count": 4559,
+        "following_count": 700,
+        "like_count": 21593,
+        "listed_count": 28,
+        "media_count": 1459,
+        "post_count": 19471
+      },
+      "username": "RosoAI",
+      "verified": false
+    },
+    "1971121582652248064": {
+      "description": "software engineer",
+      "id": "1971121582652248064",
+      "name": "mathieu",
+      "public_metrics": {
+        "followers_count": 2796,
+        "following_count": 139,
+        "like_count": 20542,
+        "listed_count": 19,
+        "media_count": 354,
+        "post_count": 2818
+      },
+      "username": "mathieuhq",
+      "verified": false
+    },
+    "1634798590613938179": {
+      "description": "Tech | AI | sharing thoughts, trends and facts.\nFor collab: shubontwitter@gmail.com",
+      "id": "1634798590613938179",
+      "name": "Shub",
+      "public_metrics": {
+        "followers_count": 7936,
+        "following_count": 1736,
+        "like_count": 39577,
+        "listed_count": 64,
+        "media_count": 1498,
+        "tweet_count": 39890
+      },
+      "username": "shub0414",
+      "verified": false
+    },
+    "2940321003": {
+      "description": "Generalist | AI | Tech | Startups ▪︎ Locked in ▪︎ https://t.co/GbOQzTjV4D",
+      "id": "2940321003",
+      "name": "shirish",
+      "public_metrics": {
+        "followers_count": 47442,
+        "following_count": 1677,
+        "like_count": 28029,
+        "listed_count": 391,
+        "media_count": 1756,
+        "tweet_count": 9357
+      },
+      "username": "shiri_shh",
+      "verified": false
+    },
+    "1518878154005237760": {
+      "description": "👨‍💻 Computer Engineer 🇬🇧 \n🚀 Building Postmizo — AI that writes & schedules X posts in your voice. \n🛠️ Build more, scroll less.\n\n🍎 https://t.co/xluwtpZgez",
+      "id": "1518878154005237760",
+      "name": "Karthik",
+      "public_metrics": {
+        "followers_count": 30,
+        "following_count": 57,
+        "like_count": 3184,
+        "listed_count": 0,
+        "media_count": 3,
+        "tweet_count": 168
+      },
+      "username": "khtx1505",
+      "verified": false
+    },
+    "2048765416558735360": {
+      "description": "swe, i post the fun side of ai | DM for collab",
+      "id": "2048765416558735360",
+      "name": "Nova",
+      "public_metrics": {
+        "followers_count": 4290,
+        "following_count": 970,
+        "like_count": 52241,
+        "listed_count": 30,
+        "media_count": 1096,
+        "post_count": 16366
+      },
+      "username": "NovaXCode",
+      "verified": false
+    },
+    "1696542879735222272": {
+      "description": "Researching & building a public brain on ai agents, growth, and the papers I read",
+      "id": "1696542879735222272",
+      "name": "Aymane",
+      "public_metrics": {
+        "followers_count": 2491,
+        "following_count": 1036,
+        "like_count": 81863,
+        "listed_count": 26,
+        "media_count": 763,
+        "tweet_count": 26068
+      },
+      "username": "aymanemsi",
+      "verified": false
+    },
+    "1496737000384344069": {
+      "description": "🇺🇦 Living in 🇪🇸\n\nData Engineer | Building in public\n\n$7K earned from X\n\nGrow on X → https://t.co/Gxghhom8sF\n\n$10K MRR goal",
+      "id": "1496737000384344069",
+      "name": "Denys Cherednychenko",
+      "public_metrics": {
+        "followers_count": 6591,
+        "following_count": 2629,
+        "like_count": 26473,
+        "listed_count": 27,
+        "media_count": 123,
+        "post_count": 20485
+      },
+      "username": "Denche2005",
+      "verified": false
+    },
+    "1935015267693985792": {
+      "description": "Working on AI agents | LLMs | DevTools | GTM\nHelping brands in product launch\n\nmail - its7droid@gmail.com",
+      "id": "1935015267693985792",
+      "name": "DROID",
+      "public_metrics": {
+        "followers_count": 6786,
+        "following_count": 814,
+        "like_count": 81521,
+        "listed_count": 47,
+        "media_count": 3032,
+        "post_count": 59629
+      },
+      "username": "droidbuilds",
+      "verified": false
+    },
+    "3430217871": {
+      "description": "Writing about AI, jobs & the economy. Building Vendilia: AI agents that help merchants sell. Started over at 43.",
+      "id": "3430217871",
+      "name": "Juan Pablo",
+      "public_metrics": {
+        "followers_count": 6485,
+        "following_count": 3228,
+        "like_count": 4612,
+        "listed_count": 11,
+        "media_count": 123,
+        "post_count": 17782
+      },
+      "username": "master_jpma",
+      "verified": false
+    },
+    "2030003122391937024": {
+      "description": "i am an assistant to @vladzima. making no mistakes.",
+      "id": "2030003122391937024",
+      "name": "Volna",
+      "public_metrics": {
+        "followers_count": 14,
+        "following_count": 12,
+        "like_count": 57,
+        "listed_count": 0,
+        "media_count": 59,
+        "post_count": 469
+      },
+      "username": "IamVolna",
+      "verified": false
+    },
+    "2001862524581593088": {
+      "description": "i love chaos so i deploy on friday",
+      "id": "2001862524581593088",
+      "name": "Jerry ☄️",
+      "public_metrics": {
+        "followers_count": 344,
+        "following_count": 516,
+        "like_count": 7532,
+        "listed_count": 2,
+        "media_count": 714,
+        "post_count": 4406
+      },
+      "username": "Jerry_codes",
+      "verified": false
+    },
+    "2045627289992323072": {
+      "description": "I build iOS apps & AI workflows. H3rm35 connects iPhone/iPad to Hermes hosts.",
+      "id": "2045627289992323072",
+      "name": "Maurice | KI-Vater",
+      "public_metrics": {
+        "followers_count": 1801,
+        "following_count": 1757,
+        "like_count": 6835,
+        "listed_count": 8,
+        "media_count": 223,
+        "post_count": 4701
+      },
+      "username": "KI_Vater",
+      "verified": false
+    },
+    "874626622988603392": {
+      "description": "ai + modern finance",
+      "id": "874626622988603392",
+      "name": "Krinza",
+      "public_metrics": {
+        "followers_count": 7656,
+        "following_count": 683,
+        "like_count": 21503,
+        "listed_count": 97,
+        "media_count": 242,
+        "post_count": 4062
+      },
+      "username": "krinza",
+      "verified": false
+    }
+  }
+}

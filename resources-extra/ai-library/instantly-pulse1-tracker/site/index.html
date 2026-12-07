@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instantly PULSE-1: 7-day field report</title>
+  <meta name="description" content="Public reaction from launch day through 1 December 2026">
+  <link rel="canonical" href="https://onyx-cosmos-5mzn.here.now/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <style>
+
+:root {
+  --paper: #f3efe6;
+  --ink: #1c1915;
+  --muted: #5c574e;
+  --rule: #d4cfc4;
+  --card: #fbf8f2;
+  --link: #1f4a63;
+  --official: #1c1915;
+  --amplifying: #3d5a6c;
+  --will-try: #2d5a3d;
+  --questioning: #8b3d2f;
+  --promotional: #6b5a3a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); }
+body {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+a { color: var(--link); text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+header.site {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+p.kicker {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.05rem;
+  line-height: 1.15;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+.sub { margin: 0 0 12px; color: var(--muted); }
+.updated {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 0;
+}
+nav.toc { margin: 18px 0 0; font-size: 14px; }
+nav.toc a { margin-right: 12px; }
+section { margin: 36px 0; }
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin: 0 0 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+}
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 22px 0 8px;
+}
+.lede p:first-child { font-size: 1.08rem; }
+ul.themes { margin: 0 0 16px; padding-left: 1.15em; }
+ul.themes li { margin: 0 0 6px; }
+.count-line, .when-collected, .empty, .notes, .claim, .para-en, figcaption {
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.when-collected { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12.5px; }
+.synthesis p { margin: 0 0 12px; }
+.coverage { margin: 16px 0 24px; }
+.coverage p { font-size: 14.5px; color: var(--muted); margin: 0 0 8px; }
+.cards { display: flex; flex-direction: column; gap: 16px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-left-width: 4px;
+  padding: 16px 16px 14px;
+}
+.sent-official { border-left-color: var(--official); }
+.sent-amplifying { border-left-color: var(--amplifying); }
+.sent-will-try { border-left-color: var(--will-try); }
+.sent-questioning { border-left-color: var(--questioning); }
+.sent-promotional { border-left-color: var(--promotional); }
+.card-meta { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.tag {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.who .name { font-weight: 600; }
+.who .handle { color: var(--muted); }
+.when { font-size: 13px; color: var(--muted); }
+blockquote { margin: 0 0 10px; }
+blockquote p { margin: 0 0 8px; }
+blockquote p:last-child { margin-bottom: 0; }
+.claim { margin: 8px 0 6px; }
+.notes { margin: 0 0 8px; }
+.go { margin: 8px 0 0; font-size: 14.5px; }
+.chart { margin: 14px 0 8px; }
+.chart img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: #fff; }
+figcaption { margin-top: 8px; }
+footer.site {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 13.5px;
+}
+.pending .empty, .wrapup .empty { margin-top: 0; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.7rem; }
+  .wrap { padding: 22px 16px 64px; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <p class="kicker">Field report · 24 November to 1 December 2026</p>
+      <h1>Instantly PULSE-1: 7-day field report</h1>
+      <p class="sub">Public reaction from launch day through 1 December 2026</p>
+      <p class="updated">Last updated 1 December 2026, 9:40 pm, Asia/Karachi. Times are in Asia/Karachi. Official trial window ends 1 December 2026.</p>
+      <nav class="toc">
+        <a href="#summary">Summary</a>
+        <a href="#day-0">Day 0</a>
+        <a href="#day-1">Later days</a>
+        <a href="#wrap-up">Wrap-up</a>
+        <a href="https://x.com/InstantlyAI/status/2125288554951520645" rel="noopener noreferrer">Launch post</a>
+      </nav>
+    </header>
+
+    <section class="lede" id="summary">
+      <h2>Summary so far</h2>
+      
+<div class="summary-prose">
+  <p>So far this log covers day 7 of 7, with 131 relevant third-party posts filed (X 126, LinkedIn 0, Reddit 0, web 5).</p>
+<p>The free window closed on 1 December with almost no public trace. Only 2 third-party X posts touched PULSE-1 or its idea: one more templated reply restating the 2.2x under the #InstantlyPartner thread, and one reply from a small account that argues the other way, saying it would rather target an account that is &#x27;actually doing something&#x27; (signal-based) than trust &#x27;a model guessing who&#x27;ll say yes&#x27;. A one-line mention in a weekly AI tools roundup was the only new web item. LinkedIn and Reddit had nothing.</p>
+<p>Instantly itself did not post about PULSE-1 on the last free day, and did not announce an extension. Its posts promoted the Inbound Agent, Instantly Build and an xAI forecasting story. The most substantive post came from inside Instantly: @HarveyLeGTMguy (Instantly VIP, 200,000 emails a day across the accounts he manages) says cold outbound at scale is still fundamentals, credits AI reply agents with performing as well as most human SDRs, and lists &#x27;how I&#x27;m applying ... our new PULSE launch&#x27; only as upcoming content. That is an insider claim, not an independent result. The 2.2x and the top-20% chart figures remain Instantly&#x27;s own retrospective test, nobody who promised a test has posted results, and the questions from @vladzima and @KI_Vater are still unanswered.</p>
+</div>
+<h3>Themes so far</h3>
+<ul class="themes"><li>Targeting over copy is the dominant frame. Many posts repeat that PULSE-1 does not change a word of the email and only ranks the list.</li><li>The 2.2x headline is Instantly&#x27;s test versus an unranked list. The same vendor chart shows a much narrower lead over other models in the top 20% of a list.</li><li>Intent to test is real but unproven: several people said they will run it this week, and one promised an A/B test. Watch those accounts on later days.</li><li>Useful skepticism showed up early: does the score depend on what you are selling, and what do the high-scoring leads share?</li></ul>
+<h3>For cold email</h3>
+<p>If the product works as advertised, the scarce skill in outbound shifts further toward list quality, ICP definition, and deciding who is worth a send, not toward generating more AI copy. That is the story the launch is selling. It has not been proven on live campaigns in public yet.</p>
+<h3>For Najee's offer</h3>
+<p>This supports the list-quality side of a freelance cold email offer, but do not repeat the 2.2x figure as if it were a live result. The honest version is: Instantly claims a large lift versus an unranked list in a retrospective test, and a modest lift versus other models in the top 20%. The free trial runs through 1 December, which is also the last day of this tracker. The posts to watch are the promised A/B test and any real campaign numbers, not the first-hour quote tweets that restate the press line.</p>
+
+    </section>
+
+    
+<section class="day" id="day-0">
+  <h2>Day 0: Launch day · 24 November 2026</h2>
+  <p class="when-collected">Collected 24 November 2026, 11:21 pm, Asia/Karachi. About the first 20 minutes after the 11:00 pm Asia/Karachi launch post, through 11:21 pm.</p>
+  <p class="count-line">35 relevant third-party posts found on X. 17 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 0.</p>
+  <div class="synthesis">
+    <p>The first-hour conversation is almost entirely amplification of Instantly&#x27;s own launch, not field results. The talking point being repeated, often in very similar wording, is that cold email is now a targeting problem rather than a copy problem: PULSE-1 ranks who should get the email and does not rewrite it. Instantly&#x27;s headline claim of up to 2.2x more positive replies is being treated as fact in many posts, but it is a retrospective test against an unranked list. A chart posted with the launch shows a much smaller gap in each model&#x27;s top 20% of leads: 120.8 positive replies per 1,000 for PULSE-1, versus 115.1 for Jev, 110.7 for Fable 5.1, and 102.5 for GPT-6-Astra. That is about a 5% edge over Jev and about 18% over GPT-6-Astra, still with the copy held fixed, and still Instantly&#x27;s numbers. A handful of people said they will try it this week because it is free until 1 December, including one who plans an A/B test. The sharpest questions so far are whether the ranking changes if you change only the offer, and what the winning leads had in common. No independent LinkedIn, Reddit, or blog writeups were found on launch night, which is unsurprising this early.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Targeting over copy is the dominant frame. Many posts repeat that PULSE-1 does not change a word of the email and only ranks the list.</li>
+<li>The 2.2x headline is Instantly&#x27;s test versus an unranked list. The same vendor chart shows a much narrower lead over other models in the top 20% of a list.</li>
+<li>Intent to test is real but unproven: several people said they will run it this week, and one promised an A/B test. Watch those accounts on later days.</li>
+<li>Useful skepticism showed up early: does the score depend on what you are selling, and what do the high-scoring leads share?</li></ul>
+  <h3>What this means for cold email</h3><p>If the product works as advertised, the scarce skill in outbound shifts further toward list quality, ICP definition, and deciding who is worth a send, not toward generating more AI copy. That is the story the launch is selling. It has not been proven on live campaigns in public yet.</p><h3>What this means for a freelance offer</h3><p>This supports the list-quality side of a freelance cold email offer, but do not repeat the 2.2x figure as if it were a live result. The honest version is: Instantly claims a large lift versus an unranked list in a retrospective test, and a modest lift versus other models in the top 20%. The free trial runs through 1 December, which is also the last day of this tracker. The posts to watch are the promised A/B test and any real campaign numbers, not the first-hour quote tweets that restate the press line.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Searched LinkedIn via Keenable for PULSE-1 and Instantly. Found only Instantly&#x27;s own company-page teasers from before launch. No independent LinkedIn posts with usable individual URLs were found on day 0.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> No independent reviews or news writeups were indexed yet. The official try link in the launch post is https://refer.instantly.ai/PULSE-1.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">X · 24 November 2026, 11:00 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>PULSE-1 is here! Our proprietary AI Sales model trained on billions of GTM data which gets you up to 2.2x more positive replies. Only available in Instantly and now free to try until December 1. Try it here: https://refer.instantly.ai/PULSE-1</p>
+  </blockquote>
+  
+  <p class="claim">Official launch. Claims up to 2.2x more positive replies. Free to try until 1 December. Product link: https://refer.instantly.ai/PULSE-1</p>
+  <p class="notes">Vendor marketing. Included as the source post, not as independent reaction. Snapshot around 11:21 pm Asia/Karachi: 34 likes, 21 replies, 3 reposts, 17 quotes, 21 bookmarks, 1,343 views.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2125288554951520645" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">Luke The Dev</span> <span class="handle">@iamlukethedev</span></span>
+    <span class="when">reply · X · 24 November 2026, 11:01 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Free until December 1 is a no brainer. Running my next campaign through this.</p>
+  </blockquote>
+  
+  <p class="claim">Says he will run his next campaign through PULSE-1 because the trial is free until 1 December.</p>
+  <p class="notes">Intent only. No results yet.</p>
+  <p class="go"><a href="https://x.com/iamlukethedev/status/2125288786808766848" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Luke The Dev</span> <span class="handle">@iamlukethedev</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:02 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Most outbound advice is about the email. Subject lines, openers, personalization.</p>
+<p>PULSE-1 did not change a single word. It ranked the leads before the first send, and its top picks got 2.2x more positive replies than an unranked list.</p>
+<p>The biggest lever in outbound might be who you contact, not what you write.</p>
+  </blockquote>
+  
+  <p class="claim">Restates Instantly&#x27;s claim that ranking leads, with copy unchanged, produced 2.2x more positive replies than an unranked list. Argues the lever is who you contact.</p>
+  <p class="notes">Restates vendor claims. Not an independent test.</p>
+  <p class="go"><a href="https://x.com/iamlukethedev/status/2125289015519990182" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">mathieu</span> <span class="handle">@mathieuhq</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:03 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>un modèle ia entraîné uniquement pour la vente vient de battre Jev, Fable 5.1 et GPT-6-Astra sur la prospection</p>
+<p>PULSE-1, chez Instantly, a un seul job : repérer quels leads ont le plus de chances de dire oui</p>
+<p>sur les mêmes campagnes, en aveugle, ses choix ont généré plus de réponses positives que ceux des trois gros modèles</p>
+<p>je pense que les modèles spécialisés sur un problème précis vont devenir de plus en plus compétitifs</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: A sales-only AI model just beat Jev, Fable 5.1 and GPT-6-Astra at prospecting. PULSE-1&#x27;s job is to spot which leads are most likely to say yes. In a blind test on the same campaigns, its picks produced more positive replies than the three larger models. He thinks specialized models will get more competitive.</p>
+  <p class="claim">French-language restatement of Instantly&#x27;s blind-test claim against Jev, Fable 5.1 and GPT-6-Astra. Argues narrow specialized models will keep gaining.</p>
+  <p class="notes">Non-English pickup of the official narrative. Not an independent test.</p>
+  <p class="go"><a href="https://x.com/mathieuhq/status/2125289131982872751" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Nova</span> <span class="handle">@NovaXCode</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:03 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>99% of AI sales tools just write more cold emails.</p>
+<p>PULSE-1 scores leads before sending and pulled 2.2x more positive replies without changing a single word.</p>
+<p>Targeting beats copy every time.</p>
+  </blockquote>
+  
+  <p class="claim">Contrasts copy-generating sales tools with lead scoring. Repeats the 2.2x claim and the line that targeting beats copy.</p>
+  <p class="notes">High early engagement among the quote tweets, still restating vendor claims.</p>
+  <p class="go"><a href="https://x.com/NovaXCode/status/2125289276976062785" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">VLAD ARBATOV</span> <span class="handle">@vladzima</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:05 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>in @InstantlyAI&#x27;s blind test, 4 models ranked leads from past cold email campaigns. the email did not change. PULSE-1&#x27;s top 20% averaged 120.8 positive replies per 1,000 leads vs 102.5 for GPT-6-Astra.</p>
+<p>please put me in the other 80% for SEO pitches.</p>
+  </blockquote>
+  <figure class="chart"><img src="assets/bench-top20.jpg" alt="Bar chart titled Who gets the email? Positive replies per 1,000 leads in each model's top 20 percent: PULSE-1 120.8, Jev 115.1, Fable 5.1 110.7, GPT-6-Astra 102.5."><figcaption>Chart posted by @vladzima with the launch. The caption on the image says Instantly ran the blind test on past campaigns, keeping the email copy fixed. These figures are Instantly's, not an independent test.</figcaption></figure>
+  <p class="claim">Reports Instantly&#x27;s blind-test numbers for the top 20% of a list: 120.8 positive replies per 1,000 leads for PULSE-1 versus 102.5 for GPT-6-Astra, with copy unchanged. Jokes that he wants to be left in the other 80% for SEO pitches. The attached chart also lists Jev at 115.1 and Fable 5.1 at 110.7.</p>
+  <p class="notes">Most precise public restatement of the vendor benchmark on day 0. Still Instantly&#x27;s test, not Vlad&#x27;s. Chart saved as site/assets/bench-top20.jpg.</p>
+  <p class="go"><a href="https://x.com/vladzima/status/2125289783077552537" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">RinX</span> <span class="handle">@0xrinx</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:05 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>everyone&#x27;s trying to write better cold emails with AI</p>
+<p>@InstantlyAI did the opposite. PULSE-1 doesn&#x27;t touch the copy, it just ranks who to send to. result: 2.2x more positive replies</p>
+<p>a model trained only on sales beating frontier models at this is the real story. narrow ai might be winning the focused jobs</p>
+  </blockquote>
+  
+  <p class="claim">Restates the 2.2x claim and argues a narrow sales-trained model beating frontier models is the real story.</p>
+  <p class="notes">Among the more engaged early quote tweets. Still vendor claims.</p>
+  <p class="go"><a href="https://x.com/0xrinx/status/2125289820444647834" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Denys Cherednychenko</span> <span class="handle">@Denche2005</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:06 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>last night i asked &quot;how are ppl finding clients now?&quot; and got 200+ replies. most answers: cold email, but it barely works anymore. Instantly&#x27;s new model says the problem isn&#x27;t the email. it&#x27;s who you send it to. same copy, better leads: 2.2x more positive replies.</p>
+  </blockquote>
+  
+  <p class="claim">Ties the launch to a claim that cold email barely works anymore, then restates Instantly&#x27;s line that the problem is who you send to, with the 2.2x figure.</p>
+  <p class="notes">The &#x27;200+ replies&#x27; refers to his own prior post, not to PULSE-1 results. The 2.2x figure is Instantly&#x27;s.</p>
+  <p class="go"><a href="https://x.com/Denche2005/status/2125289996793905332" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">shirish</span> <span class="handle">@shiri_shh</span></span>
+    <span class="when">reply · X · 24 November 2026, 11:07 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>free till dec 1 so yeah im trying it this week</p>
+  </blockquote>
+  
+  <p class="claim">Will try it this week because it is free until 1 December.</p>
+  <p class="notes">Larger account stating intent. No results yet. Worth checking later in the week.</p>
+  <p class="go"><a href="https://x.com/shiri_shh/status/2125290192072560681" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Krinza</span> <span class="handle">@krinza</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:07 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>2.2x more positive replies is a big claim, running an A/B test this week to check</p>
+  </blockquote>
+  
+  <p class="claim">Treats 2.2x as a large claim and says she will run an A/B test this week to check it.</p>
+  <p class="notes">Highest-value follow-up on day 0. Recheck this account on later days for results.</p>
+  <p class="go"><a href="https://x.com/krinza/status/2125290197034402016" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">DROID</span> <span class="handle">@droidbuilds</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:07 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>A specialized sales model trained on billions of real outreach interactions just beat GPT-6-Astra and Fable 5.1 in a blind test.</p>
+<p>Instead of generating more cold email copy, Instantly&#x27;s PULSE-1 scores and ranks leads before a campaign even launches pulling 120.8 positive replies per 1,000 leads compared to 102.5 for GPT-6-Astra and 110.7 for Fable 5.1 using the exact same emails.</p>
+<p>Narrow models trained on deep proprietary data quietly outperforming giant general models is where applied AI gets really interesting.</p>
+  </blockquote>
+  
+  <p class="claim">Restates Instantly&#x27;s blind-test figures: 120.8 positive replies per 1,000 leads for PULSE-1, 110.7 for Fable 5.1, and 102.5 for GPT-6-Astra, with the same emails. Argues proprietary narrow models can beat general models.</p>
+  <p class="notes">Matches the chart numbers. Does not mention Jev&#x27;s 115.1. Not an independent test. This was one of the more engaged early quotes.</p>
+  <p class="go"><a href="https://x.com/droidbuilds/status/2125290205439811929" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Maurice | KI-Vater</span> <span class="handle">@KI_Vater</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:07 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Instantly says PULSE-1 picked leads that got more positive replies in its test on past campaigns, with the email copy held fixed. I&#x27;d like to see what those leads had in common.</p>
+  </blockquote>
+  
+  <p class="claim">Accepts that the claim is Instantly&#x27;s retrospective test and asks what the winning leads had in common.</p>
+  <p class="notes">Useful methodological question. No answer from Instantly in the collection window.</p>
+  <p class="go"><a href="https://x.com/KI_Vater/status/2125290299346043298" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">NZ</span> <span class="handle">@CodeByNZ</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:08 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI just beat Jev, Fable 5.1 and GPT-6-Astra with a narrow model trained on billions of their own sales interactions proprietary data is still one of the biggest moats in AI</p>
+  </blockquote>
+  
+  <p class="claim">Frames the launch as a proprietary-data moat: a narrow model trained on Instantly&#x27;s own sales interactions beating Jev, Fable 5.1 and GPT-6-Astra.</p>
+  <p class="notes">Restates the vendor comparison. No independent numbers.</p>
+  <p class="go"><a href="https://x.com/CodeByNZ/status/2125290598793941069" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Karthik</span> <span class="handle">@khtx1505</span></span>
+    <span class="when">reply · X · 24 November 2026, 11:09 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>free till Dec 1, what&#x27;s the catch?</p>
+  </blockquote>
+  
+  <p class="claim">Asks what the catch is on the free trial through 1 December.</p>
+  <p class="notes">Small account, but it is one of the few skeptical notes on pricing or terms. No answer logged in the collection window.</p>
+  <p class="go"><a href="https://x.com/khtx1505/status/2125290750816502270" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Jeddi</span> <span class="handle">@antinertia</span></span>
+    <span class="when">quote · X · 24 November 2026, 11:11 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Cold email isn’t a copywriting problem anymore. It’s a targeting problem.</p>
+<p>Instantly just trained an AI model on billions of sales interactions to predict who’s most likely to reply positively.</p>
+<p>The result? 2.2x more positive replies without changing a single word of the emails.</p>
+<p>Their new model, PULSE-1, even outperformed GPT-6-Astra and other leading AI models in their benchmark.</p>
+<p>Same emails. Same sending volume. Better leads.</p>
+<p>The next big unlock in outbound won’t be sending more emails. It’ll be knowing exactly who to send them to.</p>
+  </blockquote>
+  
+  <p class="claim">Full restatement of Instantly&#x27;s thesis: targeting over copy, 2.2x with unchanged emails, and a benchmark win over GPT-6-Astra and other models.</p>
+  <p class="notes">Clearest English statement of the official narrative. Explicitly says &#x27;in their benchmark&#x27;, so it is attributed to Instantly, but it still presents the 2.2x figure as &#x27;the result&#x27;.</p>
+  <p class="go"><a href="https://x.com/antinertia/status/2125291134528442521" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">unfair.so</span> <span class="handle">@unfairdotso</span></span>
+    <span class="when">reply · X · 24 November 2026, 11:12 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>can&#x27;t wait to test it out. we&#x27;re in perpetual state of finding better leads</p>
+  </blockquote>
+  
+  <p class="claim">Plans to test it, with the use case of continuously hunting for better leads.</p>
+  <p class="notes">A separate quote from this account about an advent calendar was off topic and was not logged as a PULSE-1 reaction.</p>
+  <p class="go"><a href="https://x.com/unfairdotso/status/2125291433909420442" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">VLAD ARBATOV</span> <span class="handle">@vladzima</span></span>
+    <span class="when">reply · X · 24 November 2026, 11:12 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>if i give PULSE-1 the same 1,000 leads and change only what i&#x27;m selling, how many people stay in the top 200?</p>
+  </blockquote>
+  
+  <p class="claim">Asks whether the ranking is offer-specific: if the list stays the same and only the offer changes, how many leads remain in the top 200.</p>
+  <p class="notes">Best transferability question on day 0. No public answer from Instantly in the collection window.</p>
+  <p class="go"><a href="https://x.com/vladzima/status/2125291446018429361" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-1">
+  <h2>Day 1: Day 1 · 25 November 2026</h2>
+  <p class="when-collected">Collected 25 November 2026, 9:35 pm, Asia/Karachi. From the end of the Day 0 window (11:19 pm on 24 November) to about 9:25 pm on 25 November, Asia/Karachi.</p>
+  <p class="count-line">98 relevant third-party posts found on X. 17 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 1.</p>
+  <div class="synthesis">
+    <p>Day 1 is louder but still not evidence. About 98 new third-party X posts were picked up (a lower bound), and nearly all of them repeat Instantly&#x27;s 2.2x claim or its line that the right people beat better emails. The most revealing post came from @nancymaiharnett, who says her creators &quot;started the conversation&quot; for the launch and claims 288k views, 800+ saves and 100+ reposts with no paid boosting. Taken with dozens of near-identical one-line replies from AI-themed accounts, a real share of launch-night volume looks seeded rather than organic.</p>
+<p>No one has posted real campaign numbers. The only usage claim is @Denche2005 saying he had one campaign and it was &quot;pretty good&quot;, with no figures and unclear context. The A/B test promised by @krinza has not appeared, and Instantly has not answered @vladzima&#x27;s or @KI_Vater&#x27;s Day 0 questions in the posts collected. @adxtyahq&#x27;s &quot;39 emails per positive reply versus 18&quot; is the same vendor test, rephrased.</p>
+<p>The skepticism got sharper. @Steph_Yapi asked what baseline the 2.2x uses and argued the real measure is positive replies per 100 sends after deliverability. @KI_Vater and @Sevag_D asked about small niche lists. @Promptifi asked whether it uses account signals or just persona. One user (@hiren_vr) says he cannot find PULSE-1 inside the AI Sales Agent. @MitchellKeller_ framed the launch as a bundle: the Pulse agent plus a knowledge base layer synced from Notion. The first press pickup (The Neuron&#x27;s digest, Futurepedia) restates the claim. Nothing independent on LinkedIn or Reddit yet.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Creator-seeded buzz: a creator-marketing operator publicly took credit for the launch reach, so treat post volume as marketing, not adoption.</li>
+<li>The 2.2x keeps getting restated in new forms (39 versus 18 emails per positive reply) but it is still Instantly&#x27;s retrospective test.</li>
+<li>Skeptics now ask concrete questions: baseline, deliverability, niche lists, and whether the model sees account signals or only persona data.</li>
+<li>First signs of rollout friction: one user cannot see PULSE-1 in the AI Sales Agent.</li>
+<li>Zero public campaign results after a full day, including from the people who said they would test it this week.</li></ul>
+  <h3>What this means for cold email</h3><p>The public cold email conversation is shifting toward who gets the email rather than what it says, but so far this is a vendor story pushed by a creator campaign. The questions practitioners raise (deliverability, niche lists, buying signals) are the parts a ranking model does not solve on its own.</p><h3>What this means for a freelance offer</h3><p>Do not read the buzz as proof. The skeptics&#x27; questions are close to a ready-made pitch for your offer: list building, ICP, signals and deliverability decide whether any ranking model helps. If you test PULSE-1 before 1 December, a small A/B on a niche list measured as positive replies per 100 delivered sends would already be more credible than anything public so far.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 days found only general AI and sales newsletters (several about ChatGPT for Sales), no posts about Instantly PULSE-1.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> The Neuron&#x27;s 25 November daily digest mentions the launch. Also seen: an aicodebug.com explainer and a creatorstoolbox.com post, both restating vendor claims.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-promotional">
+  <header class="card-meta">
+    <span class="tag">Promotional</span>
+    <span class="who"><span class="name">Nancy Mai Harnett</span> <span class="handle">@nancymaiharnett</span></span>
+    <span class="when">post · X · 25 November 2026, 4:58 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Make @InstantlyAI &#x27;s PULSE-1 launch go viral? Completed it mate 💅</p>
+<p>288k views, 800+ saves, 100+ reposts. $0 in boosting.</p>
+<p>How? Our creators started the conversation, the internet took it from there.</p>
+<p>Less than 18 hours since launch, the numbers are still growing.</p>
+  </blockquote>
+  
+  <p class="claim">A creator-marketing operator takes credit for making the PULSE-1 launch go viral, claiming 288k views, 800+ saves and 100+ reposts with no paid boosting, driven by &#x27;our creators&#x27;.</p>
+  <p class="notes">Her numbers are her own claim. Important context: it indicates a share of launch-night amplification was seeded by a creator campaign, so post volume is partly marketing reach, not organic user interest.</p>
+  <p class="go"><a href="https://x.com/nancymaiharnett/status/2125559728592040285" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Jackson</span> <span class="handle">@Jtyles</span></span>
+    <span class="when">post · X · 24 November 2026, 11:23 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Every time a cold email campaign flops, I watch people rewrite the email.</p>
+<p>Like this king. 212 no&#x27;s and his idea is to A/B test the slipper 😂</p>
+<p>Sometimes the email is fine. You&#x27;re just sending it to the wrong people first.</p>
+<p>PULSE-1 figures out who on your list is most likely to</p>
+  </blockquote>
+  
+  <p class="claim">Most-viewed third-party PULSE-1 post found (about 118k impressions at collection). Frames failed campaigns as a targeting problem, not a copy problem.</p>
+  <p class="notes">No results claimed. Not confirmed whether this was part of the creator campaign described by @nancymaiharnett.</p>
+  <p class="go"><a href="https://x.com/Jtyles/status/2125294288049160433" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Mitchell Keller</span> <span class="handle">@MitchellKeller_</span></span>
+    <span class="when">post · X · 24 November 2026, 11:25 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>The thing about Pulse is that you can now create clean agent loops</p>
+<p>The model is so smart and instantly has rolled out three important things:</p>
+<p>1. The pulse agent</p>
+<p>2. knowledge bases / context layer that updates and syncs from notion (go from github to notion to instantly to</p>
+  </blockquote>
+  
+  <p class="claim">Frames the launch as a bundle: the Pulse agent plus a knowledge base or context layer that syncs from Notion, enabling &#x27;agent loops&#x27;.</p>
+  <p class="notes">Post text is truncated in the API response. Opinion, no campaign results. About 2.2k impressions at collection.</p>
+  <p class="go"><a href="https://x.com/MitchellKeller_/status/2125294854137655504" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">shirish</span> <span class="handle">@shiri_shh</span></span>
+    <span class="when">post · X · 25 November 2026, 12:32 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Instantly trained their own model (PULSE-1) and it beat GPT-6 Astra and Fable 5.1 at picking leads.</p>
+<p>18% more positive replies than GPT-6 Astra. 9% more than Fable 5.1, and 8x faster.</p>
+<p>Frontier models know a bit about everything. Instantly has billions of real sales interactions</p>
+  </blockquote>
+  
+  <p class="claim">Follow-up account from Day 0. Restates the vendor benchmark: 18% more positive replies than GPT-6 Astra, 9% more than Fable 5.1, 8x faster.</p>
+  <p class="notes">Vendor numbers restated. No campaign results from this account yet, despite saying on Day 0 they would try it.</p>
+  <p class="go"><a href="https://x.com/shiri_shh/status/2125311496322424967" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">aditya</span> <span class="handle">@adxtyahq</span></span>
+    <span class="when">post · X · 25 November 2026, 10:41 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>they ran an experiment and found that it took 39 cold emails to get one positive reply vs just 18 with better lead selection</p>
+<p>right people matter more than better emails.</p>
+  </blockquote>
+  
+  <p class="claim">Restates the test as 39 cold emails per positive reply versus 18 with better lead selection.</p>
+  <p class="notes">39 to 18 is the same roughly 2.2x vendor test, rephrased. Not an independent result.</p>
+  <p class="go"><a href="https://x.com/adxtyahq/status/2125464865326444618" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Denche2005</span> <span class="handle">@Denche2005</span></span>
+    <span class="when">reply · X · 25 November 2026, 12:05 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@zoost03 had 1 campaign and it was pretty good ngl</p>
+  </blockquote>
+  
+  <p class="claim">Day 0 follow-up account. Asked about his experience, says he had one campaign and it was &#x27;pretty good&#x27;.</p>
+  <p class="notes">The only usage claim found today. No numbers, and the question he answered (&#x27;whats your experience on directly like?&#x27;) is ambiguous, so it is unclear this refers to a PULSE-1 campaign.</p>
+  <p class="go"><a href="https://x.com/Denche2005/status/2125304869527720009" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Stéphane Yapi | Tsalach Ventures</span> <span class="handle">@Steph_Yapi</span></span>
+    <span class="when">reply · X · 25 November 2026, 12:29 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI &quot;Up to 2.2x more positive replies&quot; is the number to unpack: against which baseline, and measured on held-out campaigns or on the senders it was trained on? For a solo founder running outbound, the real test is positive replies per 100 sends after deliverability.</p>
+  </blockquote>
+  
+  <p class="claim">Asks what baseline the 2.2x uses, whether it was measured on held-out campaigns, and argues the real test is positive replies per 100 sends after deliverability.</p>
+  <p class="notes">Sharpest methodological question of the day. No answer from Instantly found.</p>
+  <p class="go"><a href="https://x.com/Steph_Yapi/status/2125310955093647845" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Promptifi</span> <span class="handle">@Promptifi</span></span>
+    <span class="when">reply · X · 25 November 2026, 8:42 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI curious how it handles the input side. the model can write a better line, but if the list and the &quot;why now&quot; are weak, more replies on a bad segment is still a bad segment.</p>
+<p>does it pull the account&#x27;s own signals, or mostly work off the persona?</p>
+  </blockquote>
+  
+  <p class="claim">Asks whether PULSE-1 uses the account&#x27;s own signals or only persona data, warning that more replies on a bad segment is still a bad segment.</p>
+  <p class="notes">No answer from Instantly found.</p>
+  <p class="go"><a href="https://x.com/Promptifi/status/2125434916959883680" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Maurice | KI-Vater</span> <span class="handle">@KI_Vater</span></span>
+    <span class="when">reply · X · 25 November 2026, 2:21 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI I&#x27;d be curious to see how PULSE-1 does with a small list in a niche market. That&#x27;s where every send counts.</p>
+  </blockquote>
+  
+  <p class="claim">Day 0 follow-up account. Wants to see how PULSE-1 does on a small list in a niche market.</p>
+  <p class="notes">Instantly has not answered his Day 0 question about what the winning leads had in common, in the posts collected.</p>
+  <p class="go"><a href="https://x.com/KI_Vater/status/2125339087838367840" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Sevag Demirjian</span> <span class="handle">@Sevag_D</span></span>
+    <span class="when">reply · X · 25 November 2026, 12:46 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI Scoring leads before you send is the right move.. most of the waste in outbound happens before the first email even goes out. Curious how it handles smaller niche markets</p>
+  </blockquote>
+  
+  <p class="claim">Agrees lead scoring before sending is right, asks how it handles smaller niche markets.</p>
+  <p class="notes">Same niche-list concern as @KI_Vater.</p>
+  <p class="go"><a href="https://x.com/Sevag_D/status/2125315244981616749" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Paul Pozzobon</span> <span class="handle">@PaulPoz</span></span>
+    <span class="when">reply · X · 25 November 2026, 1:38 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI Le problème c’est qu’avec ce genre de logiciel il vous faut 500 boîtes mails pour envoyer 10 000 mails par jour.<br>Pour ma part, avec un autre logiciel, j’arrivais à en envoyer 15 000 avec 3 adresses mails</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: Paraphrase: The problem with this kind of software is you need 500 inboxes to send 10,000 emails a day. With another tool I sent 15,000 with 3 addresses.</p>
+  <p class="claim">Criticism of Instantly&#x27;s sending model (many inboxes needed for volume), not of PULSE-1 itself.</p>
+  <p class="notes">French. His volume claim about another tool is his own and unverified.</p>
+  <p class="go"><a href="https://x.com/PaulPoz/status/2125328126813311096" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Hiren Vankar</span> <span class="handle">@hiren_vr</span></span>
+    <span class="when">reply · X · 25 November 2026, 6:36 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI I won&#x27;t be able to see Pulse 1 features in AI Sales Agent</p>
+  </blockquote>
+  
+  <p class="claim">Says he cannot see PULSE-1 features inside the AI Sales Agent.</p>
+  <p class="notes">Possible rollout or discoverability friction. Instantly had replied to him earlier with a demo link.</p>
+  <p class="go"><a href="https://x.com/hiren_vr/status/2125584392706011384" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">Nico</span> <span class="handle">@nicofrompercer</span></span>
+    <span class="when">quote · X · 25 November 2026, 6:56 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Gratuit jusqu’au 1e décembre c’est la feature à tester pile au moment où on lance nos campagnes mails.<br>Si c’est mieux que fable 5.2 je vais sérieusement me pencher sur des modèles en local que je vais sur entraîner sur des tâches bien spécifiques et battre les généralistes</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: Paraphrase: Free until 1 December is the feature to test right as we launch our email campaigns. If it beats Fable 5.2, I will seriously look at local models I can fine-tune on specific tasks to beat the generalists.</p>
+  <p class="claim">Plans to test during his own campaign launch, and reads PULSE-1 as proof that small specialised models can beat generalists.</p>
+  <p class="notes">French. Intent only.</p>
+  <p class="go"><a href="https://x.com/nicofrompercer/status/2125589409772814503" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">Skull Society</span> <span class="handle">@PixelSkull247</span></span>
+    <span class="when">reply · X · 25 November 2026, 6:47 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI 2.2x more replies sounds too good to be true but I&#x27;ll test it</p>
+  </blockquote>
+  
+  <p class="claim">Says 2.2x sounds too good to be true but will test it.</p>
+  <p class="notes">Intent only.</p>
+  <p class="go"><a href="https://x.com/PixelSkull247/status/2125405875082768777" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Oleg Sobolev</span> <span class="handle">@founder_with_ai</span></span>
+    <span class="when">reply · X · 25 November 2026, 5:09 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@brandon_ai @InstantlyAI What is the underlying model if can be disclosed?</p>
+  </blockquote>
+  
+  <p class="claim">Asks what the underlying model is.</p>
+  <p class="notes">Reply to @brandon_ai. No answer found.</p>
+  <p class="go"><a href="https://x.com/founder_with_ai/status/2125562575006077434" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Futurepedia - Learn to Leverage AI</span> <span class="handle">@futurepedia_io</span></span>
+    <span class="when">post · X · 25 November 2026, 10:06 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>🆕 Cold outreach has a sorting problem. Most of the list never replies, and it&#x27;s hard to tell who will.</p>
+<p>Instantly&#x27;s new PULSE-1 model aims to sort that out before a campaign starts.</p>
+<p>▪️A lead-scoring model Instantly says it trained on billions of past sales interactions</p>
+  </blockquote>
+  
+  <p class="claim">AI media account explains PULSE-1 as a lead-scoring model meant to sort a list before a campaign starts.</p>
+  <p class="notes">Restates vendor description. First AI-media pickup on X.</p>
+  <p class="go"><a href="https://x.com/futurepedia_io/status/2125456149143253195" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">The Neuron</span> <span class="handle">@theneuron.ai</span></span>
+    <span class="when">newsletter · Web · 25 November 2026, 4:12 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Instantly launched PULSE-1, a proprietary AI sales model trained on billions of go-to-market data points that the company claims can generate up to 2.2 times more positive replies.</p>
+  </blockquote>
+  
+  <p class="claim">One line in a daily AI news digest, attributing the 2.2x to the company.</p>
+  <p class="notes">First newsletter pickup. Restates the vendor claim and labels it as a claim.</p>
+  <p class="go"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-2">
+  <h2>Day 2: Day 2 · 26 November 2026</h2>
+  <p class="when-collected">Collected 26 November 2026, 9:40 pm, Asia/Karachi. From the end of the Day 1 window (about 9:20 pm on 25 November) to about 9:30 pm on 26 November, Asia/Karachi.</p>
+  <p class="count-line">19 relevant third-party posts found on X. 8 are shown below, including the official launch post. LinkedIn 1, Reddit 0, independent web writeups 0.</p>
+  <div class="synthesis">
+    <p>Volume fell hard: about 19 third-party X posts about PULSE-1 today, against a lower bound of 98 on Day 1, and 16 of them are near-identical praise from AI-branded accounts. That fits the Day 1 read that launch reach was seeded rather than organic. Only two posts pushed back (@DgnFrgsOnly doubting the 2.2x will hold up, @CholeSyntax asking for the head-to-head benchmarks) and one person (@CiprianiRanieri) said they would dig in.</p>
+<p>The real news came from Instantly itself. A thread on 26 November gives the numbers behind 2.2x for the first time: 25.7 recorded positive replies per 1,000 leads before PULSE-1 versus 56.2 with it, in what Instantly calls historical tests. It also claims 0.6 seconds and 1 credit per lead scored. These are still vendor numbers from a retrospective test, not campaign results. Later the same day Instantly put free PULSE-1 access into its Black Friday bundle with discounted plans, free DFY domains and 30% off DFY inboxes, so the trial is now a conversion lever.</p>
+<p>Still no public campaign results, two days in. None of the Day 0 testers (@krinza, @iamlukethedev, @shiri_shh, @Denche2005, @unfairdotso) posted again, and Instantly has not answered @vladzima or @KI_Vater in the posts collected. The one real user thread at @InstantlyAI was about deliverability: @chrisreedbates sees near 0% Outlook opens versus 50%+ on Gmail from a young domain, with replies telling him to kill open tracking and seed-test placement. The only LinkedIn post found is an Instantly partner promo.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Organic interest is thin: volume dropped about 80% and most of what is left is templated praise.</li>
+<li>Instantly finally showed its math: 25.7 to 56.2 positive replies per 1,000 leads, in historical tests only.</li>
+<li>Pricing surfaced: 1 credit per lead scored, which matters for anyone ranking large lists after 1 December.</li>
+<li>The free trial is now bundled into Black Friday deals on plans, domains and inboxes.</li>
+<li>What real users ask about is still deliverability (Outlook placement, tracking pixels, young domains), not lead ranking.</li>
+<li>Zero independent results; promised tests and open questions remain unanswered.</li></ul>
+  <h3>What this means for cold email</h3><p>The &#x27;who gets the email&#x27; framing now has concrete vendor numbers, but the market has not validated them, and the practitioner conversation is still about getting into the inbox at all. A ranking model only multiplies replies on emails that land, so deliverability and list quality remain the bottleneck the public is actually talking about.</p><h3>What this means for a freelance offer</h3><p>The 25.7 versus 56.2 per 1,000 figure gives you a clear, checkable benchmark: if you run a quick test before 1 December, measure positive replies per 1,000 leads on a niche list with tracking off and you will have a number nobody else has posted. For your offer, the deliverability thread is the better hook: setup, domains, Outlook placement and list building are where buyers are stuck, and those are services you can sell whether or not PULSE-1 holds up.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 days found one post about PULSE-1, an Instantly partner post (#instantlypartner) from launch day. Everything else was general AI and sales newsletters.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> No new independent writeups. Seen: billionverify.com Instantly overview and pricing pages (no PULSE-1 testing), Instantly help and API docs, and the aicodebug.com and creatorstoolbox.com explainers already noted on Day 1.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 26 November 2026, 2:57 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>The results in historical tests:</p>
+<p>- Before PULSE-1: 25.7  recorded positive replies per 1,000 leads</p>
+<p>vs.</p>
+<p>- With PULSE-1: 56.2 recorded positive replies per 1,000 leads</p>
+<p>That&#x27;s 2.2× more yeses from the same list.</p>
+  </blockquote>
+  
+  <p class="claim">Instantly publishes the numbers behind 2.2x for the first time: 25.7 recorded positive replies per 1,000 leads before PULSE-1 versus 56.2 with it, in historical tests on the same list.</p>
+  <p class="notes">Vendor claim. Explicitly labelled historical tests by Instantly, not live campaign results. 56.2 / 25.7 is about 2.19x, which is where the 2.2x headline comes from.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2125891641571787167" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 26 November 2026, 2:57 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>And PULSE-1 doesn&#x27;t just beat frontier models on its own task. It&#x27;s faster and cheaper too:</p>
+<p>•+18% vs GPT-6-Astra<br>• 0.6s to score a lead vs 2.0s-4.9s<br>• 1 credit per lead</p>
+<p>Imagine the difference when you&#x27;re working with millions of leads. https://t.co/aSCZ0ISig3</p>
+  </blockquote>
+  
+  <p class="claim">Instantly adds cost and speed claims: +18% versus GPT-6-Astra, 0.6s to score a lead versus 2.0s to 4.9s for other models, and 1 credit per lead.</p>
+  <p class="notes">Vendor claim. First time pricing per lead (1 credit) is stated in the posts collected. The en dash in the original &quot;2.0s to 4.9s&quot; range is shown as a hyphen because the page build rejects dashes.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2125891645396930949" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 26 November 2026, 7:17 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Here&#x27;s everything you can already grab at Instantly for Black Friday 👀</p>
+<p>→ 20% off new subscriptions and upgrades for your first 2 months<br>→ Free DFY domains<br>→ 30% off DFY inboxes (Pre-Warmed, Google &amp;amp; AirMail)<br>→ Free access to PULSE-1, our very own AI model for sales, until https://t.co/AVgcg8JSdV</p>
+  </blockquote>
+  
+  <p class="claim">Instantly folds PULSE-1 into its Black Friday bundle: 20% off new subscriptions and upgrades for two months, free DFY domains, 30% off DFY inboxes, and free PULSE-1 access until 1 December.</p>
+  <p class="notes">Promotional. Notable because the free trial is now being used as a Black Friday conversion lever.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2125957091324031029" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Frog #1938</span> <span class="handle">@DgnFrgsOnly</span></span>
+    <span class="when">reply · X · 25 November 2026, 10:09 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI 2.2x is a bold claim, curious if it holds up in real use</p>
+  </blockquote>
+  
+  <p class="claim">Reply to the launch post doubting whether the 2.2x claim will hold up in real use.</p>
+  <p class="notes">No usage, just skepticism.</p>
+  <p class="go"><a href="https://x.com/DgnFrgsOnly/status/2125637921990484304" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Chole Syntax Expert AI</span> <span class="handle">@CholeSyntax</span></span>
+    <span class="when">reply · X · 26 November 2026, 10:11 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI More replies without more emails sounds great would be good to see the head-to-head benchmarks behind those comparisons.</p>
+  </blockquote>
+  
+  <p class="claim">Asks to see the head-to-head benchmarks behind the comparisons with GPT-6-Astra, Fable 5.1 and Jev.</p>
+  <p class="notes">Large AI-branded account; the ask itself is reasonable and still unanswered in the posts collected.</p>
+  <p class="go"><a href="https://x.com/CholeSyntax/status/2125819797204291696" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">Dr. DIG</span> <span class="handle">@CiprianiRanieri</span></span>
+    <span class="when">reply · X · 26 November 2026, 6:54 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI will dig into it!</p>
+  </blockquote>
+  
+  <p class="claim">Says they will dig into PULSE-1.</p>
+  <p class="notes">Intent only, no results.</p>
+  <p class="go"><a href="https://x.com/CiprianiRanieri/status/2125951443345580200" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">chrisreedbates</span> <span class="handle">@chrisreedbates</span></span>
+    <span class="when">reply · X · 25 November 2026, 7:49 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI or anyone using it. Question for you guys: <br>seeing open rates at nearly 0% for outlook received emails on relatively new domain vs  50%+ on gmail. <br>Hypotheses are the following:</p>
+<p>1.) New domain (6-7 weeks old)<br>2.) Emailing domain doesn&#x27;t have a website (can i</p>
+  </blockquote>
+  
+  <p class="claim">Instantly user asking about near 0% open rates on Outlook versus 50%+ on Gmail from a 6 to 7 week old domain with no website. Not about PULSE-1, but it is the only real practitioner problem posted at @InstantlyAI in this window.</p>
+  <p class="notes">Not PULSE-1. Included because it shows deliverability, not lead ranking, is what users are stuck on. Replies from @stevenhaggerty and @JustJunaidHere advise turning open tracking off and seed-testing Outlook placement.</p>
+  <p class="go"><a href="https://x.com/chrisreedbates/status/2125602782371532845" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-promotional">
+  <header class="card-meta">
+    <span class="tag">Promotional</span>
+    <span class="who"><span class="name">Sönke Venjacob</span> <span class="handle">@soenkevenjacob</span></span>
+    <span class="when">post · LinkedIn · 24 November 2026, 10:16 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>BREAKING: You can now get up to 2.2x MORE positive replies. Same emails. Same leads. Your daily sending limit is a guest list.</p>
+  </blockquote>
+  
+  <p class="claim">An Instantly partner post tagged #instantlypartner restating the 2.2x claim. The only LinkedIn post about PULSE-1 found so far.</p>
+  <p class="notes">Tagged #instantlypartner, so it is paid or partner promotion. Indexed date is around launch on 24 November; first found on Day 2. His pipeline figures in the snippet are about his own agency, not PULSE-1 results.</p>
+  <p class="go"><a href="https://linkedin.com/posts/soenkevenjacob_instantlypartner-activity-7531043017357565954-8j8x" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-3">
+  <h2>Day 3: Day 3 · 27 November 2026</h2>
+  <p class="when-collected">Collected 27 November 2026, 9:40 pm, Asia/Karachi. From the end of the Day 2 window (about 9:25 pm on 26 November) to about 9:30 pm on 27 November, Asia/Karachi.</p>
+  <p class="count-line">21 relevant third-party posts found on X. 9 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 1.</p>
+  <div class="synthesis">
+    <p>Volume held flat at about 21 third-party X posts (19 on Day 2), but almost all of the reach came from one place: a #InstantlyPartner thread by @AhsanJaveriya with a short video, about 15,200 views at collection, which Instantly reposted and replied to. Under it sat 12 one-line agreements from mostly AI-branded accounts, the same pattern as Days 1 and 2. In plain terms, the visible conversation is still being driven by Instantly and its partners, not by users reporting results.</p>
+<p>The pushback got more precise. @AIinPublic asked what happens to the bottom 80% of the list, @SamElonJr spelled out that 2.2x is the top 20% against an unranked list in a retrospective test, and Salesdorado published the first independent article that reads the method closely: retrospective, unverified, no sample size, period or definition of a positive reply, and no claim that whole campaigns double. None of these test the model; they question what the number means.</p>
+<p>Still zero real campaign results from anyone outside Instantly. None of the people who promised tests (@krinza, @iamlukethedev, @shiri_shh, @Denche2005, @unfairdotso) have posted, and Instantly has not answered @vladzima, @KI_Vater or @AIinPublic. Separately, @ShubhAgrawal26 said he moved inboxes off Instantly to Inboxkitt at half the price and named Smartlead, plusvibe and sendkit as cheaper senders with better warmup, and Instantly launched a Website Chat Agent, which pushes it from cold email into inbound.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Reach is partner-driven: the day&#x27;s biggest PULSE-1 post is tagged #InstantlyPartner and its replies are templated praise.</li>
+<li>The critique sharpened from &#x27;is 2.2x real&#x27; to &#x27;what does it measure&#x27;: top 20% vs unranked, retrospective, and silence on the bottom 80%.</li>
+<li>First independent article (Salesdorado) lays out the method gaps; still no outside test.</li>
+<li>Promised user tests and open questions to Instantly remain unanswered with four days of trial left.</li>
+<li>Switching talk on infrastructure: cheaper inboxes (Inboxkitt) and senders (Smartlead, plusvibe, sendkit) with better warmup.</li>
+<li>Instantly keeps widening the platform: Website Chat Agent on top of PULSE-1 and the Black Friday bundle.</li></ul>
+  <h3>What this means for cold email</h3><p>The &#x27;send order beats copy&#x27; idea is spreading, but mostly through paid partner posts, and informed readers now push on the obvious gap: if the top 20% get 2.2x, the other 80% get less, so total replies only rise if you can afford to skip or delay the weaker leads. At the same time, the infrastructure layer is unbundling, with operators moving inboxes and warmup to cheaper specialists while Instantly bundles more agents into one platform.</p><h3>What this means for a freelance offer</h3><p>Nobody has posted a real campaign test yet, so a small one is still open ground: rank a niche list, send only the top 20% and a random 20% with the same copy and tracking off, and report positive replies per 1,000 for both. The bottom 80% question is also a ready sales angle: a client who pays per inbox wants to know which leads to cut, and lead scoring plus list cleaning plus cheaper infrastructure (Inboxkitt style inboxes, Smartlead or Instantly as sender) is a service you can sell whatever tool wins.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 to 4 days found no new PULSE-1 posts. Only the Day 2 partner post by Sönke Venjacob came up again. A Weezly company post with its own ICP-scoring backtest was seen but is not about PULSE-1.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> One new independent writeup: Salesdorado (published 26 November, indexed 27 November). Instantly&#x27;s changelog entry for PULSE-1 was also seen.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-promotional">
+  <header class="card-meta">
+    <span class="tag">Promotional</span>
+    <span class="who"><span class="name">Javeriya Ahsan</span> <span class="handle">@AhsanJaveriya</span></span>
+    <span class="when">post · X · 27 November 2026, 2:35 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI built an AI model that doesn&#x27;t write a single cold email</p>
+<p>It still achieved 2.2x the positive replies in testing</p>
+<p>It&#x27;s called PULSE-1.</p>
+<p>Most outbound teams spend hours improving their emails.</p>
+<p>Better subject lines<br>More personalization<br>Smarter follow-ups</p>
+<p>But hardly anyone talks about the order those emails are sent</p>
+<p>You could have 10,000 leads sitting in your CRM</p>
+<p>Some are far more likely to respond positively than others</p>
+<p>Yet most lists get contacted in the order they were uploaded</p>
+<p>Which makes no sense when every send counts</p>
+<p>Instantly&#x27;s new PULSE-1 model is built to change that</p>
+<p>It predicts which leads are most likely to say yes before the first email goes out</p>
+<p>Here&#x27;s what it does:</p>
+<p>&gt; Scores every lead based on the likelihood of a positive reply<br>&gt; Ranks the list so the most promising leads come first<br>&gt; Helps you decide who to contact before using up your sending capacity</p>
+<p>The numbers from Instantly&#x27;s blind test on past campaigns are worth looking at</p>
+<p>Without ranking: 25.7 positive replies per 1,000 leads</p>
+<p>PULSE-1&#x27;s top 20%: 56.2 positive replies per 1,000 leads</p>
+<p>That&#x27;s 2.2x the positive replies.</p>
+<p>Same leads and same emails<br>The difference was who got contacted first</p>
+<p>PULSE-1 now powers Instantly&#x27;s Sales Agent too, helping it prioritize leads more likely to reply</p>
+<p>We&#x27;ve spent years using AI to write better sales emails</p>
+<p>I&#x27;m more interested in what happens when AI helps sales teams decide who should receive them. Especially when there&#x27;s a limit to how many emails you can send.</p>
+<p>PULSE-1 is free for everyone until December 1.</p>
+<p>Try it on your own leads: https://t.co/1WZchIEg8e</p>
+<p>#InstantlyPartner</p>
+  </blockquote>
+  
+  <p class="claim">Partner explainer thread with an 8-second video restating Instantly&#x27;s numbers (25.7 vs 56.2 positive replies per 1,000 leads, top 20%) and the &#x27;order, not wording&#x27; pitch, ending in a referral link.</p>
+  <p class="notes">Tagged #InstantlyPartner, so this is a paid or affiliate post. It was the largest PULSE-1 post of the day (about 15,200 views, 18 likes, 13 replies at collection). Instantly reposted it and replied in its thread. Vendor numbers restated; no own results.</p>
+  <p class="go"><a href="https://x.com/AhsanJaveriya/status/2126248414753304846" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Nizm@x</span> <span class="handle">@Nizmax1</span></span>
+    <span class="when">reply · X · 27 November 2026, 3:36 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@AhsanJaveriya @InstantlyAI Interesting that PULSE-1 doesn&#x27;t write the emails at all. If the gain comes from who you email and when, a lot of teams have been polishing the wrong part.</p>
+  </blockquote>
+  
+  <p class="claim">Takes the partner thread&#x27;s point that the gain comes from who you email and when, and concludes many teams have been optimizing copy instead of targeting.</p>
+  <p class="notes">Reply in the #InstantlyPartner thread. Reasoning restated from the vendor claim; no own test.</p>
+  <p class="go"><a href="https://x.com/Nizmax1/status/2126263804850004073" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">AI In Public</span> <span class="handle">@AIinPublic</span></span>
+    <span class="when">reply · X · 27 November 2026, 4:46 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@AhsanJaveriya @InstantlyAI what about ~ bottom 80% ??</p>
+  </blockquote>
+  
+  <p class="claim">Asks what happens to the bottom 80% of the list, the part the 2.2x headline leaves out.</p>
+  <p class="notes">Reply in the #InstantlyPartner thread. No answer from the author or Instantly at collection time. Same gap Salesdorado and @SamElonJr point to.</p>
+  <p class="go"><a href="https://x.com/AIinPublic/status/2126281478141362328" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Samuel Musk</span> <span class="handle">@SamElonJr</span></span>
+    <span class="when">post · X · 27 November 2026, 7:38 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Instantly&#x27;s PULSE-1 claims 2.2x more positive replies. That&#x27;s its top 20% of ranked leads vs an unranked list, in a retrospective test.</p>
+<p>Better lead ordering is useful. It is not proof your whole campaign will double its replies.</p>
+<p>https://t.co/RgrKNTJcF4</p>
+  </blockquote>
+  
+  <p class="claim">Explains that 2.2x is the top 20% of ranked leads against an unranked list, in a retrospective test, and says that is not proof a whole campaign will double its replies.</p>
+  <p class="notes">Independent caveat post linking instantly.ai/pulse-1. Very low reach (7 views at collection).</p>
+  <p class="go"><a href="https://x.com/SamElonJr/status/2126324754944836038" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-will-try">
+  <header class="card-meta">
+    <span class="tag">Will try it</span>
+    <span class="who"><span class="name">Omri Gonen</span> <span class="handle">@GonenOmri</span></span>
+    <span class="when">post · X · 27 November 2026, 2:46 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>GTM Engineering this week: tools moved into the chat.</p>
+<p>Claude Skills over MCP: wait. Beta.<br>Alta in Claude and ChatGPT: test small.<br>Instantly PULSE-1: try it. Free until Dec 1.<br>Cloudflare Search for Agents: only if you measure.</p>
+<p>First decide who approves. Then let a tool send.</p>
+  </blockquote>
+  
+  <p class="claim">Weekly GTM engineering roundup verdict: &#x27;Instantly PULSE-1: try it. Free until Dec 1.&#x27; alongside Claude Skills over MCP, Alta and Cloudflare Search for Agents.</p>
+  <p class="notes">Recommendation to test, not a result. Low reach (26 views).</p>
+  <p class="go"><a href="https://x.com/GonenOmri/status/2126251378280411207" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">橋本 太一 | CRM x AI Lover</span> <span class="handle">@taichhashimoto</span></span>
+    <span class="when">post · X · 27 November 2026, 8:00 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>営業メール、誰に先に送るかで結果が変わりませんか。</p>
+<p>Instantlyが営業向けの独自AIモデル「PULSE-1」を公開。過去の営業のやり取りから、前向きな返信をくれそうなリードを予測して順位付け。AI Sales Agentが見込みの高い相手から先に連絡します。</p>
+<p>送る数より、送る順番。 https://t.co/OQEBPB0TuV</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: Paraphrase: Doesn&#x27;t who you email first change the results? Instantly released its own sales AI model PULSE-1. It predicts from past sales conversations which leads are likely to reply positively and ranks them; the AI Sales Agent contacts the most promising first. Not how many you send, but the order you send in.</p>
+  <p class="claim">Japanese explainer quoting the launch post: PULSE-1 ranks leads by likelihood of a positive reply so the AI Sales Agent contacts the best ones first. Closing line: send order matters more than send volume.</p>
+  <p class="notes">Japanese post; a second post in the same thread (2126149220415524974) gives the 123-workspace, 56.2 vs 25.7 figures and cites Instantly as the source. Vendor claim restated.</p>
+  <p class="go"><a href="https://x.com/taichhashimoto/status/2126149219148849497" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Shubh Agrawal</span> <span class="handle">@ShubhAgrawal26</span></span>
+    <span class="when">reply · X · 27 November 2026, 12:15 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>plenty of good providers out there.</p>
+<p>for inboxes and domains, ive moved to @Inboxkitt ($2.50 per inbox instead of $5 per inbox) and a gorgeous api</p>
+<p>and the flexibility to use them anywhere you like.</p>
+<p>for senders - @smartlead_ai , plusvibe or sendkit</p>
+<p>all three have better warm up pools and senders AND wayy cheaper.</p>
+  </blockquote>
+  
+  <p class="claim">Says he has moved inboxes and domains off Instantly to Inboxkitt ($2.50 per inbox instead of $5) and names Smartlead, plusvibe or sendkit as senders with &#x27;better warm up pools and senders AND wayy cheaper.&#x27;</p>
+  <p class="notes">Not about PULSE-1. Reply in a thread whose opening post could not be read (deleted or restricted). Shows switching talk around Instantly on pricing and warmup the same week as the launch. Competitor reps (Salesforge and others) piled in with pitches; those were not logged.</p>
+  <p class="go"><a href="https://x.com/ShubhAgrawal26/status/2126032225863180553" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 27 November 2026, 2:13 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Your website just got its own AI sales rep.⚡</p>
+<p>Our new Website Chat Agent engages visitors, answers questions, qualifies leads, and drives them toward a demo, signup, or any goal you set.</p>
+<p>Turn more website visitors into customers with AI. https://t.co/sQLrY5Lw5A</p>
+  </blockquote>
+  
+  <p class="claim">Instantly launches a Website Chat Agent that engages visitors, qualifies leads and pushes them toward a demo or signup.</p>
+  <p class="notes">Not PULSE-1, but a new Instantly product on Day 3 that extends it from cold email into inbound site chat. Vendor announcement only.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2126243093146112032" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Salesdorado</span> <span class="handle">@salesdorado.com</span></span>
+    <span class="when">article · Web · </span>
+  </header>
+  <blockquote>
+    <p>These figures deserve a careful read, for three reasons. - The test is retrospective. It looks at replies already received, not at new campaigns sent with and without PULSE-1. - Nobody outside the company has checked it. Instantly publishes neither the sample size, nor the period, nor its definition of a positive reply, nor the instructions given to the competing models. - The « 2.2 times » compares the top of the ranking with an unsorted list. It doesn’t say your campaigns will double their replies.</p>
+  </blockquote>
+  
+  <p class="claim">Independent news writeup. Explains the 123-workspace retrospective test, lists the model comparison (Fable 5.1 9% fewer, GPT-6 Astra 18% fewer positive replies than PULSE-1; 0.6 s vs 4.9 s and 2 s per lead) and sets out three reasons for caution. Also notes the same livestream launched five other features including a newsletter module.</p>
+  <p class="notes">Published 26 November, indexed 27 November, so it was not seen on Day 2. First independent article that critically reads the method. Restates vendor numbers; does not test the model.</p>
+  <p class="go"><a href="https://salesdorado.com/en/news/instantly-pulse-1-ai-model-prospecting" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-4">
+  <h2>Day 4: Day 4 · 28 November 2026</h2>
+  <p class="when-collected">Collected 28 November 2026, 9:35 pm, Asia/Karachi. From the end of the Day 3 window (about 9:25 pm on 27 November) to about 9:30 pm on 28 November, Asia/Karachi.</p>
+  <p class="count-line">14 relevant third-party posts found on X. 3 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 1.</p>
+  <div class="synthesis">
+    <p>Volume dropped from about 21 to 14 third-party X posts, and 12 of the 14 are one-line praise from AI-branded accounts, mostly still replying under Friday&#x27;s #InstantlyPartner thread. Instantly itself posted nothing about PULSE-1 in the window; its feed moved to GPT-6.2 and Meta hardware chatter. The launch is losing organic momentum with three days of the free window left.</p>
+<p>The only substantive X post was a reply suggesting that reply-odds ranking is just step one and should be stacked with timing signals (new hire, funding, open role) and re-ranked weekly. Off X, Revenue Hub published the second independent article that reads the method critically: company-reported numbers, historical data only, no post-trial price, and a warning that a model trained mostly on English campaigns may not hold in Spanish-speaking markets. It recommends a 4 to 6 week ordered vs unordered test measured on meetings and pipeline.</p>
+<p>Still zero real campaign results from anyone outside Instantly. The 2.2x and the top-20% chart figures remain Instantly&#x27;s own retrospective test. None of the people who promised tests (@krinza, @iamlukethedev, @shiri_shh, @Denche2005, @unfairdotso) have posted, and Instantly has not answered @vladzima or @KI_Vater.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Volume is fading: 14 posts, nearly all templated praise under one partner thread, and no new Instantly posts about PULSE-1.</li>
+<li>Second independent writeup (Revenue Hub, Spanish) repeats the method caveats and adds a new one: English-trained model, untested in other markets.</li>
+<li>Critics now ask for outcome metrics (meetings, pipeline) rather than positive replies.</li>
+<li>Ranking plus timing signals and weekly re-ranking is the one practitioner idea that extends the pitch.</li>
+<li>Promised user tests and open questions to Instantly remain unanswered.</li></ul>
+  <h3>What this means for cold email</h3><p>The &#x27;order before copy&#x27; framing has landed as a talking point, but four days in it is carried by partner posts and two careful articles, not by operators showing numbers. The bar is moving from &#x27;more positive replies&#x27; to &#x27;more meetings and pipeline&#x27;, and from static fit scores to fit plus a fresh timing reason, which is where signal-based outbound (Clay style triggers) already lives.</p><h3>What this means for a freelance offer</h3><p>There is still no public outside test, and the trial ends 1 December, so a quick ranked vs random top-20% send on one niche list is still a credible first-mover post. For Pakistani or non-English targets, Revenue Hub&#x27;s point is a direct angle: you can say vendor scores are trained on English campaigns and offer local testing. Pairing fit scores with timing triggers and weekly re-ranking matches the Lena lead-list setup (fit score plus cited trigger columns) and is easy to sell as a service whatever tool wins.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 days found no PULSE-1 posts. A Matt Rosenthal LinkedIn article (26 November) argues that a better-ordered lead list is worth little on its own, but it does not mention Instantly or PULSE-1, so it is not logged.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> One newly seen independent writeup: Revenue Hub (revenuehublatam.com, Spanish, published 26 November). Otherwise only Instantly help and API docs and a third-party pricing page.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Lilith Li 📍🇯🇵🇺🇸🇬🇧</span> <span class="handle">@LilithLiJapan</span></span>
+    <span class="when">post · X · 28 November 2026, 12:09 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Instantly has launched PULSE-1, a new small model designed for its agentic marketing platform, according to @InstantlyAI. The company positions the model as able to reason independently and use the tools within its product environment.</p>
+<p>This is worth watching because specialised https://t.co/WqCjYKN6WA</p>
+  </blockquote>
+  
+  <p class="claim">News-style summary that calls PULSE-1 a small model built for Instantly&#x27;s agentic platform, able to reason and use the tools inside the product.</p>
+  <p class="notes">Restates Instantly&#x27;s positioning; no own test. Only standalone (non-reply) third-party PULSE-1 post in the window.</p>
+  <p class="go"><a href="https://x.com/LilithLiJapan/status/2126392883502559327" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Hypergrowth SI</span> <span class="handle">@HypergrowthSI</span></span>
+    <span class="when">reply · X · 28 November 2026, 12:13 am, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@AhsanJaveriya @InstantlyAI Ranking by reply odds is step one. Stack a timing signal on top (new hire, funding, job post for the role you sell to) and re-rank weekly, because a lead&#x27;s odds decay. Best list isn&#x27;t best fit. It&#x27;s best fit with a reason to talk this month.</p>
+  </blockquote>
+  
+  <p class="claim">Reply in the @AhsanJaveriya partner thread arguing reply-odds ranking is only step one: layer timing signals (new hire, funding, job post for the role) and re-rank weekly because a lead&#x27;s odds decay.</p>
+  <p class="notes">Practitioner-style refinement, not a test. Account is very small (2 followers), so treat as one opinion.</p>
+  <p class="go"><a href="https://x.com/HypergrowthSI/status/2126393981852586141" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">Revenue Hub</span> <span class="handle">@revenuehublatam.com</span></span>
+    <span class="when">article · Web · </span>
+  </header>
+  <blockquote>
+    <p>Son cifras de la propia compañía, sin una verificación independiente publicada, y medidas sobre datos históricos, no en campañas nuevas.</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: Paraphrase: these are the company&#x27;s own figures, with no published independent verification, measured on historical data rather than new campaigns. The article adds that a model trained mostly on English campaigns may behave differently in Spanish-speaking markets, so 2.2x must be tested locally.</p>
+  <p class="claim">Spanish-language B2B GTM news writeup for Latin America. Flags self-reported numbers, historical-only test, undisclosed post-trial pricing, possible weaker fit for non-English markets, and data protection rules; recommends a 4 to 6 week ordered vs unordered list experiment measured on meetings and pipeline, not just positive replies.</p>
+  <p class="notes">Published 26 November, indexed 27 November, not seen on Day 3. Second independent article that reads the method critically, and the first to raise the non-English market question.</p>
+  <p class="go"><a href="https://www.revenuehublatam.com/noticias/gtm-b2b/instantly-lanza-pulse-1-modelo-ia-prioriza-leads-2-2-veces-respuestas-26-11-26" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-5">
+  <h2>Day 5: Day 5 · 29 November 2026</h2>
+  <p class="when-collected">Collected 29 November 2026, 9:40 pm, Asia/Karachi. From the end of the Day 4 window (about 9:20 pm on 28 November) to about 9:30 pm on 29 November, Asia/Karachi.</p>
+  <p class="count-line">4 relevant third-party posts found on X. 1 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 0.</p>
+  <div class="synthesis">
+    <p>Volume fell again, from 14 to 4 third-party X posts, and all four are one-line praise replies under the same #InstantlyPartner thread from 26 November, mostly from AI-branded accounts. Instantly itself posted nothing at all in the window, there were no new replies or quotes on the launch post, and LinkedIn, Reddit and the open web added nothing new. G2 has no review that mentions PULSE-1.</p>
+<p>The launch has gone quiet two days before the free window closes. There are still zero campaign results from anyone outside Instantly: the 2.2x and the top-20% chart figures remain Instantly&#x27;s own retrospective test. None of the people who promised tests (@krinza, @iamlukethedev, @shiri_shh, @Denche2005, @unfairdotso) have posted, and Instantly has still not answered @vladzima or @KI_Vater.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Organic buzz is close to zero: 4 templated replies, no Instantly posts, no new quotes.</li>
+<li>The repeated line is still &#x27;order matters more than copy&#x27;, with no one showing data.</li>
+<li>No user test, no review and no independent writeup surfaced in the window.</li>
+<li>Promised tests and open questions to Instantly remain unanswered with two days of the trial left.</li></ul>
+  <h3>What this means for cold email</h3><p>Five days in, PULSE-1 has become a talking point rather than a practice. The idea of ranking leads by reply odds before sending is now familiar, but nobody outside Instantly has shown it working, so the cold email conversation has not actually shifted from copy and deliverability to ordering yet.</p><h3>What this means for a freelance offer</h3><p>The gap is still open: a simple ranked vs unranked send on one niche list, reported on meetings rather than replies, would be one of the first public outside tests, but it needs to start before the trial ends on 1 December. Otherwise the safer angle is the tool-agnostic one already in the Lena setup: fit scores plus a cited timing trigger, which works whatever ranking model wins.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 days found no posts about PULSE-1. The Matt Rosenthal article from Day 4 still shows up but does not mention Instantly.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> No new independent writeups. The G2 Instantly reviews page (updated 27 November) has no review that mentions PULSE-1.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">AntonioAI</span> <span class="handle">@AI_with_Antonio</span></span>
+    <span class="when">reply · X · 29 November 2026, 2:59 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@AhsanJaveriya @InstantlyAI Interesting shift in outbound strategy, sometimes improving targeting and timing matters far more than writing the perfect email</p>
+  </blockquote>
+  
+  <p class="claim">Reply under the @AhsanJaveriya #InstantlyPartner thread: frames PULSE-1 as a shift toward targeting and timing over writing the perfect email.</p>
+  <p class="notes">Featured only as the representative example of the day&#x27;s remaining chatter. One line, no use or results.</p>
+  <p class="go"><a href="https://x.com/AI_with_Antonio/status/2126979232765251961" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-6">
+  <h2>Day 6: Day 6 · 30 November 2026</h2>
+  <p class="when-collected">Collected 30 November 2026, 9:35 pm, Asia/Karachi. From the end of the Day 5 window (about 9:20 pm on 29 November) to about 9:30 pm on 30 November, Asia/Karachi.</p>
+  <p class="count-line">3 relevant third-party posts found on X. 4 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 0.</p>
+  <div class="synthesis">
+    <p>Volume stayed near zero: 3 third-party X posts, none of them from a user who ran PULSE-1. One is another one-line reply under the same #InstantlyPartner thread, one is a thread on which sales jobs AI will hit hardest that uses PULSE-1 as the example of software doing an SDR&#x27;s prospect-picking, and one is a Spanish AI news roundup that lists it in a sentence. LinkedIn, Reddit and the open web added nothing new.</p>
+<p>Instantly&#x27;s own messaging moved on. Its 30 November posts were the last day of Black Friday, which lists &#x27;Free access to PULSE-1&#x27; as one perk beside 20% off plans, and a new product, Instantly Build, an AI landing page and lead magnet builder. On the eve of the free window closing there are still zero outside campaign results: the 2.2x and the top-20% chart figures remain Instantly&#x27;s own retrospective test, nobody who promised a test has posted, and Instantly has not answered @vladzima or @KI_Vater.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>Organic buzz is effectively over: 3 passing mentions, no new replies or quotes on the launch post.</li>
+<li>The one new framing is labour, not results: PULSE-1 cited as proof that half an SDR&#x27;s job (choosing who to email first) is automatable.</li>
+<li>Instantly now treats PULSE-1 as a sales perk inside the Black Friday bundle and has shifted attention to Instantly Build.</li>
+<li>Promised tests and open questions to Instantly are still unanswered with one day of the free window left.</li></ul>
+  <h3>What this means for cold email</h3><p>Six days in, PULSE-1 has become a line item in Instantly&#x27;s pitch rather than something practitioners are showing off. The idea it spread is real, though: &#x27;who to email first&#x27; is now being described as a job AI does, which pushes the cold email conversation toward list ranking and timing as product features, even without public proof yet. Instantly Build also shows the stack widening from sending into landing pages, so all-in-one bundles are the direction.</p><h3>What this means for a freelance offer</h3><p>The public test window is basically closed, so the ranked vs unranked experiment is no longer a timely content play. The durable angle for the cold email and automation offer is to sell the prioritisation layer as a service that is tool-agnostic (fit score plus a cited timing trigger, as in the Lena setup), and to use the &#x27;AI now picks who to email first&#x27; framing as a talking point with prospects while being clear that the only numbers so far are Instantly&#x27;s own.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com for the last 3 days found no posts about PULSE-1. Results were general AI SDR, CRM funding and cold email sequence articles that do not mention it.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found in the last 7 days.</p><p><strong>Web.</strong> No new independent writeups about PULSE-1. A 30 November 100xfounder.com roundup of best cold email tools recommends Instantly but does not mention PULSE-1, and an enrich.so comparison page is a competitor page.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">Eugene Kadzin</span> <span class="handle">@genokadzin</span></span>
+    <span class="when">reply · X · 30 November 2026, 6:09 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>Pay is BLS + Bridge Group. &quot;Cooked&quot; is Microsoft&#x27;s AI score for each job. SDR is my own call, it&#x27;s not in their study. Half of an SDR&#x27;s day is picking who to email first, and Instantly just shipped a model that does exactly that (PULSE-1)</p>
+  </blockquote>
+  
+  <p class="claim">In a &#x27;how cooked is your sales job?&#x27; thread, uses PULSE-1 as the example of AI taking over the SDR task of choosing who to email first.</p>
+  <p class="notes">Opinion framing about SDR job exposure; the SDR rating is the author&#x27;s own call, not from the cited study. No use of PULSE-1 claimed. 16 views at collection.</p>
+  <p class="go"><a href="https://x.com/genokadzin/status/2127389518491779123" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-amplifying">
+  <header class="card-meta">
+    <span class="tag">Amplifying the launch</span>
+    <span class="who"><span class="name">David Bracamonte</span> <span class="handle">@bracamontedavid</span></span>
+    <span class="when">post · X · 30 November 2026, 2:06 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>IA al día · Edición 009. Omneky anuncia campañas con un agente continuo; Walmart permite comprar con Muse de Meta; Instantly prioriza prospectos con PULSE-1. Tres claves de la semana, en cuatro imágenes. #IA https://t.co/YdInNGhbAs</p>
+  </blockquote>
+  <p class="para-en">English paraphrase: Paraphrase: AI daily, issue 009. Omneky announces campaigns run by a continuous agent; Walmart lets people buy through Meta&#x27;s Muse; Instantly prioritises prospects with PULSE-1. Three key items of the week in four images.</p>
+  <p class="claim">Spanish-language AI news roundup listing PULSE-1 as one of the week&#x27;s three items.</p>
+  <p class="notes">News mention only, restates the vendor description. 9 views at collection.</p>
+  <p class="go"><a href="https://x.com/bracamontedavid/status/2127328415569105174" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 30 November 2026, 5:43 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>It&#x27;s the LAST DAY to grab our Black Friday deals. ⚡ - 20% off all subscriptions - 30% off Done-For-You inboxes - Free Done-For-You domains - Free access to PULSE-1, our new AI model for sales Finish Q4 strong and get a head start on 2027.</p>
+  </blockquote>
+  
+  <p class="claim">Instantly lists free PULSE-1 access as one perk of its Black Friday bundle on the last day of the sale.</p>
+  <p class="notes">Vendor promo. Shows PULSE-1 now positioned as a deal sweetener; does not say what happens to access after 1 December.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2127383024660549653" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">Instantly.ai</span> <span class="handle">@InstantlyAI</span></span>
+    <span class="when">post · X · 30 November 2026, 3:02 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>You can now play Inbox Snake while Instantly builds your landing page. 🐍 Introducing Instantly Build 🙌 - Head to the Build section in Instantly. - Use a simple prompt to create a personalized landing page or lead magnet in a matter of minutes.</p>
+  </blockquote>
+  
+  <p class="claim">Instantly launches Instantly Build, a prompt-based builder for personalised landing pages and lead magnets.</p>
+  <p class="notes">Not PULSE-1. Quote is the opening of the post. Second new product since launch week, after the Website Chat Agent.</p>
+  <p class="go"><a href="https://x.com/InstantlyAI/status/2127342454659543292" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+<section class="day" id="day-7">
+  <h2>Day 7: Day 7, trial ends · 1 December 2026</h2>
+  <p class="when-collected">Collected 1 December 2026, 9:40 pm, Asia/Karachi. From the end of the Day 6 window (about 9:20 pm on 30 November) to about 9:35 pm on 1 December, Asia/Karachi.</p>
+  <p class="count-line">2 relevant third-party posts found on X. 3 are shown below, including the official launch post. LinkedIn 0, Reddit 0, independent web writeups 1.</p>
+  <div class="synthesis">
+    <p>The free window closed on 1 December with almost no public trace. Only 2 third-party X posts touched PULSE-1 or its idea: one more templated reply restating the 2.2x under the #InstantlyPartner thread, and one reply from a small account that argues the other way, saying it would rather target an account that is &#x27;actually doing something&#x27; (signal-based) than trust &#x27;a model guessing who&#x27;ll say yes&#x27;. A one-line mention in a weekly AI tools roundup was the only new web item. LinkedIn and Reddit had nothing.</p>
+<p>Instantly itself did not post about PULSE-1 on the last free day, and did not announce an extension. Its posts promoted the Inbound Agent, Instantly Build and an xAI forecasting story. The most substantive post came from inside Instantly: @HarveyLeGTMguy (Instantly VIP, 200,000 emails a day across the accounts he manages) says cold outbound at scale is still fundamentals, credits AI reply agents with performing as well as most human SDRs, and lists &#x27;how I&#x27;m applying ... our new PULSE launch&#x27; only as upcoming content. That is an insider claim, not an independent result. The 2.2x and the top-20% chart figures remain Instantly&#x27;s own retrospective test, nobody who promised a test has posted results, and the questions from @vladzima and @KI_Vater are still unanswered.</p>
+  </div>
+  <h3>Themes today</h3><ul class="themes"><li>The free window ended with no outside campaign results, no Instantly recap and no extension announced.</li>
+<li>The one real argument today is signal-based targeting versus predictive scoring, and the commenter sided with signals.</li>
+<li>Even an Instantly insider&#x27;s playbook treats PULSE-1 as future content and puts the weight on fundamentals and AI reply agents.</li>
+<li>Independent AI SDR testing is starting elsewhere: @UnscaledAI says it will grade one tool on 100 real leads by hand.</li></ul>
+  <h3>What this means for cold email</h3><p>PULSE-1&#x27;s lasting effect is vocabulary, not proof: &#x27;who to email first&#x27; is now a product category, and the debate has moved to whether that ranking should come from a model&#x27;s prediction or from visible buying signals. Practitioners at volume still describe the craft as infrastructure, offer, copy, ICP and speed to lead, with AI reply agents as the part that is actually changing day to day work.</p><h3>What this means for a freelance offer</h3><p>Sell prioritisation as signals plus fit, not as a black-box score: a fit score and a cited timing trigger per lead (the Lena setup) answers exactly the objection raised today, and it works whichever sending tool a client uses. Speed to lead and AI reply handling are the second hook, since that is where even Instantly&#x27;s own operators say results are coming from.</p>
+  <div class="coverage">
+    <p><strong>LinkedIn.</strong> Keenable search of linkedin.com since 29 November found no posts about PULSE-1. Results were generic SMB automation and unrelated &#x27;Pulse&#x27; product pages.</p><p><strong>Reddit.</strong> No Reddit threads about Instantly PULSE-1 were found.</p><p><strong>Web.</strong> One new roundup: thetoolnerd.com &#x27;AI Tools I Discovered This Week (Dec 1, 2026)&#x27; lists PULSE-1 in one line through a referral link. Other results were Instantly API docs and general cold email tool lists that do not mention PULSE-1.</p>
+  </div>
+  <div class="cards">
+    
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">manishXsawale</span> <span class="handle">@manishXsawale</span></span>
+    <span class="when">reply · X · 1 December 2026, 12:28 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>@InstantlyAI wait predictive prospecting is underhyped?? i&#x27;d honestly flip that one with signal-based. i&#x27;ll take an account that&#x27;s actually doing something over a model guessing who&#x27;ll say yes</p>
+  </blockquote>
+  
+  <p class="claim">Reply to Instantly&#x27;s 30 November GTM strategy chart (https://x.com/InstantlyAI/status/2127361450406510848). Disputes that predictive prospecting, the category PULSE-1 sits in, is underhyped and prefers signal-based targeting.</p>
+  <p class="notes">Does not name PULSE-1; the link to it is our reading of &#x27;predictive prospecting&#x27;. Very small account, opinion only.</p>
+  <p class="go"><a href="https://x.com/manishXsawale/status/2127666216252924064" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-official">
+  <header class="card-meta">
+    <span class="tag">Official</span>
+    <span class="who"><span class="name">HarveyLeGTMguy</span> <span class="handle">@HarveyLeGTMguy</span></span>
+    <span class="when">post · X · 1 December 2026, 5:14 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>I was honestly against AI reply agents for the longest time (don&#x27;t tell Aaron 🤫). But after testing it at @InstantlyAI and rolling it out for new clients, it performs as well as most human SDRs, and better for many clients. ... 👉 How I&#x27;m applying frontier AI GTM models from Instantly like our new PULSE launch.</p>
+  </blockquote>
+  
+  <p class="claim">Instantly VIP operator (25 million cold emails over 5 years, 200,000 a day now) says outbound at scale is fundamentals: infrastructure, offers, copy, ICP via SuperSearch plus Claude, and replies within 5 minutes. Says AI reply agents match most human SDRs. PULSE-1 appears only as promised future content. Instantly reposted it.</p>
+  <p class="notes">Insider, not independent: he writes &#x27;our new PULSE launch&#x27;. No PULSE-1 results shared. Reply-agent claim is his own, no numbers.</p>
+  <p class="go"><a href="https://x.com/HarveyLeGTMguy/status/2127738018719285666" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+
+<article class="card sent-questioning">
+  <header class="card-meta">
+    <span class="tag">Questioning</span>
+    <span class="who"><span class="name">UnscaledAI</span> <span class="handle">@UnscaledAI</span></span>
+    <span class="when">post · X · 1 December 2026, 6:01 pm, Asia/Karachi</span>
+  </header>
+  <blockquote>
+    <p>We checked the websites of 20 AI SDR tools. 5 make you book a demo first. 13 let you sign up and test it yourself today. 18 of the 20 show off a customer result, like &quot;$21M pipeline in 90 days.&quot; That&#x27;s a showcase customer. Yours comes from your leads. ... Thursday we run one on 100 real leads and grade every result by hand.</p>
+  </blockquote>
+  
+  <p class="claim">Comparison of 20 AI SDR tools by sign-up friction; the reply names Instantly and Smartlead among the 13 free to try. Promises a hand-graded test on 100 real leads.</p>
+  <p class="notes">Not about PULSE-1. Filed as landscape context: the first outside group in this log promising a real-lead test, of an unnamed tool. Tiny account.</p>
+  <p class="go"><a href="https://x.com/UnscaledAI/status/2127749835373896031" rel="noopener noreferrer">Open original post</a></p>
+</article>
+
+  </div>
+</section>
+
+
+    
+<section class="wrapup" id="wrap-up">
+  <h2>7-day wrap-up</h2>
+  <p>Seven days, one shape. Public talk about PULSE-1 peaked on launch day and the morning after (35 and then 98 third-party X posts, the second figure a lower bound), then fell to 19, 21, 14, 4, 3 and 2. About 196 third-party X posts in total, plus 1 LinkedIn partner post, 4 independent web writeups or roundups worth filing, and zero Reddit threads. Much of the early volume was seeded: a creator-marketing operator took credit for launch reach, and from Day 3 most posts sat under one #InstantlyPartner thread full of templated replies.</p>
+<p>Overall sentiment was positive but shallow. Almost all of it was amplifying: people restating &#x27;it ranks who to email first, not what to write&#x27; and the 2.2x. The useful voices were sceptical: @vladzima and @KI_Vater asked what drives the ranking and what winning leads have in common (never answered), two independent writeups (Salesdorado and Revenue Hub) flagged the retrospective method and English-only training, and today&#x27;s reply preferred buying signals over a predictive score. Several people said they would run a campaign this week, including @krinza with a promised A/B test. None posted results.</p>
+<p>Which claims held up: none were tested in public. The 2.2x is still Instantly&#x27;s retrospective comparison of a ranked top slice against an unranked list, and the benchmark chart (top 20%: PULSE-1 120.8, Jev 115.1, Fable 5.1 110.7, GPT-6-Astra 102.5 positive replies per 1,000 leads) shows a much narrower lead over other models. The 25.7 to 56.2 per 1,000 leads figures Instantly shared on Day 2 are from the same historical tests. Nothing in seven days verifies or refutes them. Instantly moved on fast: by Day 6 PULSE-1 was a Black Friday perk, and the week ended with Instantly Build, the Inbound Agent and no PULSE-1 recap or extension.</p>
+<p>What changed in the cold email conversation: the frame, not the results. Lead prioritisation (who to email first, and when) is now discussed as a product feature next to copy and deliverability, and the live argument is model prediction versus visible signals. Volume operators, including one inside Instantly, still say results come from fundamentals and speed to lead, with AI reply agents the part actually changing daily work. Platforms are bundling outward, from sending into chat agents and landing pages.</p>
+<p>For a freelance cold email and automation offer: do not sell against PULSE-1 or wait for its proof. Sell the prioritisation layer as a tool-agnostic service, a fit score plus a cited timing trigger per lead, with a rejects list that shows the reasoning, which answers the black-box objection directly. Pair it with speed-to-lead and reply handling, where clients feel results fastest. If a client is on Instantly, offer a simple ranked versus unranked split on their own list as a paid test, since that is the evidence the market still does not have.</p>
+</section>
+
+
+    <footer class="site">
+      <p>This is a public-reaction log, not an Instantly product page and not an endorsement. Quotes are from public posts, kept in the authors' own words. Official performance claims, including 2.2x more positive replies and the top-20% benchmark figures, come from Instantly or from people restating Instantly's test. They have not been independently verified here.</p>
+      <p>Source launch post: <a href="https://x.com/InstantlyAI/status/2125288554951520645" rel="noopener noreferrer">https://x.com/InstantlyAI/status/2125288554951520645</a>. Official try link in that post: <a href="https://refer.instantly.ai/PULSE-1" rel="noopener noreferrer">refer.instantly.ai/PULSE-1</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

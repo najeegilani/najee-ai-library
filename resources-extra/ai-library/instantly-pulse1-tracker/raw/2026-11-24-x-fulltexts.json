@@ -1,0 +1,222 @@
+[
+  {
+    "id": "2125289015519990182",
+    "handle": "iamlukethedev",
+    "created": "2026-11-24T18:02:41.000Z",
+    "text": "Most outbound advice is about the email. Subject lines, openers, personalization.\n\nPULSE-1 did not change a single word. It ranked the leads before the first send, and its top picks got 2.2x more positive replies than an unranked list.\n\nThe biggest lever in outbound might be who you contact, not what you write.",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/instantlyai/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/instantlyai/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 213,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125289131982872751",
+    "handle": "mathieuhq",
+    "created": "2026-11-24T18:03:09.000Z",
+    "text": "un modèle ia entraîné uniquement pour la vente vient de battre Jev, Fable 5.1 et GPT-6-Astra sur la prospection\n\nPULSE-1, chez Instantly, a un seul job : repérer quels leads ont le plus de chances de dire oui\n\nsur les mêmes campagnes, en aveugle, ses choix ont généré plus de réponses positives que ceux des trois gros modèles\n\nje pense que les modèles spécialisés sur un problème précis vont devenir de plus en plus compétitifs",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/instantlyai/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/instantlyai/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 90,
+      "like_count": 4,
+      "quote_count": 0,
+      "reply_count": 0,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125289820444647834",
+    "handle": "0xrinx",
+    "created": "2026-11-24T18:05:53.000Z",
+    "text": "everyone's trying to write better cold emails with AI\n\n@InstantlyAI did the opposite. PULSE-1 doesn't touch the copy, it just ranks who to send to. result: 2.2x more positive replies\n\na model trained only on sales beating frontier models at this is the real story. narrow ai might be winning the focused jobs",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 139,
+      "like_count": 11,
+      "quote_count": 0,
+      "reply_count": 6,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125290205439811929",
+    "handle": "droidbuilds",
+    "created": "2026-11-24T18:07:25.000Z",
+    "text": "A specialized sales model trained on billions of real outreach interactions just beat GPT-6-Astra and Fable 5.1 in a blind test.\n\nInstead of generating more cold email copy, Instantly's PULSE-1 scores and ranks leads before a campaign even launches pulling 120.8 positive replies per 1,000 leads compared to 102.5 for GPT-6-Astra and 110.7 for Fable 5.1 using the exact same emails.\n\nNarrow models trained on deep proprietary data quietly outperforming giant general models is where applied AI gets really interesting.",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 228,
+      "like_count": 20,
+      "quote_count": 0,
+      "reply_count": 15,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125292253165846579",
+    "handle": "RosoAI",
+    "created": "2026-11-24T18:15:33.000Z",
+    "text": "Bon les gars, tout le monde essaie d'écrire des meilleurs mails de prospection avec l'IA, alors que le vrai levier c'est peut-être juste de choisir les bonnes personnes à qui écrire vous voyez ?\n\nC'est ce que fait PULSE-1, le nouveau modèle d'Instantly : avant même d'envoyer ta campagne, il note chacun de tes leads et te dit lesquels ont le plus de chances de te répondre positivement\n\nCe qui est pas mal c'est que dans leur test à l'aveugle, sur les mêmes campagnes et sans changer un seul mot des mails, il a fait mieux que Fable 5.1 et GPT-6-Astra, avec jusqu'à 2,2x plus de réponses positives qu'une liste pas triée\n\nFranchement ça confirme ce que je pense depuis un moment, un modèle entraîné sur un seul job avec des données que personne d'autre a, ça peut battre les gros modèles généralistes et c'est logique\n\nC'est gratuit à tester jusqu'au 1er décembre 👇\nhttps://t.co/rjRTkilSq1",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 36,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125291134528442521",
+    "handle": "antinertia",
+    "created": "2026-11-24T18:11:07.000Z",
+    "text": "Cold email isn’t a copywriting problem anymore. It’s a targeting problem.\n\nInstantly just trained an AI model on billions of sales interactions to predict who’s most likely to reply positively.\n\nThe result? 2.2x more positive replies without changing a single word of the emails.\n\nTheir new model, PULSE-1, even outperformed GPT-6-Astra and other leading AI models in their benchmark.\n\nSame emails. Same sending volume. Better leads.\n\nThe next big unlock in outbound won’t be sending more emails. \nIt’ll be knowing exactly who to send them to.",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/instantlyai/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/instantlyai/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 147,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 2,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125289276976062785",
+    "handle": "NovaXCode",
+    "created": "2026-11-24T18:03:44.000Z",
+    "text": "99% of AI sales tools just write more cold emails.\n\n​PULSE-1 scores leads before sending and pulled 2.2x more positive replies without changing a single word.\n\n​Targeting beats copy every time. https://t.co/TOKKqTf1Xa",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 174,
+      "like_count": 10,
+      "quote_count": 1,
+      "reply_count": 3,
+      "repost_count": 1
+    }
+  },
+  {
+    "id": "2125289783077552537",
+    "handle": "vladzima",
+    "created": "2026-11-24T18:05:44.000Z",
+    "text": "in @InstantlyAI's blind test, 4 models ranked leads from past cold email campaigns. the email did not change. PULSE-1's top 20% averaged 120.8 positive replies per 1,000 leads vs 102.5 for GPT-6-Astra.\n\nplease put me in the other 80% for SEO pitches. https://t.co/KUucTNBcs9 https://t.co/wEVpBfrYgf",
+    "urls": [
+      {
+        "expanded": "https://x.com/vladzima/status/2125289783077552537/photo/1",
+        "title": null,
+        "display": "pic.x.com/KUucTNBcs9"
+      },
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 15,
+      "like_count": 2,
+      "quote_count": 0,
+      "reply_count": 0,
+      "repost_count": 1
+    }
+  },
+  {
+    "id": "2125290299346043298",
+    "handle": "KI_Vater",
+    "created": "2026-11-24T18:07:48.000Z",
+    "text": "Instantly says PULSE-1 picked leads that got more positive replies in its test on past campaigns, with the email copy held fixed. I'd like to see what those leads had in common. https://t.co/2yJQXMogrs",
+    "urls": [
+      {
+        "expanded": "https://twitter.com/InstantlyAI/status/2125288554951520645",
+        "title": null,
+        "display": "x.com/InstantlyAI/st…"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 51,
+      "like_count": 13,
+      "quote_count": 0,
+      "reply_count": 8,
+      "repost_count": 0
+    }
+  },
+  {
+    "id": "2125288554951520645",
+    "handle": "InstantlyAI",
+    "created": "2026-11-24T18:00:52.000Z",
+    "text": "PULSE-1 is here! 💥\n\nOur proprietary AI Sales model trained on billions of GTM data which gets you up to 2.2x more positive replies.\n\nOnly available in Instantly and now free to try until December 1. Try it here: https://t.co/tduxSqaAqL https://t.co/CszAOHU1iJ",
+    "urls": [
+      {
+        "expanded": "https://refer.instantly.ai/PULSE-1",
+        "title": "PULSE-1: AI Lead Scoring Model for Sales | Instantly",
+        "display": "refer.instantly.ai/PULSE-1"
+      },
+      {
+        "expanded": "https://x.com/InstantlyAI/status/2125288554951520645/video/1",
+        "title": null,
+        "display": "pic.x.com/CszAOHU1iJ"
+      }
+    ],
+    "metrics": {
+      "bookmark_count": 21,
+      "impression_count": 1343,
+      "like_count": 34,
+      "quote_count": 17,
+      "reply_count": 21,
+      "repost_count": 3
+    }
+  }
+]
