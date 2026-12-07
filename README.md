@@ -37,6 +37,7 @@ Every resource has a short name and a one-line use case, for example "Wizard's N
 
 ## Notes
 
+- Images and other binary assets for resources/ are in the Google Drive export zips (Najee AI Library Export 2026-12-07).
 - File paths in `INDEX.md` are relative to this folder. The originals lived under `/home/box/` on the Grok Bot box.
 - The Resource Library Page link in `canvas/` only opens inside Grok Bot. The table export has the same content.
 - Some resources are third-party articles saved from X and YouTube. They belong to their authors. Keep this repo private.
