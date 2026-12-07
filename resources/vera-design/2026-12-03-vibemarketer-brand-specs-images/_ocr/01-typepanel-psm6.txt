@@ -1,0 +1,12 @@
+TYPE SCALE INTER VAR + BERKELEY MONO
+e
+Display H1 eee
+-0.04em
+Section Heading 24px / 510
+-0.03em
+Interface Body - Inter 14px / 400
+1.50 Lh
+META +: 0123456789 11ipx / 400
++0.06em
+UI PRIMITIVES RADIUS & CONTROLS
+— | ae _—

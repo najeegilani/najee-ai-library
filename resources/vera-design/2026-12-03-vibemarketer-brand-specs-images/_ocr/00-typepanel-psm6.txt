@@ -1,0 +1,11 @@
+TYPE SCALE LORA + POPPINS
+ispl
+Display H1 ae
+-@.Q@2em
+Section Heading 26px / 600
+-@.@2em
+Editorial Body - Lora 16px / 400
+1.60 lh
+META - 0123456789 1lilpx / 500
++0. @8em
+UI PRIMITIVES RADIUS & CONTROLS

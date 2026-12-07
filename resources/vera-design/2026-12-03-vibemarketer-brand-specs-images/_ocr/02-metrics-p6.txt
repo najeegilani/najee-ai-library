@@ -1,0 +1,18 @@
+64px / 700
+
+-@.04em
+
+28px / 500
+
+Serif mode
+
+16px / 400
+
+1.55 lh
+
+13px / 400
+
+Inline
+
+RADIUS & CONTROLS
+Subtle

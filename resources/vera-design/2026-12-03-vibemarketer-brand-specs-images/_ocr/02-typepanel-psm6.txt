@@ -1,0 +1,20 @@
+TYPE SCALE NOTION INTER + SERIF
+e
+
+Display H1 a
+
+-@.04em
+
+Editorial Serif 8px / 500
+
+Serif mode
+
+Document Body - Inter 16px / 400
+
+Tod Ji
+
+CODE - 0123456789 13px / 400
+
+Inline
+
+UI PRIMITIVES RADIUS & CONTROLS
