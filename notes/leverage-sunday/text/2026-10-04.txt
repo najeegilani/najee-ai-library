@@ -1,0 +1,396 @@
+
+The Leverage - Sunday, October 4, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 34
+Sunday, October 4, 2026
+Karachi  ·  late 15:00 PKT catch-up
+62 posts in the 15:00 window
+Previous
+The Leverage archive
+Next
+Lead story  ·  Roast Requests
+103 Apps. 12.62% Viewed. 0 Hires. Nick Says Fix Both and You Get 4x.
+Akash Khanna, 4 Sep to 3 Oct: 103 proposals, 13 viewed, 4 replies, $829.80 in Connects. Under 1 hour: 29 apps, 6 views, 3 replies. After 3 hours: 0 replies.
+By the Maker School desk  ·  22h  ·  Akash Khanna  ·  comments 2/2 on the retro, 9/9 on the cover letter
+Verified Nick: view rate is about half of where it could be. Reply rate is about half. Fix both and the success rate is about 4x. That is meaningless until the first hire. If the first hire had been $500, the next stretch would have been $2,000. The cover letter is the view-rate lever.
+Boosted 72, organic 31. Each got 2 replies. Fewer than 20 people ahead of him: 25 apps, 1 view, 0 replies. Speed beat a quiet queue. The CL he posted: "I built an MVP... here's a demo," then USC and an investment bank. Verified Max, truncated: 150 characters sit in front of the Loom. He used about 65. Two thirds of the preview is a link. Verified Hamza, truncated: shorten it. They care that you already did this, not your degree. Anatoly, truncated: WHEN you apply is the biggest driver in 700 apps. About 30% of clients view 0 proposals.
+Source: 
+skool.com/makerschool/upwork-feedback-103-proposals-13-views-4-replies-no-hires-yet
+Inside this edition
+$7.5k
+ - follow up until they tell you to stop
+2 booked calls
+ - send 500 more before you add a niche
+$7,500
+ - Claude's quote. Joe said 3 weeks
+$750 setup
+ - performance first, then a retainer
+Replies
+ - Tre books them himself
+0 emails sent
+ - personalization is the company name
+$20k + $1.2k
+ - Splitit and a cheap GHL door
+$2M flooring shop
+ - plant phase 2, then sell the roadmap
+City briefs
+The Record
+ - every source URL
+General Discussion
+He Followed Up Until They Told Him to Stop. That Closed $7.5k.
+22h  ·  Felix Wick  ·  comments 7/7
+Felix asked if daily pings look needy. Verified Maximilian: not a number. One a day for about 5 days, then taper. Do more on a $10k job than a $200 job. Verified Jack: he called every other day on a deal that sat 1.5 months and closed $7.5k. Even after "not interested," he sends a Loom of similar work every month. Verified Tre: send a Loom with real value. If they view it, message in chat immediately. Cadence every other day. Ryan: follow up till they buy or tell you to go away.
+how-many-follow-ups
+General Discussion
+Video Production Booked 2 Calls. Coaches Said No. Tre: Send 500 More First.
+14h  ·  Joe Johnson  ·  comments 2/2
+Month 1: $1,200 Upwork, $0 cold email. Video agencies: 2.1% reply, 33% positive, 2 booked calls. Recruiters: 3.2% reply, 19% positive, 0 calls. Coaches: 5% reply, 0% positive. Verified Tre: stay on video only. 2 booked calls is too small. Send 500 to 1,000 more before adding event companies. Roast the offer and the close next.
+picking-a-niche-please-help
+General Discussion
+Claude Said $7,500 and 150 Hours. Joe Said 3 Weeks and an n8n Form.
+12h  ·  Anthony Rafaile  ·  comments 5/5, Joe partial
+First Upwork client. LED billboards. Website plus logo plus product shots in, 10s looped video out, 3 sizes, no designer. Claude: 5-6 weeks, ~150 hours, $7,500 fixed, $50/h. Joe, truncated: that price scares them. Do it in much less than 150 hours, closer to 3 weeks. Operator app is an n8n form, not a custom UI. Do not quote the model until you have scoped the work.
+1st-upwork-client
+General Discussion
+$750 to Stand It Up. $250/mo Plus $100 a Meeting. Antonio Starts on Performance.
+18h  ·  Nicholas Ambrose  ·  comments 3/4
+Small startup, about 1,000 new prospects a month. Setup $750. He floated $250 management plus $100 per booked appointment. Antonio: retainers feel high-friction at the start. Win on performance, then offer about a 15% discount off the per-appointment rate to convert to a retainer. You get cash earlier and LTV can rise. Nick's older thread on an Upwork inbound used a management fee, no performance. Antonio: inbound trust is not the same as a cold sell. One reply still collapsed.
+how-do-you-structure-pricing-for-managing-cold-email-campaigns
+General Discussion
+Tre Books the Meeting Himself. Ryan Will Not Touch Replies Unless Paid Handsomely.
+18h  ·  Joe Johnson  ·  comments 3/3
+Should a cold-email setup include reply handling? Verified Antonio: he does it. Agents can lift the load. Verified Tre: usually personally. Meetings are typically won when you do it. Verified Ryan: on pay-per-performance, bill per positive lead, not per meeting. On a retainer, skip it. Do not manage replies unless the fee is large.
+do-you-manage-cold-email-replies-for-client
+Roast Requests
+Personalization Was "I Love What You're Doing at Company." He Has Sent 0.
+1d  ·  Aaron T  ·  comments 3/3
+Front-end offer, no track record, build-it-free then retainer. Verified Nick: tone is handwritten. The $110,000/mo agency line is useful. Ask how many have gone out. Answer: none. Apify lists keep returning retirees. Verified Tre: city, activity, shared mission. "Signal engine" and "AI and systems" mean nothing. Fix those two lines and send.
+roast-my-cold-email-1239c64c
+Daily Accountability
+$20k Wants Splitit. He Closed $1.2k GHL Cheap for the Long Game.
+19h and 2h  ·  Hamza Od  ·  comments 4/4 on day 321
+Revenue $28,530, then $29,730. Hypothesis: 6 Upwork apps a day inside 10 minutes, plus 2 video ads, closes 5 Upwork and 3 ad clients and hits $60k in October. One deal over $20k, trying Splitit so they pay monthly and he is paid in full. $10k proposal to an existing client. New close: $1.2k GHL, A2P, domain, reactivation. He could have charged more. He is playing for LTV.
+accountability-post-day-321
+Daily Accountability
+The Flooring Shop Does $2M. Plant Phase 2 While You Diagnose, Then Sell the Roadmap.
+9h  ·  Obinna Nwosu  ·  comments 4/4, Hamza and Nick partial
+Paid to find why WordPress to Zapier to MarketSharp to HighLevel drops leads. Media agency, flooring contractor at $2M/yr. Wants a retainer without knowing what they can afford. Nicholas, truncated: say "that's phase 2" while you work, then offer a monthly roadmap plus bonuses, cheaper for them, consistent for you. Hamza, truncated: crush the first fixed job. People who buy retainers already need a lot of AI help. Anatoly, full: do the work fast and well and they buy more.
+working-first-client-contract-how-to-secure-retainers-without
+City brief
+She Said Bill Me When You Want. Hamza: 50% Upfront, Not a Progress Payment.
+Gab Peralta. $1,600 flat, 40 hours at $40, 6 weeks, $0 collected. WordPress shutters site. Hamza, truncated: 50/50 or milestones tied to X, Y, Z. Do not cover the $179.40 hosting yourself.
+need-assistance-with-a-client-website-dev
+City brief
+He Used 65 of 150 Characters Before the Loom. 2/3 of the Cover Letter Was a Link.
+Akash and Gab. Hamza, truncated: no ALL CAPS. Every extra word lowers the next. Proof has to match the job. Max, truncated: research names from reviews. "I went ahead and started working on your XYZ."
+view-rate-problems
+City brief
+Sticky Notes Next to the Camera Beat Pretending You Built the MVP.
+Jerry Joseph. 1-2 minutes on a workflow he barely understands. Verified Tre: ask Claude to simplify, pull tool names onto sticky notes in camera view. After 20 Looms it is night and day.
+how-do-you-explain-an-mvp-you-barely-understand
+City brief
+The Demo Piped Data the Wrong Way. Tre: Rebuild It and Send That as the Follow-up.
+Gabriel Kronbach. Painting company. 5 questions, most confirming what he already knew. Never asked why now, cost, budget, or who decides. Verified Tre: map those, then "I'll check the software and get back tomorrow."
+calls-retrospective-ee056621
+City brief
+Free Website, $50 Hosting. $1,480 Later He Was Doing Charity.
+Nicholas Rougeau. Infinite GHL subaccounts looked cheap. Client paid $600 for the year. He spent $1,480 over 8 months. $880 out of pocket. They still email him. He told them to buy their own plan.
+slow-day-content-and-delivery-20261003
+City brief
+Explee Has One Mention in the Room. Tre Stays on Sales Nav.
+Vinay Malkani. Sales Nav to Vayne to finder to Instantly. Verified Tre: if it were crushing, Nick would have said so. Guidance is faster on the stack people already run.
+anyone-using-explee-for-outbound-could-it-replace-most-of-our-stack
+City brief
+Sales Nav for B2B. Apify Maps for Local. Watch the Course Before the First 1,000.
+Rahul Kendale. 4,000 leads, 3 niches. Verified Tre: switch source if the niche does not live there. People scrape Facebook groups that actually sit on Skool.
+lead-scraping-vayne-apify
+City brief
+Dashboard Sign-off Releases $5k. He Thinks October Collects +$18k.
+Antonio Gasso. MRR $6.9k plus rev shares. Goal $20k/mo. v1 proposal to a GTM company. Thread was praise only.
+60-day-sprint-660-day-268
+City brief
+14 Apps, 6 Viewed. 889 Emails, 4 Positives, 0 Meetings.
+Cedric Lauster. $7,565 / $70k Q4. Pre-setter agent confirmed. 1 UW meeting booked, 0 closed. Cold email 18 replies, 4 positive.
+q4-challenge-392
+City brief
+The Apps Were Missing a CTA. He Cut the Agency Back to a Jab and a Cross.
+Lorenzo Villarreal. 6 UW, 216 Connects, 0 cold email. Spintax is a mess. If you cannot walk the process A to Z, it is too complex.
+accountability-day-1090-90-day-conquest
+City brief
+5 UW Apps at 4:30. The Views Landed From Quiet Days.
+Anatoly Spektor. October $1,825 / $20k. +$800 feature. Lead call maybe $7k. Keep sending. Results show up later.
+day-54-800-feature-5-uw-apps-1-lead-call-2-messages-family-day
+City brief
+Give the First 1-2 Fulfillment Steps Free. A Founder VSL Is Not the Magnet.
+Brandon Kim, law-firm outbound for a funnel agency. Hamza, truncated: a lead magnet is step 1 of the offer, not a tape of the founder talking.
+value-based-outreach
+The Count
+Late catch-up of the 15:00 PKT job for 2026-10-04, fired about 16:06 PKT. Dedicated Chrome CDP 9223. Authenticated target 
+https://www.skool.com/makerschool?s=newest
+, title Maker School: AI Automation. 
+sortType: newest
+. Window 2026-10-03 15:00 to 2026-10-04 15:00 PKT, not rolling 24h from fire time. 5 pages, 150 observed, 62 in-window, 62 after dedupe, URL unique, fingerprint unique. Boundary on pages 4 and 5. Categories: 37 Accountability, 12 General, 12 Roast, 1 Intro. 0 overlap with the 2026-10-03 paper. Posts after 15:00 PKT today wait for the 2026-10-05 job.
+Living corpus: seed 14,430. This batch 62 added, 0 overlap. Working file 16,791 rows, 16,791 unique URLs. Newest 2026-10-04. 180-day snapshot untouched.
+Comments: 22 threads opened, 64 visible, 10 fully visible, 12 partial. 0 selected threads not inspected after retry. Hamza, Max, Anatoly, Nicholas Rougeau, and Joe Johnson comments still truncated after See more. Jack follow-up thread 3 of 5. Ambrose pricing 3 of 4. 12 other commented posts uninspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from the stories. They remain in The Record.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. 62 rows, 0 overlap with 2026-10-03.
+Story
+Author
+What it is
+URL
+Month 4 Day 7
+Slade Strydom
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-4-day-7-3
+Closed $1.2k GHL cheap
+Hamza Od
+Accountability. Playing for LTV. $10k proposal out.
+https://www.skool.com/makerschool/accountability-post-day-322
+Lead magnet, not a VSL
+Brandon Kim
+General. Hamza partial: give the first 1-2 fulfillment steps free.
+https://www.skool.com/makerschool/value-based-outreach
+26 apps, 1 close
+Brandon Kim
+Accountability. 10 viewed, 2 replies. Cold-email roles only.
+https://www.skool.com/makerschool/day-1583
+Your feedback was noted
+Tanner Lueger
+General Discussion.
+https://www.skool.com/makerschool/your-feedback-was-noted
+Accountability Day 305/365
+Josh White
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-305365-2
+Day 3.3
+Anthony Decaro
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-33-0a400bd2
+889 emails, 0 meetings
+Cedric Lauster
+Accountability. 14 UW apps, 6 viewed, 1 meeting. $7,565 / $70k.
+https://www.skool.com/makerschool/q4-challenge-392
+Day 3
+Kalen Grant
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-3-2cb8355b
+Day 3 - OptoClerk!
+Arun Antony
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-3-optoclerk
+Cover letter roast
+Akash Khanna
+Roast. 12% viewed. Hamza/Max/Anatoly partial. Use the 150 chars.
+https://www.skool.com/makerschool/view-rate-problems
+$1,600 unpaid
+Gab Peralta
+General. Hamza partial: 50% upfront, not a progress payment.
+https://www.skool.com/makerschool/need-assistance-with-a-client-website-dev
+ALL CAPS cover letter
+Gab Peralta
+Roast. Hamza partial: fewer words, proof that matches the job.
+https://www.skool.com/makerschool/cover-letter-cv-roast-request
+How to sell the retainer
+Obinna Nwosu
+Accountability. Flooring contractor at $2M/yr. Hamza/Nick partial.
+https://www.skool.com/makerschool/working-first-client-contract-how-to-secure-retainers-without
+Day 3!
+Rahul Deshpande
+Roast Requests.
+https://www.skool.com/makerschool/day-3-6124c867
+Day 26 Accountability Update
+Praneeth Reddy
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-26-accountability-update
+Offer roast, 0 comments
+Joe Johnson
+Roast. Tre asked for the close process. No thread yet.
+https://www.skool.com/makerschool/roast-my-cold-email-sales-process-video-production-agencies
+Dry Run Loom Applications
+Kalen Grant
+Roast Requests.
+https://www.skool.com/makerschool/dry-run-loom-applications
+Day 2 | Teddy&#x27;s Accountability Update
+Teddy Grigorakos
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-2-teddys-accountability-update
+Claude said $7,500
+Anthony Rafaile
+General. Joe: 3 weeks and an n8n form, not 150 hours. Joe partial.
+https://www.skool.com/makerschool/1st-upwork-client
+MONTH 2 - Day 31 (31/45) 
+Zayane Flow
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-2-day-31-3145
+Day 15/90
+John Besco
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-1590-2
+Daily Updates | Day #215
+Aaron T
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-updates-day-215
+Accountability 277
+Jonatan Zagury
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-277
+Day 33
+Qendrim Hasani
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-33-b38dddfa
+Day 6/90 - first proposals
+Gerrit Zanderink
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-690-first-proposals
+Daily Accountability 
+Luke Povey
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-accountability-ffda5317
+Lets keep going...
+Kennedy Junio Dos Santos Rocha
+Daily Accountability Updates.
+https://www.skool.com/makerschool/lets-keep-going
+Accountadaily 10.03
+Israel Resendiz
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountadaily-1003
+Roast my Upwork dry-run proposal loom
+Jerry Joseph
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-dry-run-proposal-loom
+Video booked 2. Coaches 0.
+Joe Johnson
+General. Verified Tre: 500-1,000 more before adding a niche.
+https://www.skool.com/makerschool/picking-a-niche-please-help
+DAILY POST 47/100 EOY 26
+Bojan Tomov
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-post-47100-eoy-26
+Sales resources + how do you structure your pricing?
+Lorenzo Villarreal
+Daily Accountability Updates.
+https://www.skool.com/makerschool/sales-resources-how-do-you-structure-your-pricing
+Accountability Day 10-11 /100
+Aran Gain
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-10-11-100
+Sticky notes by the camera
+Jerry Joseph
+General. Verified Tre: Claude simplify, then 20 reps.
+https://www.skool.com/makerschool/how-do-you-explain-an-mvp-you-barely-understand
+Day 22
+Alex Konoriev
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-22-970ce0f9
+Month 4 Day 6
+Slade Strydom
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-4-day-6-3
+Day 9 
+Michael Ward
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-9-44b10c21
+Where to scrape
+Rahul Kendale
+General. Verified Tre: Sales Nav for B2B, Apify maps for local.
+https://www.skool.com/makerschool/lead-scraping-vayne-apify
+Jab and cross
+Lorenzo Villarreal
+Accountability. Apps were missing a CTA. Cut the agency back.
+https://www.skool.com/makerschool/accountability-day-1090-90-day-conquest
+Month 2 Day 24
+Stuart Fong
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-2-day-24-2
+Happy to be here!
+Arthur Dezio
+Introductions.
+https://www.skool.com/makerschool/happy-to-be-here-1ce91cb5
+Day 14/83
+Brandon Kim
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-1483
+Dashboard releases $5k
+Antonio Gasso
+Accountability. MRR $6.9k. He thinks October collects +$18k.
+https://www.skool.com/makerschool/60-day-sprint-660-day-268
+Skip Explee
+Vinay Malkani
+General. Verified Tre: stay on Sales Nav. Nick would have said so.
+https://www.skool.com/makerschool/anyone-using-explee-for-outbound-could-it-replace-most-of-our-stack
+Cold email pricing
+Nicholas Ambrose
+General. $750 setup. Antonio: performance first, then retainer.
+https://www.skool.com/makerschool/how-do-you-structure-pricing-for-managing-cold-email-campaigns
+Demo ran the wrong way
+Gabriel Kronbach
+General. Verified Tre: rebuild it and send that as the follow-up.
+https://www.skool.com/makerschool/calls-retrospective-ee056621
+Roast my Upwork Convo
+Emmanuel Uttams
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-convo
+Who handles replies
+Joe Johnson
+General. Verified 3/3. Tre does it himself. Ryan wants pay per positive.
+https://www.skool.com/makerschool/do-you-manage-cold-email-replies-for-client
+Roast my upwork profile
+Jerry Joseph
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-profile-c996142c
+Roast My Upwork Profile
+Jake Bauman
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-profile-112d40cd
+Roast my Upwork profile video
+Jerry Joseph
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-profile-video-2
+GHL charity hosting
+Nicholas Rougeau
+Accountability. $1,480 spent. Client paid $600. $880 out of pocket.
+https://www.skool.com/makerschool/slow-day-content-and-delivery-20261003
+$20k on Splitit
+Hamza Od
+Accountability. $28,530 now. 6 apps in 10 minutes.
+https://www.skool.com/makerschool/accountability-post-day-321
+October $9,100 / $3,745 cash
+Jack Rougeau
+Accountability. Roofing client near live. Thread 3/5.
+https://www.skool.com/makerschool/delivery-hanging-out-with-girlfriend-20261003
+Accountability Day: 64
+Sergej R
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-64-f259e96a
+Day 506
+Harsh K
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-506
+Follow up until they stop you
+Felix Wick
+General. Verified 7/7. Jack closed $7.5k on a shelved deal.
+https://www.skool.com/makerschool/how-many-follow-ups
+Lead: 103 apps, 0 hires
+Akash Khanna
+Roast. 12.62% viewed. Nick: fix view and reply for 4x.
+https://www.skool.com/makerschool/upwork-feedback-103-proposals-13-views-4-replies-no-hires-yet
+Daily Post #93 October 2nd New Leads
+Nawaz Surfraz
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-post-93-october-2nd-new-leads
++$800 feature, $7k call
+Anatoly Spektor
+Accountability. 5 UW apps at 4:30. Views landed from quiet days.
+https://www.skool.com/makerschool/day-54-800-feature-5-uw-apps-1-lead-call-2-messages-family-day
+0 emails sent
+Aaron T
+Roast. Verified Nick/Tre 3/3. Personalization is the company name.
+https://www.skool.com/makerschool/roast-my-cold-email-1239c64c
+      The Leverage, Sunday, October 4, 2026. Late catch-up of the 15:00 PKT job. Window 2026-10-03 15:00 to 2026-10-04 15:00 PKT. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

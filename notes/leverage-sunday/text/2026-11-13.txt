@@ -1,0 +1,588 @@
+
+The Leverage - Friday, November 13, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 74
+Friday, November 13, 2026
+Karachi  ·  15:00 PKT catch-up
+127 posts in the 24h window
+Previous
+The Leverage archive
+Next
+Lead story  ·  Wins
+Still in a $13,767 Hole. First Client Threw a Shovel. 310+ Proposals Before Bank Money.
+Zayane Flow. Fiverr flagged in February. French tax bill in March. Maker School in June. Connect jail. $745 more Connects on overdraft. View rate 9.6% to 23.5% after copy. 48 comments.
+By the Maker School desk  ·  Zayane Flow  ·  comments captured
+The post is a survival arc, not a playbook you copy at $0. What is usable: view rate moved when copy moved. Connects ran out before skill did. He dry-ran 5-10 Looms a day on Garfinkel. Self-reported. Do not read 310 proposals as "Upwork is dead." Read it as "copy was the view-rate lever, cash lagged."
+Same window: Antonio is inside a 30-year agency with 800 clients, $8k average retainer. He covers costs, takes 15% of revenue for 12 months. 1.5 weeks in: 90-plus meetings, about 15 a day. He thinks 500-1,000 meetings a month is in range. He asked how to price the next layer. Self-reported. This is a distribution partnership, not a cold-email screenshot.
+Source: 
+still-in-a-13767-hole-but-my-first-client-threw-me-a-shovel
+Inside this edition
+90 meetings in 1.5 weeks
+ - 15% of an 800-client desk
+4 clients to 9, room for 12-15
+ - raised prices first
+$7.5k retainer, one client
+ - find more like her
+City briefs
+ - $50 job, 23 proposals
+The Record
+ - every source URL
+General Discussion
+800 Clients. $8k Average Retainer. 15% of Revenue. 90 Meetings in 10 Days. He Wants a Price for Scale.
+Antonio Gasso  ·  comments captured
+He fronted costs. The harness is built. TAM is the agency's book, not Apollo. Self-reported. Do not quote 15 meetings/day as a solo cold-email rate.
+Source: 
+how-do-i-price-the-biggest-deal-in-my-life-so-far
+General Discussion
+5 Calls a Day, 4 Clients, Lead Gen Off. Then They Raised Prices, Built a Portal, and Hit 9 with Room for 12-15.
+Jack Rougeau  ·  comments captured
+Capacity was the constraint. Killing lead gen after that made the next months "terrible." Price, portal, in-product feedback widget. Self-reported. Raise price before hiring. Do not pause outbound while you tool up.
+Source: 
+how-we-tripled-client-capacity
+Introductions
+$7.5k Retainer. The Job Looks Like "Refresh the Browser." The Build Is HIPAA Scan plus a Custom App.
+Moth Richards  ·  comments not opened
+One senior client via personal network. He wants more like her. Started on two Zaps. Self-reported. Warm, high-touch, one whale. Not an Upwork volume story.
+Source: 
+finding-more-clients-like-this
+Wins
+First Job After the Second Proposal Today. $50. 23 Proposals In. He Called It a Job, Not a Client.
+Lowie Jacobs. Fable 5.2 credits he had to burn. Self-reported. Title was edited.
+Source: 
+first-client-after-second-proposal-today
+Note
+Catch-up Window 2026-11-12 15:00 to 2026-11-13 15:00 PKT. 127 Posts.
+Tied with Nov 12 for the heaviest slot in this catch-up.
+Pattern
+Zayane's 310 Proposals and Antonio's 90 Meetings Are Not the Same Funnel. Do Not Average Them.
+One is Upwork copy plus Connects. One is a whale agency's book.
+Coverage
+127 Posts. 55 Accountability. 40 General. 16 Roasts. 2 Wins.
+General Discussion is the commercial layer today, not the Wins tab.
+Coverage
+Catch-up of the missed 15:00 PKT job. Window 2026-11-12 15:00 to 2026-11-13 15:00 PKT. Shared catch-up scan of 42 pages (1260 observations) on 
+?s=newest
+, sortType newest. Boundary on pages 41 and 42, two consecutive pages fully older than 2026-11-07 15:00 PKT. Dedicated Chrome CDP 9223. Fired 2026-11-19 ~01:02 PKT.
+127 in-window, 127 deduped, URL unique, fingerprint unique.
+Categories: 55 Daily Accountability Updates, 40 General Discussion, 16 Roast Requests, 11 Introductions, 2 Bugs & Automation QA, 2 Wins, 1 Projects, Hiring & Collabs.
+Zayane, Antonio pricing, Jack capacity captured. Moth intro not opened.
+The Record
+Every in-window post. One line each. Click through for the original.
+Title
+Author
+What it is
+URL
+DID I MESS UP BIG TIME WITH COLD EMAIL?!!!
+Nathaniel Sutherland
+General Discussion. DID I MESS UP BIG TIME WITH COLD EMAIL?!!!. I attached the screenshot below. Don't ask me why. When I was setting up the Instantly mailboxes, I made the d 3 comments.
+https://www.skool.com/makerschool/did-i-mess-up-big-time-with-cold-email
+Accountability post . Day 361
+Hamza Od
+Daily Accountability Updates. Accountability post . Day 361. Goal: Make $80K this month \($27,830 currently\) So another day with calls. 10 of them today. I know what you  4 comments.
+https://www.skool.com/makerschool/accountability-post-day-361
+Hey guys just an interesting question
+Amri Popoj
+Bugs & Automation QA. Hey guys just an interesting question. What are must things we should know about A.I? Key things. 6 comments.
+https://www.skool.com/makerschool/hey-guys-just-an-interesting-question
+mailbox health tanked
+Brandon Kim
+General Discussion. mailbox health tanked. yo whats up one of my clients has some p bad domain health rn, i think it's because some campaigns that target 8 comments.
+https://www.skool.com/makerschool/mailbox-health-tanked
+Day 54/83
+Brandon Kim
+Daily Accountability Updates. Day 54/83. 2 apps Total apps sent: 72 Views: 21 Replies: 9 Closed: 2 Goal: $20k/mo rev ---------------------------------- 3 comments.
+https://www.skool.com/makerschool/day-5483-3
+Automated Linked In Outreach
+Nicholas Ambrose
+General Discussion. Automated Linked In Outreach. Is anyone automating linkedin outreach for clients? One of my current cold email clients is asking me if it's  14 comments.
+https://www.skool.com/makerschool/automated-linked-in-outreach
+Daily Accountability Update - Day 270
+Adnan Kaiser
+Daily Accountability Updates. Daily Accountability Update - Day 270. "Volume negates luck, but retainers negate starving" - my claude spitting bars Anyway, it always feels good to 7 comments.
+https://www.skool.com/makerschool/daily-accountability-update-day-270
+Upwork blocking applications with look
+Billionaire Maxwell
+General Discussion. Upwork blocking applications with look. I just applied for a sample job from another company and after them creating the job, I applied and this is wh 5 comments.
+https://www.skool.com/makerschool/upwork-blocking-applications-with-look
+Day 110
+Daschel Gorgenyi
+Daily Accountability Updates. Day 110. 2 calls one potential upsell to another 1k/m to another client. 4 Upwork apps Fulfillment work. Been pretty ti 3 comments.
+https://www.skool.com/makerschool/day-110-5eeeb848
+Day 9/58
+Tony Nguyen
+Daily Accountability Updates. Day 9/58. Total apps sent: 56 Views: 10 Replies: 2 Closed: 0 Goal: $5k/mo rev -- Client I was supposed to talk to this m 5 comments.
+https://www.skool.com/makerschool/day-958
+Day 0
+George Stephanos
+Introductions. Day 0. Following the instructions and going to introduce myself. I am George, 26 years old from Australia and current 5 comments.
+https://www.skool.com/makerschool/day-1-1d594d21
+Accountability Day 342/365
+Josh White
+Daily Accountability Updates. Accountability Day 342/365. November Cash Collected: $4,153 Goal: $20,000 Cold Emails Sent: 240 Upwork Applications: 6 Today focused on la 4 comments.
+https://www.skool.com/makerschool/accountability-day-342365-2
+Quick question regarding niches
+Shivang Singh
+General Discussion. Quick question regarding niches. There's been this idea tossing around in my head of an AI automation that generates product photoshoots for sa 4 comments.
+https://www.skool.com/makerschool/quick-question-regarding-niches
+Day 23 - Made progress on existing local clients
+Hector Joaquin Garcia Rincon
+Daily Accountability Updates. Day 23 - Made progress on existing local clients. I've made some good progress today on clients here in Tijuana, it's honestly cheap around $500 ish for 4 clien 4 comments.
+https://www.skool.com/makerschool/day-23-made-progress-on-existing-local-clients
+11/30 Accountability
+Michael Morello
+Daily Accountability Updates. 11/30 Accountability. First closed deal on UpWork today! I did predict this a couple days ago in a reply to (obj://user/71a20756de34 10 comments.
+https://www.skool.com/makerschool/1130-accountability
+Top 3 Comm Posts (attached)
+Michael Morello
+General Discussion. Top 3 Comm Posts (attached). Okay, so .....what have I learned from 6 days of posting i communities and what have I learned from my top 3 p 4 comments.
+https://www.skool.com/makerschool/top-3-comm-posts-attached
+86: 6 UW Apps, $2.9k Delivered Across 4 Projects
+Anatoly Spektor
+Daily Accountability Updates. 86: 6 UW Apps, $2.9k Delivered Across 4 Projects. November Revenue: $12,980 (64.9% of target $20k) November Collected: ~$8,030 Work hours: ~12h UW Applications: 4 comments.
+https://www.skool.com/makerschool/86-6-uw-apps-29k-delivered-across-4-projects
+Experience cold emailing for raising capital / finding investors?
+Aran Gain
+General Discussion. Experience cold emailing for raising capital / finding investors?. Wondering if anyone has success in this area, just curious 3 comments.
+https://www.skool.com/makerschool/experience-cold-emailing-for-raising-capital-finding-investors
+INTRO POST
+Marco Baldwin
+Introductions. INTRO POST. What's up y'all. I'm Marc, 43 from Chicago. Background: spent nearly a decade reading behavior patterns then w 5 comments.
+https://www.skool.com/makerschool/intro-post-c570a4e5
+Data entry employee from third world country (all in)
+Periko owl Saturday
+Introductions. Data entry employee from third world country (all in). Decided to join even cost per month is half of my paycheck. we all know that data entry jobs are on the verge  6 comments.
+https://www.skool.com/makerschool/data-entry-employee-from-third-world-country-all-in
+MONTH 3 - Day 9
+Zayane Flow
+Daily Accountability Updates. MONTH 3 - Day 9. Inputs: Call with prospect + Send proposal \ Lead Magnet for prospect \ Illustration Fulfilment \(not my AI ag 2 comments.
+https://www.skool.com/makerschool/month-3-day-9-3
+A few Qs to help me nail my first case study
+Zayane Flow
+Projects, Hiring & Collabs. A few Qs to help me nail my first case study. Hey everyone I just landed my first client! He paid me $1,070 through Stripe to cover 60 days of cold email in 4 comments.
+https://www.skool.com/makerschool/a-few-qs-to-help-me-nail-my-first-case-study
+Day 1 and 2 finished
+Aryaan Mahanti
+Daily Accountability Updates. Day 1 and 2 finished. Hello Makers, day 1 was finished pretty quickly because I already had a business domain and email set up as we 3 comments.
+https://www.skool.com/makerschool/day-1-and-2-finished
+Timezone suggestion
+Alexandar Cyrus
+General Discussion. Timezone suggestion. Hi everyone I need a suggestion regarding timezone selection. I have an option of moving within australia but  4 comments.
+https://www.skool.com/makerschool/timezone-suggestion
+Upwork Roast
+Aryaan Mahanti
+Roast Requests. Upwork Roast. Hey guys, here is my upwork profile: (https://www.upwork.com/freelancers/~016e8c115cbb4ed3b1) Please roast the 3 comments.
+https://www.skool.com/makerschool/upwork-roast-c7accf20
+Day 1-3
+Raven Woodring
+Daily Accountability Updates. Day 1-3. Hey everyone. I'm a few days late on these. I've been juggling a full-time job while building all of this out, 4 comments.
+https://www.skool.com/makerschool/day-1-3-3
+Still in a $13,767 hole but my first client threw me a shovel.
+Zayane Flow
+Wins. Still in a $13,767 hole but my first client threw me a shovel.. In February, Fiverr flags my account and I lose my only income: $2K a month. In March, I find out I owe $13,76 48 comments.
+https://www.skool.com/makerschool/still-in-a-13767-hole-but-my-first-client-threw-me-a-shovel
+Accountability Post 16
+Jimmy Tran
+Daily Accountability Updates. Accountability Post 16. Sharing my progress for today 3/3 Upwork apps sent Added 2 new sites to my portfolio and showed off the animat 3 comments.
+https://www.skool.com/makerschool/accountability-post-16
+Roast my Upwork
+Jimmy Tran
+Roast Requests. Roast my Upwork. Be the client that ghosts me and tell me why: (https://www.upwork.com/freelancers/jimmytran) Mostly Web Dev wi 3 comments.
+https://www.skool.com/makerschool/roast-my-upwork-56baec91
+Day 34 - November 12
+Jeffy Thomas
+Daily Accountability Updates. Day 34 - November 12. Current Revenue: $5,700 Current MRR: $0 Goals \(by Dec 31, 2026\) Revenue Target: $10,000 | Current: $5,700 MR 4 comments.
+https://www.skool.com/makerschool/day-34-november-12
+Sprint Day 38/84
+Joel Acosta
+Daily Accountability Updates. Sprint Day 38/84. Upwork Apps sent: Total apps: 55 Views: 13 Replies: 4 Closed = 2 Cold email emails sent: 720 Reply rate: 0% Po 2 comments.
+https://www.skool.com/makerschool/sprint-day-3884
+Delivering workflows (n8n)
+Faisal J
+Bugs & Automation QA. Delivering workflows (n8n). Quick question for delivering n8n builds to clients.. do you usually set them up on the client’s own n8n Cloud 5 comments.
+https://www.skool.com/makerschool/delivering-workflows-n8n
+Day 32 Accountability Post
+Daniel Castillo
+Daily Accountability Updates. Day 32 Accountability Post. Revenue: $0 closed, $0 collected \(goal: first client\) Work hours: full day Upwork is still under review, so  6 comments.
+https://www.skool.com/makerschool/day-32-accountability-post
+Roast my VSL
+Clayton Baryo
+Roast Requests. Roast my VSL. I’m directing my cold traffic to this page plan to get a way better mic soon greylightai.com/watch 5 comments.
+https://www.skool.com/makerschool/roast-my-vsl-2
+Accountability post - Day 3
+David Mendoza
+Daily Accountability Updates. Accountability post - Day 3. Woke up: 8:30am, treat yoself day. Upwork apps: 5 Sent out a proposal for: $3500/month retainer + commissions  3 comments.
+https://www.skool.com/makerschool/accountability-post-day-3-2
+Day 5
+Arnab Poddar
+Daily Accountability Updates. Day 5. 3 UW apps today, was almost not going to do any today But its getting easier to do the apps now, it took more  4 comments.
+https://www.skool.com/makerschool/day-5-2df05fdb
+DAY 30 · Thu 12/11
+Thiago Cardoso
+Daily Accountability Updates. DAY 30 · Thu 12/11. DAY 30 · Thu 12/11 · Daily habits: 9 of 13 done \(69%\) This week so far: 60% average \(daily habits\) Today's 3 comments.
+https://www.skool.com/makerschool/day-30-thu-1211
+Day 2
+Brandon Jobsz
+Daily Accountability Updates. Day 2. Homework from day 1 - Emails finished exporting to instantly from zapmail. Warm up process has begun Niches se 4 comments.
+https://www.skool.com/makerschool/day-2-276292a7
+Email copy roast
+Michael Mwangi
+Roast Requests. Email copy roast. Been tampering a little with fable 5.2 Offer was: 1\) 10 clients in 90 days or we keep going for free until th 2 comments.
+https://www.skool.com/makerschool/email-copy-roast-d0d300e9
+I didn't give into my anxiety...Roast my dry run (don't hold back)
+Toju Jimoh
+General Discussion. I didn't give into my anxiety...Roast my dry run (don't hold back). I'm glad i've overcome this milestone, because i've been avoiding it seriously I realised if I want my life to 2 comments.
+https://www.skool.com/makerschool/i-didnt-give-into-my-anxietyroast-my-dry-run-dont-hold-back
+Finding more clients like this
+Moth Richards
+Introductions. Finding more clients like this. Yo! Here's my welcome post, 4 months overdue.. I have one senior citizen client i landed through personal conn 18 comments.
+https://www.skool.com/makerschool/finding-more-clients-like-this
+Day 12: Maker School in the morning
+Eric Rodriguez
+Daily Accountability Updates. Day 12: Maker School in the morning. It definitely improved my day, the first thing I did was doing more applications on upwork. I'm improving on t 5 comments.
+https://www.skool.com/makerschool/day-12-maker-school-in-the-morning
+Daily Accountability 4/44
+John Barrett
+Daily Accountability Updates. Daily Accountability 4/44. Goal 1: Achieve $3K MRR Current: MRR: $0 of $3K Tactics this week: 5 / 50 UpWork proposals TBD / 500 cold emai 4 comments.
+https://www.skool.com/makerschool/daily-accountability-444
+Q4 challenge - 43/92
+Cedric Lauster
+Daily Accountability Updates. Q4 challenge - 43/92. Goal: $28,287 / $70k MRR: $5,136 Clients in progress: 2 Sent 5 apps, got 1 view. Had the weekly call with the  2 comments.
+https://www.skool.com/makerschool/q4-challenge-4392
+Roast My Upwork
+Logan Lankford
+Roast Requests. Roast My Upwork. Doing this makes me nervous but I need it for growth. If anyone also can vouch for a good webcam and a microph 3 comments.
+https://www.skool.com/makerschool/roast-my-upwork-8a92c281
+Day 134 Nov 12th Meeting Outcome :(
+Nawaz Surfraz
+Daily Accountability Updates. Day 134 Nov 12th Meeting Outcome :(. A bit of a sadder one. Had a call with one of my longest lasting clients about getting an Instantly set up for 4 comments.
+https://www.skool.com/makerschool/day-134-nov-12th-meeting-outcome
+Daily Updates | Day 11/90
+Vitor Tomé
+Daily Accountability Updates. Daily Updates | Day 11/90. Tough day, didn’t get much done. But I scraped my first 1,000 leads. Had a call with another member of the com 3 comments.
+https://www.skool.com/makerschool/daily-updates-day-1190
+DAY 1
+Jovaun Thom
+Introductions. DAY 1. hey guys I'm Jovaun based in the UK currently , I've been consuming nicks content for the longest while and wh 6 comments.
+https://www.skool.com/makerschool/day-1-3b04723d
+Day 5/90
+Faisal J
+Daily Accountability Updates. Day 5/90. Sent some applications on Upwork and got some proposals that were viewed by clients. Received my first message 3 comments.
+https://www.skool.com/makerschool/day-590-4
+First meetup in Mexico!
+Antoine Miniconi
+General Discussion. First meetup in Mexico!. I had the immense pleasure of meeting (obj://user/4f1c5a1268aa4b1aac9dbfd9fb7f3d5e) today in Mexico City, cool 4 comments.
+https://www.skool.com/makerschool/first-meetup-in-mexico
+Acc Post November Day 12 (Total Days = 437)
+Mia Wilkins
+Daily Accountability Updates. Acc Post November Day 12 (Total Days = 437). ▪Current MRR: £5000.00 \($6611.16\) Goals New Deals Target: £5000.00 \($6611.16\) Current: £625.00 \($838.45\) 4 comments.
+https://www.skool.com/makerschool/acc-post-november-day-12-total-days-437
+Day 12 / 426 : Battle Against a True Hero
+Miguel Torrez
+Daily Accountability Updates. Day 12 / 426 : Battle Against a True Hero. Chill day today, making a website for a girl who will \(most likely\) ghost me. Tomorrow I have a meeting with 7 comments.
+https://www.skool.com/makerschool/day-12-426-battle-against-a-true-hero
+Ready to grow the biz
+Jo Amick
+Introductions. Ready to grow the biz. Hi, happy to be here! I have an Ai agency and have built a few things, but really ready to learn how to genera 9 comments.
+https://www.skool.com/makerschool/ready-to-grow-the-biz
+Day 34/100
+Grace Frank
+Daily Accountability Updates. Day 34/100. Had my Upwork retrospective - (https://www.skool.com/makerschool/roast-my-upwork-proposals-38b52e67) if you fi 4 comments.
+https://www.skool.com/makerschool/day-34100-2
+Daily Updates | Day #245
+Aaron T
+Daily Accountability Updates. Daily Updates | Day #245. Sent a bunch of follow-ups. What \(else\) was done today: Upwork Applications: 8/10 4 comments.
+https://www.skool.com/makerschool/daily-updates-day-245
+Daily Accountability End of Year Sprint 6/34
+Sam Bird
+Daily Accountability Updates. Daily Accountability End of Year Sprint 6/34. TLDR: 2 paid consulting meetings, client delivery and communication, Claude dashboards for the W, and 3 upwork 4 comments.
+https://www.skool.com/makerschool/daily-accountability-end-of-year-sprint-634
+Upwork roast the 1millionth
+Vincent von Sperling
+Roast Requests. Upwork roast the 1millionth. I think the profile is probably decent and it's gotten me a few inbound leads. I'm mostly concerned that it's  5 comments.
+https://www.skool.com/makerschool/upwork-roast-the-1millionth
+(Road to $50k) Daily Post #66
+Justin Lobb
+Daily Accountability Updates. (Road to $50k) Daily Post #66. Current daily streak: 66/100 Daily Streaks: • Personal Loom Videos Today: 4/3 • Email Campaign Running?: • Wee 5 comments.
+https://www.skool.com/makerschool/road-to-50k-daily-post-66
+Day 14 | Daily Accountability: out of my cave, into the small pond!
+Cinzia Ruggeri
+Daily Accountability Updates. Day 14 | Daily Accountability: out of my cave, into the small pond!. Today was a pretty good day! And a surprisingly social one, too. Got another response on Upwork \(3 out of 4 v 8 comments
+https://www.skool.com/makerschool/day-14-daily-accountability-out-of-my-cave-into-the-small-pond
+Roast my Upwork Proposals
+Grace Frank
+Roast Requests. Roast my Upwork Proposals. Just did my Upwork retrospective. Please watch my videos and tell me what i need to improve I wanted to upload 3 comments.
+https://www.skool.com/makerschool/roast-my-upwork-proposals-38b52e67
+Models/tools for interior design/3d room layouts
+Josh Dunn
+General Discussion. Models/tools for interior design/3d room layouts. Does anyone have some good tools to work on designing my home office in terms of different furniture layouts/d 3 comments.
+https://www.skool.com/makerschool/modelstools-for-interior-design3d-room-layouts
+Day 1 - excited to get started.
+James Winterbottom
+Introductions. Day 1 - excited to get started.. Hi guys Loving the whole ethos behind Maker School, the thoroughness of the content and the promise of a first 6 comments.
+https://www.skool.com/makerschool/day-1-excited-to-get-started
+Day 7 - A bit stuck..
+Joakim Högberg
+Daily Accountability Updates. Day 7 - A bit stuck... Hey guys! I’m still struggling and I guess it’s still in my own head.. I feel like I’m missing something.. I d 4 comments.
+https://www.skool.com/makerschool/day-7-a-bit-stuck
+In-Person Lead Gen Strategy
+Joel Acosta
+General Discussion. In-Person Lead Gen Strategy. Posting the strategy and tactics I'll be following moving forward for three reasons: Feedback Accountability I 7 comments.
+https://www.skool.com/makerschool/in-person-lead-gen-strategy
+Workshop Modules are fire
+Nicholas Rougeau
+General Discussion. Workshop Modules are fire. Workshopping \(haha\) my offer right now for education. We don't want shiny object - our business is custom au 11 comments.
+https://www.skool.com/makerschool/workshop-modules-are-fire
+time to pivot
+Cam Burrows
+Introductions. time to pivot. hey everyone. a little over a year ago i quit my salaried “dream job” to try and make it as an entrepreneur. i 5 comments.
+https://www.skool.com/makerschool/time-to-pivot
+Day 109
+Aleksandar Dashov
+Daily Accountability Updates. Day 109. • 5 UW apps + 1 invite • Did some delivery for the retainer client. •Did some delivery for the digital agency  7 comments.
+https://www.skool.com/makerschool/day-109-9025b6d2
+Month 1 Retrospective
+Elizar Shmykov
+General Discussion. Month 1 Retrospective. I don’t even know where to start, I have so much to share and so many thoughts in my head that I’m not sure ho 9 comments.
+https://www.skool.com/makerschool/month-1-retrospective-3792ec2e
+Roast my Looms
+Steven Alvarez
+Roast Requests. Roast my Looms. Howdy! I have attached the links to the Looms I have received views on from submitting my proposals on Upwork. 16 comments.
+https://www.skool.com/makerschool/roast-my-looms-d6fa2a73
+roast my offers + website + answer some questions.
+Ahmed K
+General Discussion. roast my offers + website + answer some questions.. My niches + offers to try: I have 4 niches here. Based on the feedback I will pick the top 3. Recruitment comp 6 comments.
+https://www.skool.com/makerschool/roast-my-offers-website-answer-some-questions
+What to charge
+Kai Xin
+General Discussion. What to charge. Nick has a post about helping customer to go from 1 to 3 millions. I am wondering what you all charge for this 5 comments.
+https://www.skool.com/makerschool/what-to-charge
+Day 9: First job!
+Lowie Jacobs
+Daily Accountability Updates. Day 9: First job!. Crazy day, I woke up, started sending proposals straight away, and as soon as I saw this job post I knew this  9 comments.
+https://www.skool.com/makerschool/day-9-first-job
+Question about Order of Modules
+Aiken Eakins
+General Discussion. Question about Order of Modules. Hi! I just started yesterday and finished the Start Here module. I’m now on the Automation Workshop, and I’m a 5 comments.
+https://www.skool.com/makerschool/question-about-order-of-modules
+Upwork Profile Roast: Be brutal, I can take it.
+Maksudur Rahman
+Roast Requests. Upwork Profile Roast: Be brutal, I can take it.. Context: I build operations and AI systems for founder-led ecom and service businesses \(Shopify, ClickUp, Odo 2 comments.
+https://www.skool.com/makerschool/upwork-profile-roast-be-brutal-i-can-take-it
+Accountability 315
+Jonatan Zagury
+Daily Accountability Updates. Accountability 315. Accountability day 315 Revenue Goal: $10,000 Revenue: $0 Cash Collected: $0 My Outreach goals until end of yea 4 comments.
+https://www.skool.com/makerschool/accountability-315
+Invited to a RevOps reviewer job by a well-known AI company, but I've never done RevOps. T
+Riyad Jaamour
+General Discussion. Invited to a RevOps reviewer job by a well-known AI company, but I've never done RevOps. Take it or refer someone?. I got an invite on Upwork from a recruiter at a company that builds evaluation and t
+https://www.skool.com/makerschool/invited-to-a-revops-reviewer-job-by-a-well-known-ai-company-but-ive-never-done-revops-take-it-or-refer-someone
+AI generated video ads
+Filip Hromiš
+General Discussion. AI generated video ads. Hey guys, how much do you charge for these? Have a potential job for 50 videos/month. Also, would love to hear 10 comments.
+https://www.skool.com/makerschool/ai-generated-video-ads
+Super underrated discount
+Clayton Baryo
+General Discussion. Super underrated discount. If you use Stripe and are on the free plan or haven't used it, you can get $500 worth of fee credits. Literall 4 comments.
+https://www.skool.com/makerschool/super-underrated-discount
+Roast my cold email campaign: 182 call-heavy US ecom brands, 4 variants
+Maksudur Rahman
+Roast Requests. Roast my cold email campaign: 182 call-heavy US ecom brands, 4 variants. Context: I run Morsegrid, we do phone and support ops for online stores. Earlier cold campaigns: 203 first ema 2 comments.
+https://www.skool.com/makerschool/roast-my-cold-email-campaign-182-call-heavy-us-ecom-brands-4-variants
+How we tripled client capacity
+Jack Rougeau
+General Discussion. How we tripled client capacity. So a few months ago we were on the phone with clients 5+ times a day, we were struggling to get the actual wor 16 comments.
+https://www.skool.com/makerschool/how-we-tripled-client-capacity
+Accountability Post - Day 17
+Adam Phillips
+Daily Accountability Updates. Accountability Post - Day 17. Net Revenue Goal Progress \(November\): $1850/$3700 USD Net Revenue Generated \(~50% complete\) Upwork Goal Pr 2 comments.
+https://www.skool.com/makerschool/accountability-post-day-17
+Day 173 | 900€ collected
+Maxi Simon
+Daily Accountability Updates. Day 173 | 900€ collected. Today: Gym Scrape another niche rewrite offer based on Antonios input Input: 53 mins Today wasn't as effective 5 comments.
+https://www.skool.com/makerschool/day-173-900-collected
+Accountability day 96
+Abhi Gawade
+Daily Accountability Updates. Accountability day 96. Lot of time spend on outreach cause I don't have that much work tbh Send 10 upwork apps Created one LinkedIn p 5 comments.
+https://www.skool.com/makerschool/accountability-day-96-2
+Intro
+Ramadhan Pembe
+Introductions. Intro. Hi! I'm Ramadhan. I'm a data professional based in Tanzania. I've been doing data analysis and building data p 21 comments.
+https://www.skool.com/makerschool/intro-10c94341
+Accountability group
+Emil Tomov
+General Discussion. Accountability group. Good evening Looking to create or join an accountability group with like-minded people. Most importantly, to p 6 comments.
+https://www.skool.com/makerschool/accountability-group-ba2fde42
+SaaS motion graphic+design w/AI
+Kian Shirkhodaei
+Introductions. SaaS motion graphic+design w/AI. I want to begin by introducing myself to this community of like-minded hustlers. Hello all my name is Kian Shi 4 comments.
+https://www.skool.com/makerschool/saas-motion-graphicdesign-wai
+Upwork Call #2
+Michael Morello
+General Discussion. Upwork Call #2. Not sure who saw my post yesterday saying I had a call today from a lead that messaged me on Upwork. I showed  8 comments.
+https://www.skool.com/makerschool/upwork-call-2
+Month 5 Day 15 (I need a break...)
+Slade Strydom
+Daily Accountability Updates. Month 5 Day 15 (I need a break...). Day 44/90 streak 3 Upwork apps CE always running UW stats \(Sep 28 - Nov 12\): Sent: 115 Viewed: 21 \(18.26%\) 3 comments.
+https://www.skool.com/makerschool/month-5-day-15-i-need-a-break
+Roast my loom
+David Mendoza
+Roast Requests. Roast my loom. I applied some of the tips y'all have talked about. I zoomed in to the app \(n8n\) so that the client can see  3 comments.
+https://www.skool.com/makerschool/roast-my-loom-622596a0
+daily 11.12
+Israel Resendiz
+Daily Accountability Updates. daily 11.12. had a kinda meeting w/ fash, getting them set up on Lark to use in china. Just walked them through it over tex 4 comments.
+https://www.skool.com/makerschool/daily-1112
+60 day sprint (45/60) Day 306
+Antonio Gasso
+Daily Accountability Updates. 60 day sprint (45/60) Day 306. 13:46-15:30: finished e-commerce platform and Client B harness catch-up \(1 distraction\) 17:21-18:22: complet 4 comments.
+https://www.skool.com/makerschool/60-day-sprint-4560-day-306
+advice for community engagement
+Konstantin Stoliarov
+General Discussion. advice for community engagement. how do you guys engage in communities in niches that you know nothing about \(like real estate for example\)?  8 comments.
+https://www.skool.com/makerschool/advice-for-community-engagement
+Day 7
+Abraham Murillo
+General Discussion. Day 7. I got my first response what should I do from here I got a paid work sample 6 comments.
+https://www.skool.com/makerschool/day-7-4fb1f40d
+Still on day 3
+Vincent von Sperling
+Daily Accountability Updates. Still on day 3. Honestly been on day 3 for the past 2 days. But I'm not entirely surprised, since I think Nick mentioned that  3 comments.
+https://www.skool.com/makerschool/still-on-day-3
+Accountability Day: 91
+Sergej R
+Daily Accountability Updates. Accountability Day: 91. Some good ol' NUMBERS: LinkedIn Connections: 30 Messages: 20 Calls booked: 0 FUPs done: YES Work Deep work: 6h 3 comments.
+https://www.skool.com/makerschool/accountability-day-91-4
+The Structure of a SOLID Lead Gen Agency?
+Cris Morales
+General Discussion. The Structure of a SOLID Lead Gen Agency?. The more I'm doing this, the more I know my agency will most likely be a DFY lead generation agency. For anyon 6 comments.
+https://www.skool.com/makerschool/the-structure-of-a-solid-lead-gen-agency
+sell it first, figure it out after (daily accountability day 33)
+Dylan Jay
+Daily Accountability Updates. sell it first, figure it out after (daily accountability day 33). really tried to get out of the comfort zone today...applied for an upwork job for a hubspot CRM \(ive never ev 3 comments.
+https://www.skool.com/makerschool/sell-it-first-figure-it-out-after-daily-accountability-day-33
+FABLE 5.2 examples from our friend Nick
+Walt Nelson
+General Discussion. FABLE 5.2 examples from our friend Nick. In case you missed it, just check out these cool games and simulations! Nick, you are amazing. (https://www.yo 3 comments.
+https://www.skool.com/makerschool/fable-52-examples-from-our-friend-nick
+Instantly warmup setting
+Tom Börgers
+General Discussion. Instantly warmup setting. I might have messed up here with my Instantly warm-up settings. I believe I messed up the import and didn't pi 6 comments.
+https://www.skool.com/makerschool/instantly-warmup-setting
+Help me understand why nobody is viewing my applications, please.
+Evelina Petrova
+Roast Requests. Help me understand why nobody is viewing my applications, please.. As requested by Nick, adding 5 of my applications CVs and their Loom videos, so you can tell me what I am doin 5 comments.
+https://www.skool.com/makerschool/help-me-understand-why-nobody-is-viewing-my-applications-please
+Day 15
+Tom Börgers
+Daily Accountability Updates. Day 15. Daily Accountability streak: 15 days UW apps: 7 Much better day productivity wise then yesterday but what Nick 3 comments.
+https://www.skool.com/makerschool/day-15-5716c6e2
+Would you sell your voice for a $250 Upwork review?
+Seán Mallon
+General Discussion. Would you sell your voice for a $250 Upwork review?. So, got an offer for a voice recording job on Upwork for an AI voice company. The voice recordings will be use 6 comments.
+https://www.skool.com/makerschool/would-you-sell-your-voice-for-a-250-upwork-review
+Help me price my biggest deal so far
+Antonio Gasso
+General Discussion. Help me price my biggest deal so far. Okay, for those that don't know, I started partnering with a literal whale. theyre a marketing agency with mor 16 comments.
+https://www.skool.com/makerschool/how-do-i-price-the-biggest-deal-in-my-life-so-far
+Apple Developper Finally !
+Nisse Stordiau
+General Discussion. Apple Developper Finally !. Took me a while to do it Then i asked my ai agent to do it It was a long review. But... it is now done :\) 10 comments.
+https://www.skool.com/makerschool/apple-developper-finally
+Day 7 progress
+Justin Liu
+Daily Accountability Updates. Day 7 progress. Today I: - Switched my AI tool from ChatGPT to Kimi and switched my VPN node to a Hong Kong IP. - Set up Rize  4 comments.
+https://www.skool.com/makerschool/day-7-progress
+Day 50-51
+Emmanuel Uttams
+Daily Accountability Updates. Day 50-51. Yesterday: 2 Upwork apps sent 0 views 0 replies 22 connection requests sent 6 accepted 4 personalised vids sen 3 comments.
+https://www.skool.com/makerschool/day-50-51-2
+Whoops, late on this - 20261111 (belated)
+Nicholas Rougeau
+Daily Accountability Updates. Whoops, late on this - 20261111 (belated). BLUF - Delivery, errands, sick, more content ~~~ I was wondering why I had so few notifications and then I rem 6 comments.
+https://www.skool.com/makerschool/whoops-late-on-this-20261111-belated
+Upwork CV text replacement prompt
+Jonas Georg
+General Discussion. Upwork CV text replacement prompt. Hello, everyone! I skipped over the text replacement hint but it only took me 5 applications to realise how va 3 comments.
+https://www.skool.com/makerschool/upwork-cv-text-replacement-prompt
+Cold Email Retro #4
+Matt Cruz
+Roast Requests. Cold Email Retro #4. Putting here all my stats since retro #3 \(10/06\). Rounds 3 + 4, 6 niches, 6,199 emails, 4 positives. Every p 3 comments.
+https://www.skool.com/makerschool/cold-email-retro-4-2
+Please help with my first UpWork response
+Josif Pavlov
+General Discussion. Please help with my first UpWork response. I ve received my first reply but the problem is he want to see some of my past work. But I don't have any reel 4 comments.
+https://www.skool.com/makerschool/please-help-with-my-first-upwork-response
+Day 3/52 UpWork Apps
+Emmanuel Riak
+Daily Accountability Updates. Day 3/52 UpWork Apps. I spend the bulk of my day working on developing more case studies which is not revenue generating honestly. I 2 comments.
+https://www.skool.com/makerschool/day-352-upwork-apps
+Day 546
+Harsh K
+Daily Accountability Updates. Day 546. Day 546 - Goal $10k USD revenue for month Upwork apps: 5 Jobs won: 0 Total sales calls/meetings: 0 Total Youtu 4 comments.
+https://www.skool.com/makerschool/day-546
+Upwork Profile Roast
+Meriton Ameti
+Roast Requests. Upwork Profile Roast. Please roast my Upwork profile (https://www.upwork.com/freelancers/~01e66325af29487905?mp_source=share) 4 comments.
+https://www.skool.com/makerschool/upwork-profile-roast-0c2c51e3
+Have 3 Claude Duet Invites to share
+Jimmy Tran
+General Discussion. Have 3 Claude Duet Invites to share. I received a lot of value in this community so wanted to give back to everyone. I have 3 free Claude Duet invi 9 comments.
+https://www.skool.com/makerschool/have-3-claude-duet-invites-to-share
+Day 7 - progress update - 12/11
+Vansh Jain
+Daily Accountability Updates. Day 7 - progress update - 12/11. So I begin my exposure to n8n and no-code and the platforms surrounding it, so far just focusing on what no-co 2 comments.
+https://www.skool.com/makerschool/day-7-progress-update-1211
+First job after second proposal today!
+Lowie Jacobs
+Wins. First job after second proposal today!. Pretty nuts, didn't expect it to be this fast, $50 job so pretty decent there as well. Dude is super chill, ju 14 comments.
+https://www.skool.com/makerschool/first-client-after-second-proposal-today
+Have I been applying to "fake jobs" on Upwork
+Tom Börgers
+General Discussion. Have I been applying to "fake jobs" on Upwork. Maybe I'm going crazy, but I've noticed some pretty strange behaviour on Upwork. There are countless of these  4 comments.
+https://www.skool.com/makerschool/have-i-been-applying-to-fake-jobs-on-upwork
+it's been a while!
+Genevieve Claire
+General Discussion. it's been a while!. Hi all! I haven't posted here since end of September because I've been figuring a few things out... At the tim 13 comments.
+https://www.skool.com/makerschool/its-been-a-while-3
+Cold email (When someone says not interested)
+Melanie Pinilla
+General Discussion. Cold email (When someone says not interested). Hey all! Quick question. So, when we get a "Not interested" reply, do we leave it or ask them for feedback to  4 comments.
+https://www.skool.com/makerschool/cold-email-when-someone-says-not-interested
+Cold email performance drops after a ~week
+Žan Vengust
+General Discussion. Cold email performance drops after a ~week. Hi everyone, I'm noticing a pattern and wanted to ask if someone else does it too: Every time I start a cold e 7 comments.
+https://www.skool.com/makerschool/cold-email-performance-drops-after-a-week
+Roast my Upwork Profile
+Jonas Georg
+Roast Requests. Roast my Upwork Profile. Hi there! Had a really hard time putting this together, as I feel like I don't have much to show for. Thanks i 4 comments.
+https://www.skool.com/makerschool/roast-my-upwork-profile-88152ba0
+Accountalibity group in SE Asia time?
+Tom Randeau
+General Discussion. Accountalibity group in SE Asia time?. Hey, currently in Thailand, I'd like to join an accountability group, or create one with those in this same ti 16 comments.
+https://www.skool.com/makerschool/accountalibity-group-in-se-asia-time
+Roast My Upwork Profile
+Leonard Arambam
+Roast Requests. Roast My Upwork Profile. Hey everyone! Just finished setting up my Upwork profile and would love some honest feedback before I start ap 6 comments.
+https://www.skool.com/makerschool/roast-my-upwork-profile-95366f70
+Hey everyone!
+João Forja
+Introductions. Hey everyone!. I'm Forja, and I'm based out of Portugal. I've been a software dev for around 10 years now, building all kinds 8 comments.
+https://www.skool.com/makerschool/hey-everyone-fa02a7e8
+Day 34/83
+Ray Chung
+Daily Accountability Updates. Day 34/83. Sprint: Apps sent: 28 Views: 3. Replies: 1. Meetings: 0. Closed: 0. Lifetime: Apps sent: 175. Views: 27. Repli 4 comments.
+https://www.skool.com/makerschool/day-3483-3
+Day 2
+Dae Song
+Daily Accountability Updates. Day 2. as of yesterday i reset how i'm going to schedule my days so just dumping some things i'm doing here myself fo 3 comments.
+https://www.skool.com/makerschool/day-2-58007bc9
+First sales call - after 4 days of joining
+Marko Vukotic
+General Discussion. First sales call - after 4 days of joining. I just had a sales code with a US real estate agent. He wants to implement AI automation in his business. If y 6 comments.
+https://www.skool.com/makerschool/first-sales-call-after-4-days-of-joining
+      Actual Leverage  ·  Maker School desk  ·  Read-only capture  ·  Not for redistribution

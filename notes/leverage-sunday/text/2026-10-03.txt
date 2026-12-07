@@ -1,0 +1,540 @@
+
+The Leverage - Saturday, October 3, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 33
+Saturday, October 3, 2026
+Karachi  ·  missed 15:00 PKT catch-up
+98 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Daily Accountability
+86 Apps. 6 Hires. 18% Viewed. The Close Was Not the Leak.
+Shihan Cole, day 14, last 90 days on Upwork: 86 proposals, 16 viewed, 9 interviews, 6 hires. Of the people who read it, more than half booked a call. 2 of 3 of those hired him. He won jobs posted hours ago.
+By the Maker School desk  ·  11h  ·  Shihan Cole  ·  comments 8/8
+His own map: the close rate is not the problem. Getting seen is. 18% viewed. Not the writing. Not the skill. Visibility is volume and speed. 6 clients from 86 sends is 1 hire per 14 proposals. He had no idea which 6 would land, so he sent all 86.
+He focuses on funnels, websites, and content. Verified Max: 1 client every 14 apps is a goldmine. Scale it. Nate Singer said the opposite leak: viewed, cannot close. Shihan: start with jobs you have background on, or something real to show.
+Source: 
+skool.com/makerschool/accountability-post-day-14
+Inside this edition
+$3,250/mo
+ - referral, then cut the bloated scope
+3,320 emails
+ - subject q? bounced 47%
+$24,160
+ - 11 jobs. New Upwork accounts paid
+$10 posts
+ - Max still records the Loom
+$150-$300
+ - quote on the call, not in chat
+Filters too tight
+ - Max closes $5k from new accounts
+Vollna RSS
+ - MCP watch got restricted
+Ads later
+ - 2-3 case studies and $10k/mo
+City briefs
+The Record
+ - every source URL
+Wins
+$3,250/mo From a Referral. Scope Hit $5,850. He Cut It.
+19h  ·  Christian Terrone  ·  comments 5/5
+Consulting shop that sells advisory to CPA firms. Came from an active client. Started as cold email. LinkedIn organic bloated the ticket to $5,850/mo, over budget. Settled at $3,250/mo. The buyer wants SOP training so his team can take over in about 6 months and churn. Thread was congratulations only.
+3250mo-cold-email-and-crm-set-up-client-landed
+General Discussion
+3,320 Emails. 0 Closes. Subject "q?" Bounced 47%.
+20h  ·  Joe Johnson  ·  comments 4/4
+Reply 2.65%. Positive 11.32% of replies. Call booked 33% of positives. 6 true positives, about 0.2%. Bounce 6.3%. Gmail spam went from about 1% to 40% in a week. Coaches got zero. Best hook still: you pay nothing until it brings in $5k. He paused. Restart at 10-15 per inbox after 2 clean placement tests. Verified Tre: roast the icebreakers. City, activity, shared mission. Verified Max: scrape only the highest-quality addresses. It costs a couple of dollars.
+cold-email-retro-2-i-just-paused-cold-email
+Daily Accountability
+$24,160 Across 11 Jobs. Brand-New Upwork Accounts Paid.
+12h  ·  Bryce Lindberg  ·  comments 1/1
+September cash, title says October. Mix: $5k cold email, $3.6k SEO, $3.3k tattoo CRM, $2.5k iOS, $2.4k robocall app, then CRM and SaaS tickets down to a $500 MCP deposit. Goal was $30k. Some of the best Upwork clients had no hire history. Do not AI-automate late-pipeline client talk. Verified Max: upsell retainers on the bigger jobs.
+2416020-cash-collected-in-october-retro-daily-accountability-13
+General Discussion
+$10 on the Job Post Is a Placeholder. Max Still Records the Loom.
+20h  ·  Sharub Sharma  ·  comments 4/4
+Follow-up on $1,000 / $500 / $200 vague posts. Now $10 voice-agent and GHL listings. He has been quoting $9 and hoping to talk later. Verified Tre: price moves on the call if you use Nick's structure. Verified Max: apply anyway. Put one dot below the asked number. Record the Loom. Do not disqualify before the call. He still asked which number to put in the proposal.
+dealing-with-vague-job-postings-pt2
+General Discussion
+He Almost Quoted $80 in Chat. Tre Said $150-$300. Max Said Get on a Call.
+19h  ·  David Preitfellner  ·  comments 6/6
+40-60 second Opus motion ads. First one free. Applied at $23.63/hour. Wants pay per video. Verified Tre: $150-$300 with limited revisions, pack of 5 with a discount, offer 10 as a retainer door. Verified Max: scope on a call. Do not name the price in chat. David caught himself before the cardinal sin.
+what-should-i-price-this
+Bugs and Automation QA
+His Morning Filter Was $1,000 and 4.5 Stars. Max Closes $5k Jobs From New Accounts.
+6h  ·  Antonio Aiello  ·  comments 2/2, Max partial
+Claude plus Upwork MCP builds a 9-job shortlist at 8:00. His cuts: $40/h or $1,000 fixed, max 50 proposals, verified spend, 4.5+. Read-only. Verified Max, truncated: filters too high. He uses about $15/h and $0 fixed because those numbers are placeholders. He does not filter rating, proposal count, or verified payment. He has closed $5k+ from brand-new accounts. Antonio will loosen.
+how-to-find-the-best-upwork-proposals-every-morning
+General Discussion
+Upwork MCP Watch Got Restricted. Vollna RSS Does the Scan.
+17h  ·  John Besco  ·  comments 2/2
+Continuous job monitoring via MCP is against ToS. Workaround: Vollna at $24/mo. RSS from saved filters is free of API credits. Slack card with title, budget, age, tools, Build or Skip. MCP fires once, user-directed, after Build. Verified Max: uses Vollna, does not use MCP to find jobs.
+upwork-job-watcher
+General Discussion
+Ads After 2-3 Niche Case Studies and $10k/mo. Max: Scale the Mailboxes You Have.
+23h  ·  Alex Munoz  ·  comments 4/4
+Asked when Meta or Google ads beat email and Upwork. Verified Tre: later game. 2-3 case studies in one niche with a real outcome, plus $10k/mo. Think Finn and Hamza. Verified Max: who said ads are better? Add mailboxes. Scale the skill you already have.
+long-term-game-plan-for-generating-new-leads
+City brief
+Phone Numbers Are Fine. Skip the Links.
+Aman S asked if a phone number trips spam. Verified Tre: numbers OK in his experience, he still does not add one. Plumbers may want it. Avoid links. Verified Max: not necessary.
+cold-emails-add-phone-number
+Roast
+3 Revenue Case Studies Above the Upwork Fold.
+Gerrit Zanderink profile. Verified Tre: online bubble on, max skills, 3 portfolio pieces, more certs, 3 revenue case studies above the fold. Max partial: stack proof in the first section. People do not read past More.
+roast-my-upwork-profile-95ac8737
+Roast
+Start With "Why Did You Respond to My Email?"
+Vinay Malkani, first sales call, architecture firm, referral-driven, wants case studies first. Verified Tre: drop the transcript into a Connor Kaplan-style Claude skill. Max partial: do not hand them the questions. You set the frame.
+roast-my-sales-call-what-did-i-do-wrong
+City brief
+69 Apps. 7 Viewed. 0 Hires. The Looms Tell, They Do Not Show.
+Gab Peralta, 3 clients already, nothing from Upwork. 69/170 of the required apps. Hamza partial: 7 views and 0 interviews could be the Looms. Opening is social proof without talking about them. Verified Max: apply anyway. He still feels unqualified.
+accountability-day-17-44aa9732
+City brief
+Client Lost $225k. Next Phase Is ~$20k. Do Not Count Unpaid 50%.
+Cedric Lauster. Discounted a ~$3k fix because the retainer referred the dog coach. Dog-coach agent not on the board until 50% lands. LinkedIn to surgeons: 0% accept. Consultancies 7%.
+q4-challenge-292
+City brief
+$500 Retainer + 20% From LinkedIn Inbound.
+Antonio Gasso. MRR $6.9k. Spain inbound wanted a database enrich. He sold the full system. 2 more closed on first month free, they cover costs. Pitching a niche outbound add that could be +$10k/mo.
+60-day-sprint-560-day-267
+Wins
+Month 1 Extra $3,250. Best Upwork Clients Found Him.
+Brandon Miranda. $775 Upwork, $2,100 referrals, $300 from former clients and a live event. Missed daily app targets. Highest paid work is musician branding consults.
+month-1-retrospective-eed3d94f
+City brief
+Split Test the Short RE Email Against Longer Copy With Proof.
+Joel Acosta, 4 variants, subject seller appointments. 2,000-3,000 leads. Verified Max: why would they want your ads? Add proof. Split longer.
+roast-my-cold-email-9fbc574f
+City brief
+He Pasted Cashapp in the Upwork Chat. Flagged.
+Obinna Nwosu. Discovery-only buyer, no product. Thread 0 of 2, not inspected. Do not move payment off platform in the message box.
+day-16-big-mistake-on-upwork
+City brief
+Their Next Close Needs Your Demo in the Pitch.
+Nicholas Rougeau. Engineering-firm client wants a demo before they pitch their next buyer. If that buyer closes, mid to large retainer to run the stack.
+delivery-and-10-pieces-of-content-20261002
+City brief
+27 Apps. 0% Viewed. One Took 35 Minutes.
+Xavi Vibes. Application 26 was a CTO AI-dev role. He showed the whole SaaS setup. Diagnosis: too many job types. Nail 2, n8n and GHL, then expand.
+day-8-daily-accountability-4
+City brief
+Started the Month at ~13k in Retainers.
+Miguel Torrez. 5k EUR and 5.28k EUR France, 1k EUR Netherlands, $500 US plus $400 bonus after 8 meetings in a week. Construction-contract litigation coaching.
+day-275-365-playpool
+The Count
+Late catch-up of the missed 15:00 PKT job for 2026-10-03. Dedicated Chrome CDP 9223. Authenticated target 
+https://www.skool.com/makerschool?s=newest
+, title Maker School: AI Automation. 
+sortType: newest
+. Window 2026-10-02 15:00 to 2026-10-03 15:00 PKT, not rolling 24h from fire time. 6 pages, 180 observed, 99 in-window, 98 after dedupe, URL unique, fingerprint unique. Boundary on pages 5 and 6. Categories: 49 Accountability, 28 General, 14 Roast, 4 Wins, 3 QA. 27 URLs already sat in the 2026-10-02 rolling file. Those stories were not re-led. Posts after 15:00 PKT today are a gap until the 2026-10-04 job.
+Living corpus: seed 14,430. This batch 71 added, 27 overlap. Working file 16,729 rows, 16,729 unique URLs. Newest 2026-10-03. 180-day snapshot untouched.
+Comments: 18 threads opened, 60 visible, 17 fully visible, 0 partial threads, 1 not inspected (Obinna Cashapp 0/2). 4 Max/Hamza comments still truncated after See more clicks. 80 other commented posts uninspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from the stories. They remain in The Record.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. 27 rows also appeared in the 2026-10-02 paper and were not re-led.
+Story
+Author
+What it is
+URL
+Can you please help me?
+Kennedy Junio Dos Santos Rocha
+General Discussion.
+https://www.skool.com/makerschool/can-you-please-help-me
+Day 140 | Bosnia Update
+Maxi Simon
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-140-bosnia-update
+Has anyone become a Claude certified partner or holds a Claude certificate?
+Gus Balcombe
+General Discussion.
+https://www.skool.com/makerschool/has-anyone-become-a-claude-certified-partner-or-holds-a-claude-certificate
+Morning job filter
+Antonio Aiello
+QA. Max partial: filters too tight. New accounts close $5k+.
+https://www.skool.com/makerschool/how-to-find-the-best-upwork-proposals-every-morning
+69 apps, 7 viewed
+Gab Peralta
+Accountability. 0 hires. Looms tell, do not show. Hamza partial.
+https://www.skool.com/makerschool/accountability-day-17-44aa9732
+Day 74 -back on the Horse
+Daschel Gorgenyi
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-74-back-on-the-horse
+Day 59-64/90
+Leon Manuel
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-59-6490
+Beginners question 
+Primus Chan
+General Discussion.
+https://www.skool.com/makerschool/beginners-question
+$225k loss, ~$20k next
+Cedric Lauster
+Accountability. Do not count unpaid 50% upfront.
+https://www.skool.com/makerschool/q4-challenge-292
+Oct 9.1k, collected 3.5k
+Jack Rougeau
+Accountability. Branded onboarding checklist.
+https://www.skool.com/makerschool/chill-day-delivery-shopping-20261002
+Accountability Day 304/365
+Josh White
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-304365-2
+back at 3 (accountability 15)
+Dmytro Petryshchuk
+Daily Accountability Updates.
+https://www.skool.com/makerschool/back-at-3-accountability-15
+Sprint Day 0/84 | Balance
+Joel Acosta
+Daily Accountability Updates.
+https://www.skool.com/makerschool/sprint-day-084-balance
+Lead: 86 apps, 6 hires
+Shihan Cole
+Accountability. 18% viewed. Close rate was not the leak. 8/8 comments.
+https://www.skool.com/makerschool/accountability-post-day-14
+Day 6
+Sergei Zdorenko
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-6-0d98e254
+MONTH 2 - Day 30
+Zayane Flow
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-2-day-30-4
+3.2
+Anthony Decaro
+Daily Accountability Updates.
+https://www.skool.com/makerschool/32
+$24,160 September mix
+Bryce Lindberg
+Accountability. 11 named jobs. New UW accounts paid.
+https://www.skool.com/makerschool/2416020-cash-collected-in-october-retro-daily-accountability-13
+USA Day 2/35
+Maximilian Lesek
+Daily Accountability Updates.
+https://www.skool.com/makerschool/usa-day-235
+How can my emails be less crap? (pardon my french)
+Zayane Flow
+Roast Requests.
+https://www.skool.com/makerschool/how-can-my-emails-be-less-crap-pardon-my-french
+Roast my Loom !!
+Choukri Masbaj
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-loom-67833ad6
+Daily Updates | Day #214
+Aaron T
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-updates-day-214
+Day(1/90)
+Shahab khan Oriakhil
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day190
+Day 17 - under the weather
+Obinna Nwosu
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-17-under-the-weather
+Accountability Day 9/90💸 (90 Day Conquest)
+Lorenzo Villarreal
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-990-90-day-conquest-2
+Day 1 | Domains are up | Teddy&#x27;s Accountability Update
+Teddy Grigorakos
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-1-domains-are-up-teddys-accountability-update
+Scraper advice ? 
+Mohamed Bilel Saidi
+General Discussion.
+https://www.skool.com/makerschool/scraper-advice
+Day 14/90
+John Besco
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-1490-2
+Loom Roast / My first Live Upwork App
+Ricky Sommerfeld
+Roast Requests.
+https://www.skool.com/makerschool/loom-roast-my-first-live-upwork-app
+Closed a feature to existing client for +$800
+Anatoly Spektor
+Wins.
+https://www.skool.com/makerschool/closed-a-feature-to-existing-client-for-800
+Daily Accountability &quot;Spooky&quot; Sprint 4/24
+Sam Bird
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-accountability-spooky-sprint-424
+Roast my Upwork Profile
+Kalen Grant
+Roast Requests.
+https://www.skool.com/makerschool/roast-my-upwork-profile-d782845c
+Daily Accountability 
+Luke Povey
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-accountability-16d5ba65
+Highly recommend big TV + Opus particle visuals
+Nicholas Rougeau
+General Discussion.
+https://www.skool.com/makerschool/highly-recommend-big-tv-opus-particle-visuals
+Day 60 - Life Progress
+Callem Simpson
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-60-life-progress
+Vollna RSS watch
+John Besco
+General. MCP continuous watch restricted. Verified Max uses Vollna.
+https://www.skool.com/makerschool/upwork-job-watcher
+~13k retainers to start
+Miguel Torrez
+Accountability. Construction litigation coaching.
+https://www.skool.com/makerschool/day-275-365-playpool
+Day 5/90 - Usage limit
+Gerrit Zanderink
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-590-usage-limit
+Accountability 276
+Jonatan Zagury
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-276
+Instantly subscription
+Shahab khan Oriakhil
+General Discussion.
+https://www.skool.com/makerschool/instantly-subscription-2
+Phone in cold email
+Aman S
+General. Verified Tre: numbers OK, skip links. Max does not add one.
+https://www.skool.com/makerschool/cold-emails-add-phone-number
+30 days sprint (day 1)
+Enej Stanovnik
+Daily Accountability Updates.
+https://www.skool.com/makerschool/30-days-sprint-day-1
+Price on the call
+David Preitfellner
+General. Verified Tre $150-$300 packs. Max: do not quote in chat.
+https://www.skool.com/makerschool/what-should-i-price-this
+$3,250/mo referral
+Christian Terrone
+Wins. Scope hit $5,850. Cut it. Thread praise only.
+https://www.skool.com/makerschool/3250mo-cold-email-and-crm-set-up-client-landed
+Codex MVP usage
+Gerrit Zanderink
+General Discussion.
+https://www.skool.com/makerschool/codex-mvp-usage
+$10 job posts
+Sharub Sharma
+General. Verified Max: placeholders. Still send the Loom.
+https://www.skool.com/makerschool/dealing-with-vague-job-postings-pt2
+Demo for their next close
+Nicholas Rougeau
+Accountability. Engineering firm wants a demo in the pitch.
+https://www.skool.com/makerschool/delivery-and-10-pieces-of-content-20261002
+3,320 emails paused
+Joe Johnson
+General. Subject q? bounced 47%. Verified Tre/Max.
+https://www.skool.com/makerschool/cold-email-retro-2-i-just-paused-cold-email
+Accountability 05
+Munise S
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-05
+Make me cry (website roast)
+Dylan Jay
+Roast Requests.
+https://www.skool.com/makerschool/make-me-cry-website-roast
+Lead Generation
+The Company
+Bugs &amp; Automation QA.
+https://www.skool.com/makerschool/lead-generation-ff063c39
+UW profile roast
+Gerrit Zanderink
+Roast. Verified Tre: proof above the fold. Max partial on bio.
+https://www.skool.com/makerschool/roast-my-upwork-profile-95ac8737
+(Road to $50k) Daily Post #40
+Justin Lobb
+Daily Accountability Updates.
+https://www.skool.com/makerschool/road-to-50k-daily-post-40
+NickCam source code - replace Camo (fo free)
+Nicholas Rougeau
+General Discussion.
+https://www.skool.com/makerschool/nickcam-source-code-replace-camo-fo-free
+Day 21
+Alex Konoriev
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-21-96cb02cb
+Month 2 Day 23
+Stuart Fong
+Daily Accountability Updates.
+https://www.skool.com/makerschool/month-2-day-23-92edf192
+Oct 1 Accountability
+Kenneth Chiba
+Daily Accountability Updates.
+https://www.skool.com/makerschool/oct-1-accountability
+Accountability post number 282. 
+Nicola C.
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-post-number-282
+$500 + 20% from LI
+Antonio Gasso
+Accountability. 2 more first month free, they cover costs.
+https://www.skool.com/makerschool/60-day-sprint-560-day-267
+Accountability day 85. 
+Abhi Gawade
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-85-2
+DAILY POST 46/100 - EOY 26
+Bojan Tomov
+Daily Accountability Updates.
+https://www.skool.com/makerschool/daily-post-46100-eoy-26
+When to run ads
+Alex Munoz
+General. Verified Tre: 2-3 niche case studies and $10k/mo. Max: scale mailboxes.
+https://www.skool.com/makerschool/long-term-game-plan-for-generating-new-leads
+Building our own creator database instead of paying tools. Has anyone done this?
+Hamza Od
+Bugs &amp; Automation QA.
+https://www.skool.com/makerschool/building-our-own-creator-database-instead-of-paying-tools-has-anyone-done-this
+Accountability Day: 63
+Sergej R
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountability-day-63-4
+Accountadaily 10.02
+Israel Resendiz
+Daily Accountability Updates.
+https://www.skool.com/makerschool/accountadaily-1002
+Month 1 extra $3,250
+Brandon Miranda
+Wins. $775 UW found him. $2,100 referrals.
+https://www.skool.com/makerschool/month-1-retrospective-eed3d94f
+Acc Post October Day 2 (Total Days = 396)
+Mia Wilkins
+Daily Accountability Updates.
+https://www.skool.com/makerschool/acc-post-october-day-2-total-days-396
+Sales call roast
+Vinay Malkani
+Roast. Verified Tre: analyze the transcript. Max partial on frame.
+https://www.skool.com/makerschool/roast-my-sales-call-what-did-i-do-wrong
+Day 8 - Daily accountability
+Xavi Vibes
+Daily Accountability Updates.
+https://www.skool.com/makerschool/day-8-daily-accountability-4
+RE cold email
+Joel Acosta
+Accountability. Verified Max: split test longer copy with proof.
+https://www.skool.com/makerschool/roast-my-cold-email-9fbc574f
+Cashapp in chat
+Obinna Nwosu
+General. Flagged. Thread 0/2 not inspected.
+https://www.skool.com/makerschool/day-16-big-mistake-on-upwork
+Help with Upwork
+Akash Khanna
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/help-with-upwork
+58
+Samir Khan
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/58
+Vayne.io Question
+Aman S
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/vayneio-question
+Month 4 Day 5
+Slade Strydom
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/month-4-day-5-2
+Low friction Meta Ads Offer 
+Jordan Collazo
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/low-friction-meta-ads-offer
+Cold email guarantee / offer help!
+Nicholas Ambrose
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/cold-email-guarantee-offer-help
+Help with an offer
+Akash Khanna
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/help-with-an-offer
+83/83
+Ray Chung
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/8383
+One shot Prompt vs Few Shot Prompt
+Heath Wright
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/one-shot-prompt-vs-few-shot-prompt
+Boosting?
+Mostafa El Bendary
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/boosting-2
+Loom roast to tear apart
+Stephen Carolan
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/loom-roast-to-tear-apart
+Roast me
+Ricky Sommerfeld
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/roast-me-6e4df14d
+Roast My Upwork Profile
+Arun Antony
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/roast-my-upwork-profile-8404ee31
+Tracking my Upwork applications
+Subhan Atakishiyev
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/tracking-my-upwork-applications-2
+Anyone else running into these upwork scams?
+Clayton Baryo
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/anyone-else-running-into-these-upwork-scams
+Google 4 Argon
+Clayton Baryo
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/google-4-argon
+Claude Certified Partner (FINALLY)!
+Emilos Helios
+Wins. Also in 10-02 edition.
+https://www.skool.com/makerschool/claude-certified-partner-finally
+Offers Roast - Kind of Stuck in Overthinking
+Callem Simpson
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/offers-roast-kind-of-stuck-in-overthinking
+Anyone finding success in a content gen agency set up?
+Michael Ward
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/anyone-finding-success-in-a-content-gen-agency-set-up
+Lead Scraping
+Shaun Learmond
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/lead-scraping-a1625542
+Day 505
+Harsh K
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/day-505
+Day 10 and 11/101 - 90 days left to 10k
+Emmanuel Uttams
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/day-10-11101-90-days-left-to-10k
+Day 53: +$120 upsell, 10 UW apps, 1 Call Booked
+Anatoly Spektor
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/day-53-120-upsell-10-uw-apps-1-call-booked
+Day 212/334 Accountability
+Anwar Bouilouta
+Daily Accountability Updates. Also in 10-02 edition.
+https://www.skool.com/makerschool/day-212334-accountability
+Community call recording 29th Sept (part 2)
+Rakhin Amin
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/community-call-recording-29th-sept-part-2
+1st Call on Upwork [Solved]
+Erich Keller
+General Discussion. Also in 10-02 edition.
+https://www.skool.com/makerschool/1st-call-on-upwork
+Please ROAST my cold emails!
+Allwin Jarviz
+Roast Requests. Also in 10-02 edition.
+https://www.skool.com/makerschool/please-roast-my-cold-emails-2
+      The Leverage, Saturday, October 3, 2026. Catch-up of the missed 15:00 PKT job. Window 2026-10-02 15:00 to 2026-10-03 15:00 PKT. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.
