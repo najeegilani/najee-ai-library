@@ -1,0 +1,254 @@
+
+The Leverage – Tuesday, September 22, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 22
+Tuesday, September 22, 2026
+Karachi  ·  18:36 PKT capture
+108 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Wins
+$11k From 2 Upwork Clients. He Filters Spend and Hire Rate, Then Sends 3 Apps a Day.
+Abhi Gawade posted his first $11k month after April and June at $0. The mix is $7k plus $4k. All of it is Upwork. No retainers yet, and no new close this month. Next target is $15k.
+By the Maker School desk  ·  19h  ·  Abhi Gawade
+He says he is skipping low-budget jobs. Verified replies in the 38-comment thread: the work is AI automation and SaaS MVPs. He targets higher spend, higher hire rate, and payment-verified new clients. Daily input is 3 applications. Most current work is still Phase I and Phase II; he plans to pitch retainers after those land.
+Self-reported. Concentration risk is 2 clients. The rest of the thread is congratulations. Harsh K told him to push retainers and expansion builds on the live accounts now.
+Source: 
+skool.com/makerschool/first-11k-month
+Inside this edition
+16 booked calls
+ – then $13k of performance-only proposals
+$50 fixes
+ – Nick: wait 1 or 2 jobs, then 3 digits
+10 of 14
+ – HTML plus Loom, no PDF
+Do not hand over the ads
+ – Tre on asset outreach
+Cut scope, not price
+ – $1.2k for 20 appointments
+First 150 characters
+ – bury the Loom and views die
+$6.15k in month 4
+ – Upwork custom dev paid
+City briefs
+The Record
+ – every source URL
+Daily Accountability
+16 Booked Calls Before 10am. Then 5 Proposals Hit $13k. All Wanted Performance-Only.
+9h  ·  Chigozie Erondu
+2,912 reachouts, 66 responses, 49 opportunities, 16 booked, 0 closed. He verified mobiles, then ran a 5 to 7 minute loop from 5am to 10am: reply on email, ring, voicemail or SMS, email again. Booking rate about 32%. Five calls became five proposals, about $13k of pipeline. Every buyer pushed zero-upfront, performance-only. Comments were praise. Loom not transcribed.
+Move:
+ on the next positive, email, call, and SMS in one pass. Do not accept performance-only as the default close.
+skool.com/makerschool/how-i-got-16-booked-calls-in-a-day-accountability-day-163
+Retainers
+Don't Charge $50 Fixes. Nick: 1 or 2 More Jobs, Then Pitch a 3-Digit Retainer.
+10h  ·  Jagi Singh, with Nick Saraev
+A $100 Zapier gig turned into "new issue lol could u do this + how much." The client wants 15-minute and 2-hour HVAC lead-gen tasks. Jagi asked whether to pitch a retainer now. September: 86 apps, 21 views, 11 replies, 5 calls, 2 closed, $508.49 collected.
+Verified.
+ Nick Saraev: do this 1 or 2 more times, make him depend on you, pitch a retainer in a week or two. Do not charge $50. Charge $100 or $200 so he is used to 3 digits. Maximilian Lesek: do the small fix, over-deliver, then upsell.
+Move:
+ next tiny follow-on is $150 to $250, not $25. Calendar a retainer pitch after the second extra job.
+skool.com/makerschool/sprint-day-790-should-i-go-for-retainer
+Proposals
+HTML + 3-Min Loom Closed 10 of 14. PDFs Were Dropped.
+19h  ·  Aleix Torres asked. Nicholas Rougeau answered.
+Aleix sends a PDF after cold-email sales calls and asked if adding a 3-minute Loom lifts close rate.
+Verified, partial thread.
+ Nicholas Rougeau: they no longer send PDFs. Custom HTML at proposal.yourwebsite.com/client-name plus a short Loom. Anecdote: 10 closed of 14 pitched. Never sent PDFs, so there is no A/B. Maximilian Lesek: split-test; HTML can hold GIFs. 2 of 6 replies were not expanded.
+Move:
+ host the next proposal as a page plus a 3-minute Loom. Do not attach a PDF as the only artifact.
+skool.com/makerschool/how-to-increase-conversion-in-proposal-stage
+Cold email
+Don't Hand Over the Ads. Tre: Loom Walkthrough, 2 Times, Files Stay for the Call.
+22h  ·  Soyeon Yoon, with Tre Heart
+Asset-based email to 7 and 8-figure ecom: "Can I share 3 static ads I just created for you?" When they say yes, she sends the files. They ghost, or they run the ad and still skip the meeting. 0 sales in 6 months. Meeting booked: 0.
+Verified.
+ Tre Heart: send the asset as a Loom, explain why each ad should convert, offer 2 times, keep the files for the call. A finished file removes the reason to meet. Maximilian Lesek: split-test send-first vs call-first, and post volume. Without send and meeting counts, 0 sales is not a verdict on ecom.
+Move:
+ next "yes" gets a Loom plus 2 times. Do not attach the creative until they are on the call.
+skool.com/makerschool/asset-based-outreach-when-do-you-ask-for-meeting
+Pricing
+$1.2k for 20 Appointments in 60 Days. Cut Scope, Not the Same Scope Cheaper.
+13h  ·  Cris Morales, with Maximilian Lesek
+Two positives, email and LinkedIn, both asked price. Offer: 20 appointments in 60 days via cold email plus possible LinkedIn. He wants $1.2k to get flow, then raise later. Asked whether to drop price if they flinch.
+Verified.
+ Maximilian Lesek: be flexible by changing scope. Same scope at a lower number makes the price look made up. On the call, look for middle ground. Callem Simpson's reply was truncated behind See more and is not used here.
+Move:
+ quote $1.2k. If they cannot, cut appointments or channels. Do not keep 20-in-60 at $800.
+skool.com/makerschool/being-flexible-with-price-but-also-decisive-price-objections
+Upwork
+6 of 50 Viewed. Max: Put the Loom in the First 150 Characters.
+16h  ·  Sim Sandhu, with Maximilian Lesek
+Second retrospective. Views rose from 0 of 50 to 6 of 50. Still a roast, not a close.
+Verified.
+ Maximilian Lesek: the cover letter is too long and the link sits at the bottom. Put it in the first ~150 characters. Use the updated Month 1 MVP templates. Maxi Simon, separate post: 378 apps, 41 viewed (10.8%), 13 replies, 1 closed. He is split-testing 120-character CVs that lead with a free MVP Loom.
+Move:
+ rewrite live CVs so the Loom URL is in the first 150 characters. Stop judging view rate before ~50 apps.
+upwork-retrospective-2-261fd324
+day-129-waking-up-at-430am
+Wins
+$6.15k in Month 4. Upwork Custom Dev Paid. He Paused Outreach to Fulfill.
+23h  ·  Francisco Salazar
+Best month so far. Closed: 2 AI OS dashboards at $3.2k and $2.6k for the same client, both Upwork. Cash collected: cold-email systems $650 and $900, dashboard deposits $1.6k and $1.3k, custom-dev retainer $1.7k. Total $6.15k. Highest-revenue work is custom Upwork builds, which is why he cannot scale while full-time. Comments were congratulations only.
+Move:
+ if Upwork custom is the paid wedge, productize the second build for that same buyer instead of hunting a new niche this week.
+skool.com/makerschool/month-4-615k-in-september-best-month-yet-scaling-question
+City brief
+$2,600 Pilot Got a Verbal Yes. Cash Collected $5,817.
+Josh White, Day 293. Goal $20,000. 4 Upwork apps, 0 cold email. He asked how to get annual revenue on a discovery call without making it awkward. Thread not used as a method.
+accountability-day-293365-2
+City brief
+100 Upwork Apps, 0 Clients. He Still Took a $20 Audit.
+Hamza Od is at $25,745 toward $100k. Hypothesis: 10 apps a day plus 12 ad creatives a week. He over-delivered the $20 job and is taking a $300 follow-on to reach a larger one. Self-reported, not a recommended floor.
+accountability-post-day-310-2
+City brief
+1,400 Cold Emails, 124 Apps, Earnings -€965
+Patrick Hughes, 3-month retro. 3 sales calls, 2 Upwork clients, €1,510 revenue vs €2,475 expenses. He stopped all outreach when a client landed. Maximilian Lesek: 124 apps in 3 months is light; sprint when he is back.
+first-3-months-in-maker-skool-retro
+City brief
+453 Apps, 26% Viewed, $17,284 Secured
+Samir Khan. Collected $7,190, booked $10,094. This week 5 apps, 0 views, $450 booked. He is still throwing spaghetti on Upwork until year end, then wants a productized offer.
+49
+Copy
+Nick: Split-Test a Free First Placement
+Emmanuel Uttams signed a recruitment client on 10 attended meetings in 30 days or $0. Nick Saraev, verified: casual first name is fine. Split-test copy that leads with the first placement free, and offer a ready-made candidate from a named company. Max: kill "just bumping in case it got buried."
+roast-my-recruitment-clients-cold-email-copy-before-i-launch
+City brief
+$5 Ad Spend, $10k If 1 Converts
+Joel Acosta. Manychat proposal to a marketing agency, meta ads to a realtor. He used Tre Heart's pencil math: $5 to reach thousands, 1 conversion at $10k. Lesson: pitch 1 problem, not a system rebuild.
+day-60-4
+City brief
+Ask Them to Turn Off the Screenshot Tracker
+Noah Manner hates hourly screenshots and wants fixed-price for agency scale. Verified: Jagi Singh asked a client to turn the tracker off and now logs hours manually. Anwar Bouilouta: both have a place; some high-LTV stays hourly. Maximilian's full hourly-as-retainer note was truncated.
+fixed-vs-hourly-jobs
+City brief
+Stop Being the Free Website Guy
+Emmanuel Uttams is still saved as "website-free guy" after a year of GHL, Wix, payments, and AI nurture. The buyer paid someone else on Fiverr, then came back. Maximilian Lesek, verified: frame paid work as the next phase. He did the same and the client said yes.
+ive-been-the-free-website-guy-for-over-a-year-what-would-you-do-here
+City brief
+Instantly Lead Finder Is Mixed. Tre Still Prefers Sales Nav.
+Akash Khanna has 1 to 2 hours a day. Tre Heart, verified: Nick had issues months ago; use Sales Navigator unless Nick says otherwise. Airmail, separate thread: Maximilian Lesek says mix providers so one blacklist does not kill the client.
+instantly-leads-setup
+anyone-showing-promising-results-with-airmail
+City brief
+He Diverted You to His Team. Get 100 Shitty Calls.
+Cohen Allingham, Day 82. Sales call ended with the buyer's sales team talking capacity. Next step Wednesday. 3 more calls tomorrow. Nick Saraev, verified: crappy calls happen. Get 100 out of the way before worrying about performance.
+maker-school-day-82
+City brief
+1 of 11 Viewed Is Not a Sample
+Drew Knowles, 6 apps, invoice out, $1,000 to $1,500 more from one client. Verified: Jagi Singh, wait for 70 to 100 apps. Maximilian Lesek, wait for ~50 before judging the CV.
+day-2-30-2
+City brief
+600 Emails, 1 Curious Reply, 0 Calls
+Slade Strydom. 365 new leads, 4 sending days, 4 bounces, 2 non-OOO replies. One positive was curious, then not interested. Too little volume for a niche verdict.
+month-3-day-26
+The Count
+Catch-up run. Capture 18:36 PKT from the dedicated Maker School Chrome profile on CDP 9223. Window: September 21, 18:36 to September 22, 18:36 PKT. Chronological feed 
+?s=newest
+. 6 pages, 180 observed, 108 in-window, 108 after dedupe, 0 duplicates, URL unique and fingerprint unique. Boundary evidenced on pages 5 and 6 (newest createdAt before window start). Categories: 63 Daily Accountability, 20 General Discussion, 11 Introductions, 8 Roast Requests, 4 Wins, 2 Bugs and Automation QA.
+Living corpus: seed 14,430. This batch 108 added, 0 overlap. Working file 15,716 rows, 15,716 unique URLs. Newest included 2026-09-22.
+Coverage hole: no daily capture from September 19, 15:57 PKT through September 21, 18:36 PKT. Those posts are not in this edition.
+Comments: 22 threads opened, 111 comments visible, 21 fully visible, 1 partial (proposal thread, 2 replies not expanded). 37 comments selected from 15 threads. 82 other in-window posts with comments were not inspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: first $11k month
+Abhi Gawade
+Wins. $7k plus $4k, 2 clients, 3 apps a day. All Upwork.
+https://www.skool.com/makerschool/first-11k-month
+16 booked calls
+Chigozie Erondu
+Accountability. 2,912 reachouts, 16 booked, $13k pipeline, performance-only.
+https://www.skool.com/makerschool/how-i-got-16-booked-calls-in-a-day-accountability-day-163
+Should I go for retainer?
+Jagi Singh / Nick Saraev
+Accountability. $100 Zap gig. Nick: 3-digit follow-ons, then retainer.
+https://www.skool.com/makerschool/sprint-day-790-should-i-go-for-retainer
+Proposal conversion
+Aleix Torres / Nicholas Rougeau
+General Discussion. HTML plus Loom. 10 of 14. Partial thread.
+https://www.skool.com/makerschool/how-to-increase-conversion-in-proposal-stage
+Asset-based outreach
+Soyeon Yoon / Tre Heart
+General Discussion. Do not hand over ads. Loom plus 2 times.
+https://www.skool.com/makerschool/asset-based-outreach-when-do-you-ask-for-meeting
+Price objections
+Cris Morales / Maximilian Lesek
+General Discussion. $1.2k for 20 in 60. Cut scope, not price.
+https://www.skool.com/makerschool/being-flexible-with-price-but-also-decisive-price-objections
+Upwork retrospective 2
+Sim Sandhu / Maximilian Lesek
+Roast. 6 of 50 viewed. Loom in first 150 characters.
+https://www.skool.com/makerschool/upwork-retrospective-2-261fd324
+Day 129 CVs
+Maxi Simon
+Accountability. 378 apps, 10.8% viewed, 1 closed. 120-character CVs.
+https://www.skool.com/makerschool/day-129-waking-up-at-430am
+Month 4, $6.15k
+Francisco Salazar
+Wins. Upwork dashboards plus cold-email systems plus $1.7k retainer.
+https://www.skool.com/makerschool/month-4-615k-in-september-best-month-yet-scaling-question
+Day 293
+Josh White
+Accountability. $5,817 collected. $2,600 verbal yes.
+https://www.skool.com/makerschool/accountability-day-293365-2
+Day 310
+Hamza Od
+Accountability. $25,745. 100 Upwork apps, 0 clients. $20 audit.
+https://www.skool.com/makerschool/accountability-post-day-310-2
+3-month retro
+Patrick Hughes
+Accountability. 1,400 emails, 124 apps, -€965. Stopped outreach.
+https://www.skool.com/makerschool/first-3-months-in-maker-skool-retro
+All-time 453 apps
+Samir Khan
+Accountability. 26% view rate. $17,284 secured.
+https://www.skool.com/makerschool/49
+Recruitment copy roast
+Emmanuel Uttams / Nick Saraev
+Accountability. 10 meetings in 30 days or $0. Free first placement test.
+https://www.skool.com/makerschool/roast-my-recruitment-clients-cold-email-copy-before-i-launch
+Day 60 meetings
+Joel Acosta
+Accountability. Pencil math $5 to $10k. One-problem pitch.
+https://www.skool.com/makerschool/day-60-4
+Fixed vs hourly
+Noah Manner / Jagi Singh
+General Discussion. Ask to turn off the screenshot tracker.
+https://www.skool.com/makerschool/fixed-vs-hourly-jobs
+Free website guy
+Emmanuel Uttams / Maximilian Lesek
+General Discussion. Charge the next phase.
+https://www.skool.com/makerschool/ive-been-the-free-website-guy-for-over-a-year-what-would-you-do-here
+Instantly leads
+Akash Khanna / Tre Heart
+General Discussion. Mixed quality. Prefer Sales Nav.
+https://www.skool.com/makerschool/instantly-leads-setup
+Airmail
+Roman Moschitta / Maximilian Lesek
+General Discussion. Mixed. Diversify mailbox providers.
+https://www.skool.com/makerschool/anyone-showing-promising-results-with-airmail
+Day 82 sales call
+Cohen Allingham / Nick Saraev
+Accountability. Diverted to the buyer's team. Get 100 calls.
+https://www.skool.com/makerschool/maker-school-day-82
+Day 2 / 30
+Drew Knowles
+Accountability. 1 of 11 viewed. Wait for 50 to 100 apps.
+https://www.skool.com/makerschool/day-2-30-2
+Month 3 Day 26
+Slade Strydom
+Accountability. 600 emails, 1 positive, 0 calls.
+https://www.skool.com/makerschool/month-3-day-26
+      The Leverage, Tuesday, September 22, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Catch-up run. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

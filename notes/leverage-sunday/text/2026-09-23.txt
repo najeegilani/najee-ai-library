@@ -1,0 +1,269 @@
+
+The Leverage – Wednesday, September 23, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 23
+Wednesday, September 23, 2026
+Karachi  ·  18:48 PKT capture
+120 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Upwork unit economics
+A Win Every 70 Proposals. $170 CAC. Boosts Added $0.
+Anatoly Spektor posted 30 days of Upwork math: $682 on connects, $12 per view, $45 per interview, $170 CAC, 9.8x LTV/CAC. He sends about 10 apps a day. 80% of clients buy again. Boosts cost about 5x and produced zero difference last month, so he now boosts only late jobs he still wants.
+By the Maker School desk  ·  10h  ·  Anatoly Spektor
+The view rate is low and he knows it. The number he cares about is cadence: a new win every 70 proposals, which at 10 a day is about one new client a week, before repeat work. Recurring has not fully kicked in, so CAC may still fall. Thread comments were congratulations only. Treat the LTV/CAC as self-reported.
+Same window, same operator: September closed $10,600 after a $600 upsell the client called impressive, a pause, then a $250 milestone two hours later. Day 43 accountability: $10,450 closed on 6 jobs and 4 upsells, 9 Upwork apps, 400 cold emails, 18 LinkedIn connects, 14 hours, and a $1k/mo lead still open.
+Source: 
+skool.com/makerschool/some-30-days-uw-stats
+skool.com/makerschool/250-upsell
+skool.com/makerschool/day-43-9-uw-apps-400-emails-18-li-lost-of-delivery
+Inside this edition
+$4,566
+ – small decisions, not one ask
+1,036 dials
+ – 0 offers sent
+$5 first job
+ – do not price the next 500 that way
+1,200 EUR
+ – exit at 600 EUR
+$1,450 + $450/mo
+ – MSP appointments
+$3k / 20 appts
+ – do not lock one price
+First 5 minutes
+ – Thursday sales open
+City briefs
+The Record
+ – every source URL
+Wins
+$4,566 Newsletter. He Sold It With Small Decisions, Not One Ask.
+5h  ·  Nicola C.
+Turnkey AI system: Instagram and YouTube into a weekly newsletter in the client’s voice. No retainer. Coffee-industry founder from a live training course, then a call. He says the change was leading a series of small decisions instead of one big ask, until signing felt like the next step. Thread was congratulations only.
+Move:
+ on the next close, script 3 micro-yeses before the number. Do not dump the whole package in one ask.
+skool.com/makerschool/closed-a-newsletter-deal-4566-usd
+Roast Requests
+1,036 Dials. 10 Sales Calls. 0 Offers Sent.
+20h  ·  Nicola C., with Tre Heart and Maximilian Lesek
+Dental practices, 30 working days, dialer numbers: 1,036 dials, 477 answered, 64 owners, 13 appointments, 3 no-shows, 10 sales calls held, 0 offers sent, about 10 hours of talk. Median conversation 56 seconds. He waited for the prospect to ask for the offer. One person asked, then no-showed. Missed-call AI was not a felt pain in this niche. He asks whether to change the list or the offer.
+Partial thread.
+ Cris Morales: 2.72% appointment-booked rate on answered calls. Maximilian Lesek, truncated: about 20 minutes of talk a day; scale talk time toward 2 hours with a power dialer. Tre Heart, truncated: autodialer plus in-person with a small gift.
+Move:
+ if a channel produces attention and zero offers, change the offer before you add hours. Do not wait for the prospect to request the pitch.
+skool.com/makerschool/cold-calling-channel-30-days-retrospective-dental-practice-niche
+Wins
+He Charged $5 for 75 Leads. The Next 500 Should Not Be $5.
+12h  ·  Fabian Abacum. Verified thread.
+First Upwork client: 75 qualified leads. He boosted hard, attached a Loom, a PDF, and an infographic. Advertised price on the original 50-lead job was $100. He charged $5 and ran at a loss on Claude and Apify. Client now wants 500 more. He says tool cost on the follow-on may exceed $400. Claude and Codex suggested a $1,000 floor. He does not want to look like a seasoned lead-gen shop.
+Verified.
+ Osman Mohamed: if you know their offer and close rate, price 10% to 20% of expected revenue from 500 leads, enough to cover cost. Maximilian Lesek: an Apify scrape for 500 should cost about $1. Overdeliver maybe 1,000 leads, ask how they reach those people, then pitch outbound.
+Move:
+ quote the 500 on cost-plus or on a slice of expected revenue. Do not extend the $5 loss-leader. Attach an outbound upsell to the delivery.
+skool.com/makerschool/first-client-on-upwork-9a86e1f2
+Delivery
+1,200 EUR Bought Scope Creep. He Exited at 600 EUR.
+23h  ·  Mathias Szegedi. Verified thread, two comments truncated.
+Career coach. Translate 14 years of coaching into a GoHighLevel funnel. He knew 1,200 EUR was light. Client sent 6 emails, 6 attachments, a huge Excel, and no build order. After a 90-minute scoping call he built the funnel. Next call: a new massive change, plus “if I actually knew GHL” I would have recommended it. Proposal said changes were not included. Off Upwork. 200 EUR in, 1,000 EUR left.
+Verified.
+ He later agreed to document and hand over for 600 EUR instead of the remaining 1,000 EUR, then leave. Daniel Raybin: chasing money against gut has always been a regret; 1,000 EUR is cheap tuition. Tre Heart, truncated: invoice agreed scope, quote changes as a new paid project. Maximilian Lesek, truncated: this is a positioning and scoping failure, not a unique client type.
+Move:
+ next GHL build: funded milestone, written SOW, changes billed separately. If the gut flags late-to-show or moving goalposts, exit on the agreed scope.
+skool.com/makerschool/need-help-with-terrible-client
+Offers
+$1,450 Build Plus $450/mo. 10 Appointments in 60 Days.
+14h  ·  Matt Cruz, with Maximilian Lesek
+About to close first lead-gen client: SoCal MSP, 26 years old, restarting with 2 customers after a partner split. Guarantee: 10 qualified appointments in 60 days or he keeps working free. Qualified = decision maker, in territory, 15+ seats, they show up. Client owns Instantly. 12 Zapmail boxes on 4 domains. Territory is a few thousand contacts. He worries 12 inboxes burn the market in 2 to 3 months. Foot-in-the-door is $175/hr break/fix for 3 months, then $220/hr to push the service contract.
+Verified.
+ Maximilian Lesek: hard to sell unless the offer is strong. Start with easiest-to-find buyers. Law firms are easy to find. Skip the government/hospital RFP track for the guarantee.
+Move:
+ if you sell appointments into a small territory, cut inboxes before you torch the list. Lead with the $175/hr wedge, not the full managed contract.
+skool.com/makerschool/how-to-run-cold-email-for-an-it-msp
+Offers
+$3k for 20 Appointments. Max Says Do Not Lock One Price.
+20h  ·  Vinay Malkani, with Maximilian Lesek
+Two products across recruitment, PPC agencies, and architecture/engineering: 20 qualified appointments in 60 days or you do not pay, and call-to-client-ready proposal in under 5 minutes or you do not pay. Lead gen priced at $3k upfront. Client would own sending infra. Proposal product is transcript to tailored proposal while the prospect is still warm. Accounting dropped because the proposal pain felt weak. Commercial insurance is the fallback.
+Partial thread.
+ Maximilian Lesek: you are too many steps ahead. There will not be one price and one offer. Some want revenue share, some lower upfront, some guarantee-only, some pay per booked meeting. Adjust per person. Rest truncated behind See more.
+Move:
+ take 1 industry live with the $3k / 20-appointment offer. Keep a second price card (rev share or per meeting) instead of finishing the 6-offer matrix first.
+skool.com/makerschool/sanity-check-on-offers-pricing-and-guarantees
+Announcements
+The First 5 Minutes Decide the Call. Thursday at 1PM ET.
+7m  ·  Nick Saraev
+Connor Kaplan on how to open a sales call: rapport that is not forced small talk, set the agenda, earn deeper discovery. Nick’s point: if you do not set direction, they ask “so how much?” too early. Kaplan’s posted stats: $5.75M closed over 6 years, 1,000+ sales calls. Same post names this week’s wins: Nicola $4.5k, Fabian first Upwork client with a Loom, Abhi Gawade first $11k month (prior window), Anatoly $3k over lunch (prior window). Late arrivals go into live role play.
+Move:
+ write a 60-second open: name, agenda, one diagnostic question. Use it before any price talk.
+skool.com/makerschool/starting-sales-calls-sales-training-thursday-1pm-et
+City brief
+99 Apps, 5 Meetings, 0 Closed. 4,290 Emails, 3 Meetings, 0 Closed.
+Cedric Lauster, Road to 20k day 22/30. MRR $3,500. Upwork: 99 apps, 41 viewed, 19 replied, 5 meetings booked, 0 closed. Email: 4,290 sent, 2,309 leads, 60 replies, 11 positive, 3 meetings, 0 closed. He switched tracking from Loom watches to Upwork “viewed.” New mailboxes still ramping. Online networking event tomorrow from an Upwork lead.
+road-to-20k-2230-6edb1bda
+City brief
+0.72% Reply Is Not Dead. Max Wants 1% to 3%.
+Usman Shazad reviews a client campaign: 0.72% reply, 6.25% of replies positive, 95% to 99% verified leads. He suspects targeting, not deliverability. Verified Maximilian Lesek: 0.72% is not horrible. Out-of-office replies prove inbox placement. His bar: 1% to 3% reply, about 1% positive, with a 1% to 5% reply band. Volume can still work at lower rates.
+how-to-review-email-linkedin-campaigns
+City brief
+12 Tools at $650/mo Became 3 Tools Under $180
+Tam Hn audited a stack with 3 vector DBs, 2 writers, a scraper, a video repurposer, and webhook monitoring. API-key changes broke the client pipeline for 3 days. His load-bearing three: n8n for routing, OpenRouter/Composio as the model gateway, Blotato for distribution. Maintenance calls dropped to zero. Self-reported.
+minimalist-ai-stack-replacing-12-ai-tools-with-3-main-ones
+City brief
+Host the Tech Week Slot. Do Not Only Attend.
+Kelly Stephens got an Orange County Tech Week coffee meetup for AI in real estate and construction, first day of the week. If your city has a tech week, host for your niche. Under 20 RSVPs the shop said just show up. Thread was mostly congratulations. No outcome yet.
+first-event-of-oc-tech-week-is-mine-heres-the-move-if-your-city-has-one-too
+City brief
+$1,300/mo Per Agency Client. Take It Only If You Need Cash.
+Clayton Baryo: an AI agency wants him to deliver their client work at $1,300/mo per client. Verified Brandon Kim: he did this, got slammed with busywork, less time for his own growth, few new skills. Tre Heart: take it if you need case studies and niche authority on calls. Will Powell and Jagi Singh: take it if cash is the #1 job, knowing it can stunt your own pipeline.
+working-for-agencies
+City brief
+Do Not Wait Until You Know Zoho. Apply, Then Crash-Course.
+Noah Manner blocks on Upwork jobs that name Zoho, HighLevel, HubSpot. Partial Jagi Singh: you only need to know it is a CRM; if they reply, watch a 30-minute crash course. Verified Maximilian Lesek: take the trial, play 30 minutes, build part of the ask, repeat for a couple of weeks. Abhishek Jha: 15 to 30 minutes with Claude on the job description before the fear loop.
+applications-mental-block
+City brief
+Voice Notes Beat AI-Looking LinkedIn Messages
+Mia Wilkins, day 386. MRR £3,750 ($5,015). September Upwork: 66 apps, 15 opened, 7 replied, 2 meetings, 2 closed from August meetings. Today: 5 apps, 20 LinkedIn requests. She is switching manual LinkedIn follow-ups to voice notes. One morning app produced an evening call with an Airbnb coaching company whose CRM is a mess. She will propose a small audit, then implementation as phase 2.
+acc-post-september-day-22-total-days-386
+City brief
+Speed-to-Lead Doubled a Trophy Shop. Now They Want Ads Too.
+Bryan A. Retainer client’s second business (custom trophies, 6 figures) hit an all-time monthly high after he built speed-to-lead and invoicing. Client wants him to own growth to $2m by end of 2027, fire the Facebook/Google ads team, and pay around $5k/mo plus a percentage of sales. He has never run ads. Maximilian Lesek pointed him at a Hormozi trophy-business breakdown and said if they will pay him to learn, take it.
+update-looks-like-i-will-be-owning-the-growth-strat-of-my-retainer-clients-second-business
+City brief
+1% Reply on 179. He Wants 500 Before Killing the Test.
+Julien Bosco. After CRM work, a franchisor SaaS asked for clients. 179 reached, 1% reply, 1 positive. Client wants to stop. He is holding for 500. Copy leads with a rewritten headline and “no charge or call needed.” Partial Maximilian Lesek: lean on the 50-account proof; current tone is stale. Julien: the SaaS is new, so he still needs stats from the founder.
+some-troubles-with-a-client-cold-email
+City brief
+15 Cover Letters, 1 View. Put 90+ After the Proof, Not +90.
+Franco Ricci. Nick said cover letters are the leak. Sample leads with a 2-minute Loom of a drafted outbound workflow, then “new to Upwork, not new to this.” Partial Maximilian Lesek: track the actual count; write 90+ companies, not +90; grab the first name from reviews. Franco: 15 sent, 1 view. Too small to call, but he will add the name.
+nick-said-im-dropping-the-ball-on-the-cover-letters-so-roast-them
+City brief
+Fixed Price First. Retainer After. That Is Max’s Default.
+Ali S asked whether revenue is mostly build or retainer. Verified Maximilian Lesek: he follows Nick’s pricing video, prefers fixed price up front, then a retainer, unless the client wants retainer first.
+how-do-you-deal-with-pricing
+City brief
+94 Apps, 2 Closed. He Will Launch Cold Email Imperfect.
+Jagi Singh, sprint day 8/90. Goal $5k MRR. September cash $508.49. Upwork: 94 apps, 23 viewed, 11 replies, 5 calls, 2 no-shows, 2 closed, 1 lost. A prior campaign got 14 positive replies and 1 booked call. He has 0 lead-gen case studies and is overthinking niches. Plan: launch one campaign tomorrow anyway.
+sprint-day-890-quiet-before-the-storm
+City brief
+$3.5k GHL Plus a $1k to $2k Retainer Is Sitting in a Sick Inbox
+Jonatan Zagury, day 266. 10 Looms, 3 Upwork apps, 40 LinkedIn requests. He is pausing cold email after weak results and doubling LinkedIn plus Upwork. One proposal may be a GHL setup at $3.5k then a $1k to $2k retainer; the buyer got sick, reply Friday. Monthly Loom outreach 160, clients closed 0.
+accountability-266
+City brief
+New Upwork Accounts Restrict After ID Verify. Wait About 12 Hours.
+Anthony Rafaile could not edit a brand-new account; health still said good standing. Partial thread (7 of 10 visible). Jagi Singh: not related to upgrading. Nate Singer, verified: happened to him for 12 hours after verification, then self-resolved. Maximilian Lesek: verify ID, this is normal.
+restricted-on-upwork
+The Count
+Catch-up run. The 15:00 PKT fire failed on xAI OAuth DNS. Captured 18:48 PKT from the dedicated Maker School Chrome profile on CDP 9223 (launched for this run). Window: September 22, 18:48 to September 23, 18:48 PKT. Chronological feed 
+?s=newest
+. 6 pages, 180 observed, 120 in-window, 120 after dedupe, 0 duplicates, URL unique and fingerprint unique. Boundary evidenced on pages 5 and 6 (newest createdAt before window start). Categories: 61 Daily Accountability, 34 General Discussion, 10 Roast Requests, 7 Introductions, 5 Wins, 2 Announcements and News, 1 Bugs and Automation QA.
+Living corpus: seed 14,430. Today 120 added, 0 overlap. Working file 15,836 rows, 15,836 unique URLs. Newest included 2026-09-23. Immutable 180-day snapshot untouched.
+Comments: 19 threads opened, 66 comments visible, 16 fully visible, 3 partial ($250 Upsell 0 of 1; This isnt cute 4 of 5; Restricted on Upwork 7 of 10). Several advice comments still end at See more. 94 other in-window posts with comments were not inspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: 30-day UW stats
+Anatoly Spektor
+General Discussion. $682 connects, $170 CAC, 9.8x LTV/CAC, boosts $0.
+https://www.skool.com/makerschool/some-30-days-uw-stats
+$250 upsell
+Anatoly Spektor
+Wins. September closed $10,600. Comment not visible.
+https://www.skool.com/makerschool/250-upsell
+Day 43
+Anatoly Spektor
+Accountability. $10,450 closed, 9 UW apps, 400 emails.
+https://www.skool.com/makerschool/day-43-9-uw-apps-400-emails-18-li-lost-of-delivery
+$4,566 newsletter
+Nicola C.
+Wins. Warm outreach. Small decisions instead of one ask.
+https://www.skool.com/makerschool/closed-a-newsletter-deal-4566-usd
+1,036 cold calls
+Nicola C.
+Roast. 10 sales calls, 0 offers. Partial advice on dialer and in-person.
+https://www.skool.com/makerschool/cold-calling-channel-30-days-retrospective-dental-practice-niche
+First client on Upwork
+Fabian Abacum
+Wins. $5 for 75 leads. Verified pricing thread.
+https://www.skool.com/makerschool/first-client-on-upwork-9a86e1f2
+Terrible client
+Mathias Szegedi
+General Discussion. 1,200 EUR GHL. Exit at 600 EUR.
+https://www.skool.com/makerschool/need-help-with-terrible-client
+Cold email for an IT MSP
+Matt Cruz
+General Discussion. $1,450 + $450/mo. 10 appointments in 60 days.
+https://www.skool.com/makerschool/how-to-run-cold-email-for-an-it-msp
+Offers, pricing, guarantees
+Vinay Malkani
+General Discussion. $3k / 20 appointments. Do not lock one price.
+https://www.skool.com/makerschool/sanity-check-on-offers-pricing-and-guarantees
+Sales training Thursday
+Nick Saraev
+Announcements. First 5 minutes of the call. 1PM ET.
+https://www.skool.com/makerschool/starting-sales-calls-sales-training-thursday-1pm-et
+Road to 20k 22/30
+Cedric Lauster
+Accountability. 99 UW apps, 5 meetings, 0 closed. 4,290 emails, 3 meetings.
+https://www.skool.com/makerschool/road-to-20k-2230-6edb1bda
+Campaign review
+Usman Shazad
+General Discussion. 0.72% reply. Max: 1% to 3%.
+https://www.skool.com/makerschool/how-to-review-email-linkedin-campaigns
+Minimalist AI stack
+Tam Hn
+General Discussion. 12 tools at $650 to 3 tools under $180.
+https://www.skool.com/makerschool/minimalist-ai-stack-replacing-12-ai-tools-with-3-main-ones
+OC Tech Week
+Kelly Stephens
+Wins. Host a niche meetup. No outcome yet.
+https://www.skool.com/makerschool/first-event-of-oc-tech-week-is-mine-heres-the-move-if-your-city-has-one-too
+Working for agencies
+Clayton Baryo
+General Discussion. $1,300/mo per client. Take it only if you need cash.
+https://www.skool.com/makerschool/working-for-agencies
+Applications mental block
+Noah Manner
+General Discussion. Apply, then 30-minute trial. Partial Jagi comment.
+https://www.skool.com/makerschool/applications-mental-block
+Acc post day 22
+Mia Wilkins
+Accountability. MRR $5,015. Voice notes. Audit then implement.
+https://www.skool.com/makerschool/acc-post-september-day-22-total-days-386
+Growth strat on retainer
+Bryan A
+General Discussion. Speed-to-lead doubled trophy shop. ~$5k ads role.
+https://www.skool.com/makerschool/update-looks-like-i-will-be-owning-the-growth-strat-of-my-retainer-clients-second-business
+Client cold email
+Julien Bosco
+Roast. 1% on 179. Hold for 500. Partial copy notes.
+https://www.skool.com/makerschool/some-troubles-with-a-client-cold-email
+Cover letter roast
+Franco Ricci
+Roast. 15 apps, 1 view. 90+ not +90. Grab first name.
+https://www.skool.com/makerschool/nick-said-im-dropping-the-ball-on-the-cover-letters-so-roast-them
+How do you deal with pricing?
+Ali S / Maximilian Lesek
+General Discussion. Fixed then retainer.
+https://www.skool.com/makerschool/how-do-you-deal-with-pricing
+Sprint day 8/90
+Jagi Singh
+Accountability. 94 apps, 2 closed. Launch cold email anyway.
+https://www.skool.com/makerschool/sprint-day-890-quiet-before-the-storm
+Accountability 266
+Jonatan Zagury
+Accountability. Pause cold email. Pending $3.5k GHL plus retainer.
+https://www.skool.com/makerschool/accountability-266
+Restricted on Upwork
+Anthony Rafaile
+General Discussion. New-account ID verify. Partial, 7 of 10 comments.
+https://www.skool.com/makerschool/restricted-on-upwork
+      The Leverage, Wednesday, September 23, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

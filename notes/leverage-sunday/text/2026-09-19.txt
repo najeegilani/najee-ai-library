@@ -1,0 +1,235 @@
+
+The Leverage – Saturday, September 19, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 19
+Saturday, September 19, 2026
+Karachi  ·  15:56 PKT capture
+91 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Wins and Accountability
+$15,880 on 14 Closes. Outbound Tickets Paid. $500 GHL Work Did Not.
+Brandon Kim finished a 73-day sprint at $15,880 booked against an $8,000 goal. The mix is the map: outbound systems at $1,420 to $2,920, a $4,000 construction invoice job, and a $775 retainer sitting next to $500 GoHighLevel work.
+By the Maker School desk  ·  3h  ·  Brandon Kim
+The funnel he posted: 201 applications, 61 views, 28 replies, 14 closed. Booked revenue about $15,880. Named September deals: $500 GoHighLevel funnels for a marketing agency, $2,920 cold-email system for healthcare, $4,000 invoice automation for construction, $475 extra features on a prior build, $775 outbound-infrastructure retainer, $1,420 cold-email system for an SEO agency. Most from Upwork. Some paid off platform.
+His stated priority was more calls, not more tooling. The $500 GHL job is the floor. Outbound systems and ops automation paid. Visible comments were congratulations only.
+Source: 
+skool.com/makerschool/first-10k-month
+skool.com/makerschool/day-7373-158k
+Inside this edition
+4 meetings, 1 day
+ – Cohen’s cold-email vertical test
+60–90 minutes
+ – Nick on Upwork freshness
+Napkin math
+ – free work as a bridge
+Frame loss
+ – listen for 80%
+17 midnight tickets
+ – retainer pitch, 24-hour boundary
+Speed to lead
+ – 3 to 5 minutes, 2 times
+Copy rules
+ – no bait-and-switch fees
+City briefs
+The Record
+ – every source URL
+Daily Accountability
+4 Meetings in 1 Day. HVAC Took the Call That Afternoon.
+3h  ·  Cohen Allingham
+Marketing agency, commercial HVAC, supply chain, fractional CFO. HVAC already took a phone call the same day. He hopes to close Tuesday. Older sending domains may be burnt. Not money in the bank. No comments.
+Move:
+ call a positive reply the same day. Keep testing verticals in parallel until one books, then concentrate.
+skool.com/makerschool/maker-school-day-79
+General Discussion
+10 Hours Is Too Late. Sweep Jobs Every 60–90 Minutes.
+19h  ·  Cris Morales, with Jagi Singh, Tre Heart, and Nick Saraev
+Cris: 131 apps, 11 views (8.4%, up from 5.3%), 4 messages, 2 calls, 0 clients. He already applies to recent posts under 50 proposals, mostly cold email and lead gen, and leads cover letters with first name plus custom words. He builds n8n prototypes through Claude.
+Verified thread.
+ Jagi: put the prototype in the Loom and the first line of the CV. A $0 / 0-hour profile drags; volume still gets the first gig. Tre Heart, See more expanded: hiring card is green bubble, uncut headshot, first 45 words. Nick Saraev: 10 hours might be on the high end. Fill keywords and there are about 30 good jobs in the last 60 to 90 minutes. Apply earlier. Cris cut his window to 60–90 minutes max.
+Move:
+ sweep outbound and lead-gen keywords every 60 to 90 minutes. Do not sit on a post that is 10 hours old.
+skool.com/makerschool/2nd-upwork-retrospective-2
+General Discussion
+Give the Free Asset. Then Ask If You Can Run the Rest.
+18h  ·  Joel Acosta, with Tre Heart
+2 meetings in the first week of a campaign, both real-estate agents, after a no-strings email. He has not done lead gen for his current client and is afraid to promise it.
+Verified, See more expanded.
+ Tre Heart: custom diagrams on screen. Napkin math of revenue or time saved. Treat the freebie as a bridge: “Want me to build or run the rest of this for you?” Ask where leads come from, what is working, what is leaking. Go upstream.
+Move:
+ next booked call opens with 1 diagram of their lead flow and 1 napkin number. Close the free piece with “want me to run the rest?”
+skool.com/makerschool/booked-cold-email-prospectnow-what
+Discovery
+They Hijacked the Call. Still Spend 80% Diagnosing.
+12h  ·  Lorenzo Villarreal asked. Will Debause and Anthony Rafaile answered.
+Cold-email lead bulldozed the agenda. Verified Will Debause: first 80% of the call is listen-and-learn. Upwork buyers often lead because they already have the problem. If cold-email calls usually go well, do not rewrite the script for one personality. Anthony Rafaile: NEPQ lines from Jeremy Miner, tailored with Claude.
+Move:
+ script 1 reset line (“I want to answer that after I understand X”) and use it once. If they keep running the call, end it.
+skool.com/makerschool/intro-call-gone-bad-need-advice
+Retainers and delivery
+17 Midnight Tickets. He Turned Them Before the Meeting. Nick Would Have Waited 24 Hours.
+20h  ·  Jack Rougeau. Nick Saraev on the boundary.
+The client sent 17 change requests at midnight. Jack finished them before the meeting, then pitched a roadmap retainer. Nicholas Rougeau’s line, quoted: frame extras as “because we’ve been working with your business we’ve noticed things that we believe would be valuable.” Client was stoked.
+Verified.
+ Nick Saraev: 17 midnight tickets do not require a same-morning turnaround. Respond on about 24-hour cycles so clients do not use you. Jack said the rush was for the wow, not a client demand.
+Move:
+ on the next live client, list 3 “we’ve noticed” roadmap items. Do not promise same-day on midnight tickets.
+skool.com/makerschool/client-meeting-bjj-20260917-belated
+Cold email
+65% of Replies Were Out of Office. The Leak Is Booking, Not Copy.
+20h  ·  Ray Chung, with Tre Heart
+57 of 87 replies were out of office or no longer employed. Positive replies slowly up, calls flat. US test on about 600 leads: 0 positive. Australia still producing the calls. New variants underperformed original A.
+Verified, See more expanded.
+ Tre Heart: lists stale or offer not hitting. Burner Instagram to see what AI agencies actually sell. 6 positives and 2 calls is a booking leak. Speed to lead 3 to 5 minutes max. Do not drop a calendar link. Offer 2 times and say you will send the invite. Follow up in 24 hours.
+Move:
+ reply to the next positive within 5 minutes with 2 time slots and “I’ll send the invite.” Rebuild the list.
+skool.com/makerschool/cold-email-retro-cc12eb1c
+Copy
+Do Not Advertise Free, Then Collect a Tech Fee on the Call
+Alexandra Demydova and Usman Shazad. Tre Heart, verified full text.
+On Alexandra: cut “operational cleanup.” Social proof needs a result. Share 1 concrete idea or delete “I have an idea.” Drop “I’d be curious” and “from the outside.” Add risk reversal. Ask for a specific time. On Usman: “no strings” plus a later tech fee reads as bait and switch. Do not put a “20% cut” in the email. In-email money is outcomes you already produced. Skip Sunday B2B slots. Add timezones. “I noticed you’re the Founder” is not an observation.
+Move:
+ rewrite the live first-touch: 1 observation, 1 numbered result, 1 idea, 2 times with timezones. No fee language in the email.
+roast-my-cold-email-copy-a42999f2
+nick-roast-my-email-scripts-2
+City brief
+43% of His 139 Apps Were Dead Listings
+Ray Chung: 139 apps, 20 views (flat 14%), 9 chats, 3 calls, 0 closed. 43% to 45% of listings expired, cancelled, or never hired, so the addressable pool is about 75. Tre Heart, verified: follow up at 24 hours, then 3 days, then stop. End Looms on a job-specific question.
+upwork-retro-5875bb15
+City brief
+$1,800 Invite. Nick: 9 Inboxes Are Enough.
+Arnab Poddar got a $1,800 invite; the client asked for more detail. Abhi Gawade: follow up daily at the invite timestamp in the client’s timezone, with a Loom. Nick Saraev, verified: volume is reasonable. Skip 5x-priced pre-warmed Instantly inboxes.
+day-45-b545e7db
+City brief
+2,191 Sends. 0 Positive Replies.
+Ignacio Rocca. 24 replies (1.99%), 42 bounces (1.92%), 0 meetings. Self-diagnosis: tighter keyword filters, ecommerce off LinkedIn, people get angrier at the follow-up.
+day-28-6a62d4e2
+City brief
+12 Inboxes Became 400
+Will Debause. A 1-campaign outbound project turned into a 400-account setup. Plan: run parallel campaigns, find message-market fit, then scale 1 industry.
+client-bought-400-cold-email-accounts
+City brief
+Sign, Pay, Kickoff Link, Slack
+Tre Heart, verified, on Adam Lundquist’s onboarding question. Client signs and pays, then books a kickoff. Welcome email with intake form, ClickUp or Trello board, Slack channel. Kickoff locks scope and timeline.
+onboarding-workflow
+Delivery
+Do Not Hit Install App in Facebook’s Tester
+TheThrive Thread, verified after See more: LeadConnector is GoHighLevel’s partner app. Connect Facebook under the subaccount Settings, Integrations, map fields, submit a preview form. Tre Heart: if Lead Access Manager is on, allow LeadConnector in Meta Business Suite or leads never sync.
+anyone-tested-ghls-meta-instant-lead-form-connection-end-to-end-before-going-live
+City brief
+First-Week Upwork Call
+Andrew Frisch. First week of applications produced a sales call. Thread was congratulations only.
+first-sales-call-on-upwork
+City brief
+Open for Work Costs 14 Connects a Week
+Xavi Vibes asked whether to keep it on. Only visible reply, Enej Stanovnik: if it is an Upwork feature, leave it on. Sample of 1.
+upwork-open-for-work-feature
+The Count
+Captured 15:56 PKT from the dedicated Maker School Chrome profile. Window: September 18, 15:56 to September 19, 15:56 PKT. Chronological feed 
+?s=newest
+. 6 pages, 180 observed, 91 in-window, 91 after dedupe, 0 duplicates. Boundary evidenced on pages 5 and 6. Categories: 46 Daily Accountability, 18 General Discussion, 12 Roast Requests, 9 Introductions, 4 Wins, 2 Bugs and Automation QA.
+Living corpus: seed 14,430. Today 91 added, 0 overlap. Working file 15,608 rows, 15,608 unique URLs.
+Comments: 20 threads opened, 18 comments selected from 14 threads after See more expansion. 43 other in-window posts with comments were not inspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: first $10k month
+Brandon Kim
+Wins. Named deal mix. Most from Upwork.
+https://www.skool.com/makerschool/first-10k-month
+Day 73/73, $15.8k
+Brandon Kim
+Accountability. 201 apps, 61 views, 28 replies, 14 closed.
+https://www.skool.com/makerschool/day-7373-158k
+4 meetings in 1 day
+Cohen Allingham
+Accountability. Cold email across 4 verticals. HVAC same-day call.
+https://www.skool.com/makerschool/maker-school-day-79
+2nd Upwork retrospective
+Cris Morales
+General Discussion. 8.4% view rate. Nick: apply in 60 to 90 minutes.
+https://www.skool.com/makerschool/2nd-upwork-retrospective-2
+Booked cold-email prospect, now what?
+Joel Acosta / Tre Heart
+General Discussion. Napkin math, diagrams, freebie as bridge. Verified after See more.
+https://www.skool.com/makerschool/booked-cold-email-prospectnow-what
+Intro call gone bad
+Lorenzo Villarreal
+General Discussion. Frame loss. Listen 80%. NEPQ mention.
+https://www.skool.com/makerschool/intro-call-gone-bad-need-advice
+Client meeting, retainer idea
+Jack Rougeau
+Accountability. 17 midnight tickets. Nick on 24-hour cycles.
+https://www.skool.com/makerschool/client-meeting-bjj-20260917-belated
+Cold email retro
+Ray Chung / Tre Heart
+Roast. Stale lists. Speed to lead 3 to 5 minutes. 2 times plus invite.
+https://www.skool.com/makerschool/cold-email-retro-cc12eb1c
+Roast my cold email copy
+Alexandra Demydova
+Roast. Concrete idea, numbered proof, timed CTA. Verified full text.
+https://www.skool.com/makerschool/roast-my-cold-email-copy-a42999f2
+Nick roast my email scripts
+Usman Shazad
+Roast. No strings plus tech fee is bait and switch. Skip Sunday. Add timezones.
+https://www.skool.com/makerschool/nick-roast-my-email-scripts-2
+Upwork retro
+Ray Chung
+Roast. 14% views. 43% to 45% dud listings. Follow-up cadence.
+https://www.skool.com/makerschool/upwork-retro-5875bb15
+Day 4,5
+Arnab Poddar
+Accountability. $1,800 invite. Nick: 9 inboxes enough.
+https://www.skool.com/makerschool/day-45-b545e7db
+Day 28 cold-email retro
+Ignacio Rocca
+Accountability. 2,191 sent, 0 positive, 0 meetings.
+https://www.skool.com/makerschool/day-28-6a62d4e2
+400 cold email accounts
+Will Debause
+General Discussion. 12 inboxes scaled to 400. Parallel tests then 1 industry.
+https://www.skool.com/makerschool/client-bought-400-cold-email-accounts
+Onboarding workflow
+Adam Lundquist / Tre Heart
+General Discussion. Sign, pay, kickoff link, intake, board, Slack.
+https://www.skool.com/makerschool/onboarding-workflow
+GHL Meta lead forms
+TheThrive Thread / Tre Heart
+QA. Connect in GHL integrations. Lead Access Manager can block sync.
+https://www.skool.com/makerschool/anyone-tested-ghls-meta-instant-lead-form-connection-end-to-end-before-going-live
+First sales call on Upwork
+Andrew Frisch
+Wins. First week of apps. Thread praise only.
+https://www.skool.com/makerschool/first-sales-call-on-upwork
+Open for Work feature
+Xavi Vibes / Enej Stanovnik
+General Discussion. 14 connects a week. 1 reply: leave it on.
+https://www.skool.com/makerschool/upwork-open-for-work-feature
+Day 40
+Anatoly Spektor
+Accountability. $6,850 closed, $4,000 collected. 2.5k leads loaded.
+https://www.skool.com/makerschool/day-40-added-2k-leads-to-cold-emails-6-uw-proposals
+$300 community win
+Nathanael Valencia Ramirez
+Wins. 1-hour STR site. Asked if underpriced. View-rate lift after profile notes.
+https://www.skool.com/makerschool/300-community-win
+Accountability Day 290
+Josh White
+Accountability. Impromptu $2,000 discovery. Asks how to 2–3x bid price on the call.
+https://www.skool.com/makerschool/accountability-day-290365-2
+Meetings booked
+Lewis Murray
+General Discussion. Meeting off Nick’s copywriting course. Recruitment BD systems.
+https://www.skool.com/makerschool/meetings-booked-2
+      The Leverage, Saturday, September 19, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal Turnaround Under 10 Minutes | Actual Leverage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-forest:#0D3625; --green-deep:#0A2A1C; --green-mid:#13402B;
+      --lime:#D5FA9C; --gold-champagne:#C1A45A; --gold-bright:#E3D06B; --gold-readable:#756020;
+      --cream:#F0EAE9; --paper:#FFFFFF; --ink:#1D1B1D;
+      --on-green-92:rgba(255,255,255,.92); --on-green-72:rgba(255,255,255,.72);
+      --on-green-55:rgba(255,255,255,.55); --hair-on-green:rgba(255,255,255,.08);
+      --hair-on-cream:rgba(29,27,29,.12); --action-ink:#1A2E1F;
+      --font-display:'League Spartan',sans-serif; --font-body:'Hanken Grotesk',sans-serif; --font-accent:'Fraunces',serif;
+      --text-display-1:clamp(40px,4.8vw,62px); --text-display-2:clamp(30px,3.4vw,44px); --text-display-3:clamp(22px,2.2vw,28px);
+      --layout-max:1044px; --gutter:clamp(24px,5vw,52px);
+      --radius-pill:999px; --radius-card:14px;
+      --motion-color:120ms ease; --motion-transform:200ms ease;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;overflow-x:clip;max-width:100%}
+    body{margin:0;font-family:var(--font-body);font-size:16px;line-height:1.6;color:var(--ink);background:var(--green-forest);font-variant-numeric:tabular-nums;overflow-x:clip;max-width:100%}
+    img{max-width:100%;height:auto;display:block}
+    ::selection{background:var(--lime);color:var(--action-ink)}
+    :focus-visible{outline:2px solid var(--gold-champagne);outline-offset:2px}
+    .ac-on-cream :focus-visible{outline-color:var(--green-forest)}
+    .wrap{max-width:var(--layout-max);margin:0 auto;padding:0 var(--gutter);position:relative;z-index:1}
+    a{color:var(--gold-champagne);text-underline-offset:.2em}
+    .progress{position:fixed;top:0;left:0;height:3px;z-index:200;width:0;background:linear-gradient(90deg,var(--gold-bright),var(--lime))}
+    .nav{position:sticky;top:0;z-index:100;background:linear-gradient(180deg,rgba(19,64,43,.55),rgba(13,54,37,.75));backdrop-filter:blur(22px) saturate(160%);border-bottom:1px solid var(--hair-on-green);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 16px 32px -20px rgba(10,20,15,.35);transition:top var(--motion-transform),background var(--motion-color),box-shadow var(--motion-transform)}
+    .nav.is-scrolled{top:14px;background:transparent;border:none;box-shadow:none;backdrop-filter:none}
+    .nav .wrap{padding-left:0;padding-right:0}
+    .nav.is-scrolled .wrap{border:1px solid rgba(255,255,255,.14);border-radius:var(--radius-pill);background:#0D3625;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(10,20,15,.55);padding-left:24px;padding-right:24px}
+    .nav-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(12px,2vw,24px);min-height:72px}
+    .mark{font-family:var(--font-display);font-weight:800;font-size:22px;color:var(--on-green-92);text-decoration:none;letter-spacing:-.005em}
+    .mark span{color:var(--gold-bright)}
+    .links{display:flex;justify-content:flex-end;gap:8px}
+    .links a{color:var(--on-green-72);text-decoration:none;font-size:15px;font-weight:500;border-radius:var(--radius-pill);padding:6px 14px}
+    .links a:hover{color:var(--on-green-92)}
+    .links a.is-here{background:var(--gold-champagne);color:#1D1B1D}
+    .links a.is-here:hover{color:#1D1B1D}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-pill);padding:16px 32px;font:inherit;font-size:16px;font-weight:600;border:1px solid transparent;cursor:pointer;text-decoration:none;line-height:1.25;transition:transform var(--motion-transform)}
+    .btn-p,.on-green a.btn-p,.on-green a.btn-p:visited{background:var(--lime);color:var(--action-ink);border-color:var(--green-forest)}
+    .btn-s{background:transparent;color:var(--on-green-92);border:2px solid var(--gold-champagne)}
+    .nav .btn-p{padding:12px 22px;justify-self:end}
+    .btn:hover{transform:translateY(-2px)}
+    .pill{display:inline-flex;border:1px solid var(--gold-champagne);border-radius:var(--radius-pill);padding:6px 14px;color:var(--gold-champagne);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+    .on-cream .pill{color:var(--gold-readable);border-color:var(--gold-readable)}
+    h1,h2,h3{font-family:var(--font-display);font-weight:700;text-transform:none;letter-spacing:-.005em;margin:0}
+    h1{font-size:var(--text-display-1);line-height:1.04;margin:16px 0}
+    h2{font-size:var(--text-display-2);line-height:1.15}
+    h3{font-size:var(--text-display-3);line-height:1.15}
+    .hi{color:var(--gold-bright)}
+    .on-cream .hi{color:var(--gold-readable)}
+    .lead{font-size:19px;max-width:66ch;color:var(--on-green-72)}
+    .on-cream .lead{color:#3A383A;font-size:16px;max-width:none}
+    .hero{padding:clamp(32px,4vw,48px) 0 clamp(56px,7vw,88px);color:var(--on-green-92)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:40px;align-items:start}
+    .impact{border:1px solid var(--gold-champagne);align-self:start;margin-top:52px;width:440px;max-width:100%;justify-self:end;position:relative;overflow:hidden;background:
+      radial-gradient(ellipse 80% 70% at 22% 18%, rgba(227,208,107,.16), transparent 58%),
+      radial-gradient(ellipse 70% 60% at 88% 92%, rgba(213,250,156,.08), transparent 55%),
+      rgba(255,255,255,.04)}
+    .impact::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 28% 24%, rgba(227,208,107,.14), transparent 42%);animation:ac-pulse 8s ease-in-out infinite}
+    .impact > *{position:relative;z-index:1}
+    .impact .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid var(--hair-on-green);font-size:16px;color:var(--on-green-92);white-space:nowrap}
+    .impact .row span{min-width:0}
+    .impact .row b{color:var(--gold-bright);font-variant-numeric:tabular-nums;flex-shrink:0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .micro{font-family:var(--font-accent);font-style:italic;color:var(--on-green-55);margin-top:22px}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+    .card{background:rgba(255,255,255,.04);border:1px solid var(--hair-on-green);border-radius:var(--radius-card);padding:28px 32px;transition:transform var(--motion-transform),border-color var(--motion-color)}
+    .card:hover{transform:translateY(-4px);border-color:var(--gold-champagne)}
+    .card.impact,.card.impact:hover{border:1px solid var(--gold-champagne)}
+    .glare{position:relative;overflow:hidden}
+    .glare::after{content:"";position:absolute;width:600px;height:600px;pointer-events:none;opacity:0;left:var(--mx,50%);top:var(--my,50%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(227,208,107,.22),transparent 60%);transition:opacity var(--motion-color)}
+    .glare:hover::after{opacity:1}
+    .kl{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-champagne);font-weight:600}
+    .kv{font-family:var(--font-display);font-size:var(--text-display-3);margin:8px 0 4px}
+    .kc{margin:0;font-size:14px;color:var(--on-green-55)}
+    .cream{background:var(--cream);background-image:radial-gradient(circle at 1px 1px,rgba(29,27,29,.03) 1px,rgba(29,27,29,.02) 1.6px,transparent 1.6px);background-size:24px 24px;color:var(--ink);padding:clamp(72px,9vw,110px) 0}
+    .grid-panel{
+      background-color:#fff;
+      background-image:linear-gradient(to right,rgba(29,27,29,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(29,27,29,.055) 1px,transparent 1px);
+      background-size:48px 48px;
+      border:1px solid var(--hair-on-cream);
+      border-radius:var(--radius-card);
+      padding:32px 28px;
+    }
+    .band-green{background:var(--green-forest);color:var(--on-green-92);padding:clamp(72px,9vw,110px) 0}
+    .band-green .lead{color:var(--on-green-72)}
+    .band-green .hi{color:var(--gold-bright)}
+    .band-green .note{color:var(--on-green-72)}
+    .cream h2{margin:16px 0 16px}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+    .paper{background:#fff;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);padding:32px}
+    .paper:hover{transform:translateY(-4px);border-color:var(--gold-readable)}
+    .paper ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+    .paper li{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:16px}
+    .paper li svg{flex-shrink:0;width:16px;height:16px;max-width:none;overflow:visible;margin-top:4px}
+    .shots{display:grid;grid-template-columns:1fr;gap:28px;margin-top:24px}
+    figure{margin:0;width:100%}
+    figure img{width:100%;border-radius:var(--radius-card);border:1px solid var(--hair-on-cream);background:#fff}
+    .shot-compact img{width:auto;max-width:min(420px,100%);max-height:520px;object-fit:contain;margin-inline:auto}
+    figcaption{font-size:16px;color:#3A383A;margin-top:10px;line-height:1.5}
+    .diagram{width:100%;margin-top:28px;background:#fff;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);padding:16px;overflow:hidden}
+    .diagram img{width:100%;height:auto}
+    .step{display:grid;grid-template-columns:auto 1fr;gap:16px 24px;margin-top:40px;padding-top:8px}
+    .idx{font-family:var(--font-display);font-size:14px;letter-spacing:.08em;color:var(--gold-readable);font-weight:700}
+    table{width:100%;border-collapse:collapse;border-radius:0}
+    th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-readable);padding:10px 8px;border-bottom:1px solid var(--hair-on-cream)}
+    td{padding:14px 8px;border-bottom:1px solid var(--hair-on-cream);color:var(--ink);font-size:16px}
+    .note{font-size:16px;line-height:1.6;color:var(--ink);max-width:none;margin-top:24px}
+    .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+    .flow button{text-align:left;background:#fff;border:1px solid var(--hair-on-cream);border-left:2px solid var(--gold-readable);border-radius:var(--radius-card);padding:20px;font:inherit;cursor:pointer;color:var(--ink)}
+    .flow button.is-on{border-color:var(--gold-readable)}
+    .flow span{display:block;font-size:16px;line-height:1.5;color:#3A383A;margin-top:6px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+    .close{padding:clamp(72px,9vw,110px) 0 48px;color:var(--on-green-92)}
+    .close-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .close-panel{border:1px solid var(--gold-champagne);border-radius:var(--radius-card);padding:32px;position:relative;overflow:hidden;background:
+      radial-gradient(ellipse 80% 70% at 22% 18%, rgba(227,208,107,.16), transparent 58%),
+      radial-gradient(ellipse 70% 60% at 88% 92%, rgba(213,250,156,.08), transparent 55%),
+      rgba(255,255,255,.04)}
+    .close-panel::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 28% 24%, rgba(227,208,107,.14), transparent 42%);animation:ac-pulse 8s ease-in-out infinite}
+    .close-panel h3,.close-panel p{position:relative;z-index:1}
+    .close-panel h3{margin-bottom:12px}
+    .close-panel p{margin:0 0 12px;color:var(--on-green-72);font-size:16px}
+    footer{padding:32px 0 40px;color:var(--on-green-72);font-size:14px;border-top:1px solid var(--hair-on-green)}
+    footer .wrap{padding-left:0;padding-right:0}
+    .foot-in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+    .foot-in a{display:block;color:var(--on-green-72);text-decoration:none;margin-bottom:8px}
+    #situation,#build,#workflow,#results,#book{scroll-margin-top:120px}
+    @media(max-width:960px){.links{display:none}.hero-grid,.kpis,.compare,.shots,.flow,.two,.close-grid,.foot-in{grid-template-columns:1fr}.impact{margin-top:0}}
+    @keyframes ac-pulse { 50% { opacity: .55 } }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  
+    .paper p{color:var(--ink);font-size:16px;line-height:1.6}
+    .step-table{display:grid;gap:0;margin-top:24px;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);overflow:hidden;background:#fff}
+    .on-green .step-table,.band-green .step-table{border-color:var(--hair-on-green);background:rgba(255,255,255,.04)}
+    .step-row{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:18px 20px;border-bottom:1px solid var(--hair-on-cream)}
+    .on-green .step-row,.band-green .step-row{border-bottom-color:var(--hair-on-green)}
+    .step-row:last-child{border-bottom:none}
+    .step-num{font-family:var(--font-display);font-size:14px;letter-spacing:.08em;color:var(--gold-readable);font-weight:700}
+    .on-green .step-num,.band-green .step-num{color:var(--gold-champagne)}
+    .bento-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+    .quote{font-family:var(--font-accent);font-style:italic;font-size:19px;color:var(--on-green-92);border-left:2px solid var(--lime);padding-left:24px;margin-top:32px;max-width:66ch}
+    .wf-lane{background:rgba(240,234,233,.72);border-radius:var(--radius-card);padding:28px;margin-bottom:16px}
+    .wf-track{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
+    .wf-node{background:#fff;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);padding:18px 20px;flex:1 1 160px}
+    .wf-arrow{display:flex;align-items:center;justify-content:center;flex:0 0 28px;color:#9a9698}
+    @media(max-width:760px){.wf-track{flex-direction:column}.wf-arrow{transform:rotate(90deg)}.bento-2{grid-template-columns:1fr}}
+  </style>
+<meta property="og:title" content="Proposal Turnaround Under 10 Minutes" />
+<meta property="og:description" content="A case study on how a paid media agency reduced proposal turnaround time from two days to under ten minutes using automated workflows." />
+<meta property="og:url" content="https://kindly-memoir-y2mb.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/kindly-memoir-y2mb.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/kindly-memoir-y2mb.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body>
+  <div class="progress" id="bar"></div>
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="mark" href="#">Actual<span>Leverage</span></a>
+      <nav class="links">
+        <a href="#results">Results</a>
+        <a href="#situation">Situation</a>
+        <a href="#build">Build</a>
+        <a href="#workflow">Workflow</a>
+      </nav>
+      <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+    </div>
+  </header>
+
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="pill">Client case study</p>
+        <h1>Proposal Turnaround From 2 Days to Under 10 <span class="hi">Minutes</span></h1>
+        <p class="lead">A sales call ends. Three minutes later, a priced proposal is in the prospect's inbox. That used to take account executives <strong>two business days and 45 minutes</strong> of hand-writing. The team gets <strong>about 14 hours a month</strong> back.</p>
+        <div class="cta-row">
+          <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+          <a class="btn btn-s" href="#results">See the numbers</a>
+        </div>
+        <p class="micro">Speed compounds trust, especially before a prospect's second pitch.</p>
+      </div>
+      <article class="card impact">
+        <p class="kl">Turnaround, call to inbox</p>
+        <p class="kv">Under 10 min</p>
+        <p class="kc">From two business days of hand-drafting to an automatic send.</p>
+        <div class="row"><span>Before</span><b>~2 business days</b></div>
+        <div class="row"><span>AE time per proposal</span><b>45 min → 3 min</b></div>
+        <div class="row"><span>Time back, team-wide</span><b>~14 hrs/month</b></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="results">
+    <div class="wrap">
+      <div class="grid-panel">
+      <p class="pill">The results</p>
+      <h2>What Changed, Line by <span class="hi">Line</span></h2>
+      <p class="lead">Same ~20 discovery calls a month. The handoff after the call is what moved.</p>
+      <div class="paper" style="margin-top:28px;padding:8px 20px 4px">
+        <table>
+          <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Turnaround (call to inbox)</td><td>~2 business days</td><td>Under 10 minutes</td></tr>
+            <tr><td>AE time per proposal</td><td>~45 min</td><td>~3 min</td></tr>
+            <tr><td>Time back, team-wide</td><td>n/a</td><td>~14 hrs/month</td></tr>
+            <tr><td>Copy consistency</td><td>Varies by AE</td><td>Locked format, every time</td></tr>
+            <tr><td>Signature-ready contracts</td><td>Manual paperwork, email back-and-forth</td><td>Built-in e-signature + pricing table</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">42 minutes saved per proposal (45 minutes of drafting minus 3 minutes on the form) times 20 calls a month is 840 minutes, about 14 hours a month no longer spent hand-drafting decks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="situation">
+    <div class="wrap">
+      <p class="pill">The situation</p>
+      <h2>A Two-Day Gap Between a Warm Call and a <span class="hi">Priced</span> Proposal</h2>
+      <p class="lead">A 12-person paid media agency running Google and Meta accounts for mid-market SaaS and e-commerce. Three AEs handle sales. No dedicated proposal writer.</p>
+      <div class="kpis" style="margin-top:32px">
+        <article class="paper"><p class="kl" style="color:var(--gold-readable)">Team</p><p class="kv" style="color:var(--ink)">12</p><p>People, 3 AEs</p></article>
+        <article class="paper"><p class="kl" style="color:var(--gold-readable)">Call volume</p><p class="kv" style="color:var(--ink)">~20</p><p>Discovery calls per month</p></article>
+        <article class="paper"><p class="kl" style="color:var(--gold-readable)">Retainer size</p><p class="kv" style="color:var(--ink)">$3K–$8K</p><p>Per month</p></article>
+        <article class="paper"><p class="kl" style="color:var(--gold-readable)">Draft time</p><p class="kv" style="color:var(--ink)">~45 min</p><p>Hand-written, per proposal</p></article>
+      </div>
+      <p class="note">After every call, the AE who took it wrote the proposal from scratch that night, if they had time. A busy week pushed it to day two or three. A prospect who was warm on Tuesday was often in another agency's pitch by Thursday. Copy quality swung by whoever wrote it.</p>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="build">
+    <div class="wrap">
+      <div class="grid-panel">
+      <p class="pill">The build</p>
+      <h2>One Workflow, Four Steps, Zero Manual <span class="hi">Handoffs</span></h2>
+      <p class="lead">One n8n workflow now runs the whole handoff, from call notes to a signature-ready document in the prospect's inbox.</p>
+      <div class="step"><div class="idx">01</div><div><h3>Capture</h3><p>AE fills a 10-field form right after the call (about 3 minutes): client, problem, solution, scope, cost, timeline.</p></div></div>
+      <div class="step"><div class="idx">02</div><div><h3>Draft</h3><p>AI returns the proposal copy in a fixed set of fields, never free-form prose, so every downstream step knows exactly where each piece of text goes.</p></div></div>
+      <div class="step"><div class="idx">03</div><div><h3>Build</h3><p>Two paths, branching on deal size. Standard deals get a Google Slides deck: template copied, 24 placeholders swapped in. Scale-tier deals ($8,000+/month) get a PandaDoc contract: tokens filled, pricing table populated, ready for e-signature.</p></div></div>
+      <div class="step"><div class="idx">04</div><div><h3>Send</h3><p>Gmail sends automatically. No manual step, no "remember to send it."</p></div></div>
+      <article class="paper" style="margin-top:24px">
+        <h3>Fixed During Testing, Not Guessed At</h3>
+        <ul>
+          <li>Early drafts ran two paragraphs and overflowed the Slides template, so the prompt was capped at one tight paragraph.</li>
+          <li>The investment amount came back phrased differently every time, so a formatting rule now locks it to one pattern: comma-separated, "paid in full at the beginning of our arrangement."</li>
+        </ul>
+      </article>
+      <div class="shots"><figure><img src="assets/img/proposal-system-overview.png" alt="n8n proposal system overview"><figcaption>The full system in n8n: one form, two document paths, both ending in an automatic send.</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-green" id="workflow">
+    <div class="wrap">
+      <p class="pill">The workflow, mapped</p>
+      <h2>Three Manual Handoffs Collapse Into <span class="hi">One</span> Send</h2>
+      <p class="lead">The same process, side by side: what an AE did by hand, and what the workflow does automatically now.</p>
+      <div class="diagram"><img src="assets/img/proposal-workflow.svg?v=4" alt="Paid media agency proposal process before and after"></div>
+    </div>
+  </section>
+
+  <section class="close wrap" id="book">
+    <div class="close-grid">
+      <div>
+        <p class="pill">Next step</p>
+        <h2>Considering This for Your Own Sales <span class="hi">Handoff</span></h2>
+        <p class="lead">A short diagnostic maps where your proposal or contract process loses the most time, and whether a workflow like this one fits your stack.</p>
+        <div class="cta-row">
+          <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+          <a class="btn btn-s" href="https://lusty-arbor-87e7.here.now/">See the other case study</a>
+        </div>
+        <p class="micro">Next quarter, by design.</p>
+      </div>
+      <aside class="close-panel">
+        <h3>What the diagnostic covers</h3>
+        <p>Where your current handoff loses the most time.</p>
+        <p>Which steps are safe to automate first.</p>
+        <p>What a working prototype would take to build.</p>
+      </aside>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap foot-in">
+      <div>
+        <a class="mark" href="#">Actual<span>Leverage</span></a>
+        <p>Paid media agency case study. Speed compounds trust.</p>
+      </div>
+      <div>
+        <p class="kl">On this page</p>
+        <a href="#results">Results</a>
+        <a href="#situation">Situation</a>
+        <a href="#build">Build</a>
+        <a href="#workflow">Workflow</a>
+      </div>
+      <div>
+        <p class="kl">Advisory</p>
+        <a href="mailto:hello@actualleverage.com">Book diagnostic</a>
+        <a href="#workflow">See the workflow</a>
+        <a href="https://lusty-arbor-87e7.here.now/">Dental practice case study</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const nav=document.getElementById('nav'), bar=document.getElementById('bar');
+    const ids=['results','situation','build','workflow'];
+    const navLinks=[...document.querySelectorAll('.links a')];
+    let jumpTo=null, jumpTimer=0;
+    function markSection(){
+      if(jumpTo) return;
+      const y=scrollY+140;
+      let cur=null;
+      for(const id of ids){const el=document.getElementById(id); if(el && el.offsetTop<=y) cur=id;}
+      navLinks.forEach(a=>a.classList.toggle('is-here', a.getAttribute('href')==='#'+cur));
+    }
+    function endJump(){ jumpTo=null; markSection(); }
+    navLinks.forEach(a=>{
+      a.addEventListener('click',()=>{
+        jumpTo=a.getAttribute('href');
+        navLinks.forEach(x=>x.classList.toggle('is-here', x===a));
+        clearTimeout(jumpTimer);
+        jumpTimer=setTimeout(endJump, 800);
+      });
+    });
+    addEventListener('scroll',()=>{
+      nav.classList.toggle('is-scrolled',scrollY>24);
+      const m=document.documentElement.scrollHeight-innerHeight;
+      bar.style.width=(m>0?(scrollY/m)*100:0)+'%';
+      if(!jumpTo) markSection();
+      else { clearTimeout(jumpTimer); jumpTimer=setTimeout(endJump, 180); }
+    },{passive:true});
+    addEventListener('scrollend', endJump);
+    markSection();
+  </script>
+</body>
+</html>

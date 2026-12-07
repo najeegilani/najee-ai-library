@@ -1,0 +1,264 @@
+
+The Leverage – Friday, September 25, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 25
+Friday, September 25, 2026
+Karachi  ·  18:25 PKT capture
+110 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Wins
+$5,000 After He Quit Upwork. AI Automation Consultant Brought 2 Invites.
+Mathias Szegedi had $2,500 lifetime on Upwork and spent about half of that on Connects. He ditched the platform for cold email. Then he copied Maximilian Lesek: new photo, headline “AI Automation Consultant.” Two invites in 2 weeks. He lost the first by not checking messages. The second is $5,000 plus a $2,500 bonus.
+By the Maker School desk  ·  1h  ·  Mathias Szegedi
+Cold email still has not closed for him. Three interested replies did not convert. He kept a light Upwork habit anyway. The UK prospect wanted custom desktop automation with no APIs. He treated the invite like a normal job: Loom, a sample already built for them. Three calls this week. One intense week of work. Offer sent to formalize. Comments were not inspected; the post had 0 when captured.
+The leak that cost him the first invite is operational: Upwork hid the message on web and app. He only saw it when he opened the inbox himself. Speed to reply on invites is the same game as speed to lead.
+Source: 
+skool.com/makerschool/5k-contract-on-upwork-out-of-nowhere
+Inside this edition
+€1,500 + €450/mo
+ – first cold email, 3 weeks
+107 apps
+ – loom as the avatar
+6 hours
+ – 2 replies, 1 booked call
+Interviewing
+ – apply; skip hired: 1
+LinkedIn blocked
+ – Loom is fine
+150–200 chars
+ – so https://loom shows
+21 days
+ – 100% health is not warm
+City briefs
+The Record
+ – every source URL
+Wins
+€1,500 Plus €450/mo. First Cold Email. 3 Weeks In.
+34m  ·  Lewis Murray
+First client from his first cold-email campaign, after Nick’s 4-hour tutorial. The gig is automation copywriting for a recruitment company, not a generic n8n build. A second, larger recruitment deal is on the cards. 0 comments when captured. Self-reported.
+Move:
+ if recruiters are already answering, lead with copy and meeting-booking, not a blank automation audit.
+skool.com/makerschool/first-client-1500-450pm-retainer-in-less-than-a-month
+Wins
+107 Apps to 1 Yes. He Opened the Loom as the Client’s Avatar.
+23h  ·  Ronny TIburcio. Partial thread, 21 of 22 comments.
+First gig. The post itself is a proof-of-concept cheer. The numbers are in the thread: 107 apps, 5 conversations, 3 proposals, 1 yes. The buyer needed help pushing a digital product for short-term rental owners. Ronny started the Loom by saying he owns 5 STRs and already runs Meta ads. They hit it off from there.
+Partial.
+ One reply still collapsed. Rest of the thread is congratulations. Treat 107-to-1 as self-reported.
+Move:
+ open the Loom as the buyer, not as a freelancer. Lead with the matching identity, then the work.
+skool.com/makerschool/got-my-first-gig
+Wins
+2 Replies in 6 Hours. He Tweaked the Offer Small and Easy.
+20h  ·  Shihan Cole. Verified thread.
+He already ran cold email for clients. This time he followed Nick’s Instantly method on a fresh account. Two campaigns, two ICPs, 2 replies, 1 booked call in under 6 hours. He calls it possibly his fastest cold-email reply ever.
+Verified.
+ Ivar Knutsen: 1 week, 5 nos, will rethink copy. Shihan: it could be the offer; make it small and easy. Semyon asked if it was Nick’s YouTube method. Shihan: in a way, he tweaked the offer. Rest of the 11 comments were congratulations.
+Move:
+ if a warmed Instantly account is producing nos, shrink the ask before rewriting the icebreaker.
+skool.com/makerschool/turned-on-cold-email-for-less-than-6-hours-booked-1-call
+Upwork
+Keep Applying While They Interview. Skip the Job That Already Hired.
+24h  ·  Franco Ricci. Verified thread.
+Franco asked whether an “interviewing” badge wastes Connects. The desk answer is consistent: interviewing is demand. Hired: 1 is the skip.
+Verified.
+ Anatoly Spektor: yes, I apply. Maxi Simon: interviewing yes, especially if they were online minutes ago; skip hired: 1. Daniel Raybin: only skip if you do not want it; do not say no to yourself. Tre Heart: hired never; interviewing still apply. Jagi Singh: go if you fit and the job is not 10 hours old. Maximilian Lesek: interviewing is a buying signal; he prefers people actively looking over posters who ghost.
+Move:
+ filter hired: 1. Leave interviewing in the queue. Spend Connects on fit and freshness, not on the badge.
+skool.com/makerschool/do-you-apply-when-the-client-is-already-interviewing
+Upwork
+Upwork Blocked the LinkedIn Link. Loom Was Fine.
+12h  ·  Emre Turan. Verified thread.
+About a dozen applications. A client asked for the Loom he had already pasted. Upwork showed Message Blocked. He wondered if LinkedIn, WhatsApp, or an external Loom trip the filter, and whether to use Upwork’s built-in video instead.
+Verified.
+ Antonio Gasso: LinkedIn and WhatsApp names are the usual trigger; Loom is fine; other socials can get you banned. Anwar Bouilouta: stopped putting LinkedIn in the proposal, showed it on the Loom, no further issues. A second Emre post on Loom-in-proposal had only a joke about saying something illegal on camera. No confirmation that Upwork’s native Loom is required.
+Move:
+ strip LinkedIn, WhatsApp, and phone from the cover letter. Keep the Loom URL. Put the social proof inside the video.
+skool.com/makerschool/upwork-blocking-links
+Upwork
+150 to 200 Characters. Just Enough for https://loom to Show.
+22h  ·  Gianluca Caruso, with Nick Saraev. Verified thread.
+The question is how long the Upwork CV should be so the Loom URL truncates in the preview and forces a click. Gianluca’s working line: “Literally just build this for a X in Y and made $Z, so I can have this done quick. Made a vid to show you - https://ww…”
+Verified.
+ Jagi Singh: around 200 characters. Tre Heart: 75 to 150, treat it like cold email; Loom placement and the first 45 words; also max the online bubble and photo. Nick Saraev: keep the Loom URL in the application CV; they only need to see https and the start of “Loom”; usually 150 to 200 characters. Maximilian Lesek: about 150 characters, link as fast as possible; total about 100 or 150 words.
+Move:
+ write the cover to 150–200 characters with the Loom URL visible in the truncated preview. Count before you send.
+skool.com/makerschool/upwork-cv-character-length
+Cold email
+100% Health Score Is Not Warm. Nick Says Wait 21 Days.
+22h  ·  Christian Paulsen. Verified thread.
+Day 8. Little Upwork traction. Instantly health 100%. He asked if that means the boxes are warm. Three operators said no.
+Verified.
+ Tre Heart: stick to a 21-day warmup; sending now can tank health; or buy prewarmed. Obinna Nwosu: also day 8, first Upwork call today; he bought Instantly prewarmed boxes usable day 1. Nick Saraev: 21 days; emailing before then will almost certainly burn the accounts. Maximilian Lesek: not yet; warmup fluctuates at the start.
+Move:
+ do not send on a day-8 Instantly box because the health score is 100%. Wait 21 days or buy prewarmed. Keep Upwork running in the gap.
+skool.com/makerschool/when-should-i-start-cold-emailing
+City brief
+$4,700/mo and Verbal Abuse. If You Can Sign One, You Can Sign More.
+Daschel Gorgenyi, day 69. Startup retainer $4,700 of $7,500 this month. Founder is verbally abusive. Slack access turned into doing everything. Head engineer who is leaving told him to get out. She is already disappointed with ads after 4 days and still wants 3 landing pages. Partial thread, 3 of 4 comments. Abhi Gawade: fire it. PunkPea: screen-share Claude, test, get paid, then decide. Maximilian Lesek: if you can sign one client you can sign many more; not worth fighting this type.
+day-69-should-i-fire-my-client
+City brief
+$50 First Job. Max Started at $10, Then $1.8k. Do Both Tracks.
+Noah Manner, 3 apps: 1 opened, 1 reply, 1 meeting, 1 $50 job. He had been only applying mid-high ticket with no reviews. He rewrote CV and Looms around the value equation. Reply in 5 minutes; the client asked him onto a call. Verified Maximilian Lesek: first job $10, second hourly $180, then $1.8k jobs. Capture reviews and still send the higher-quality applications. It is not either/or.
+92426-baby-steps
+City brief
+$1,700 in Month 1. Max: Scale Upwork Before Another System.
+Swapnil Garg. Two gigs, same client, about $1,700. Vollna cut job-search friction. 11 inboxes, 4 domains, 2 Smartlead campaigns, custom CRM, webpage proposals. Biggest lesson: do not confuse building the system with building the business. Verified Maximilian Lesek: month 2 should scale what already works; he says $15k/mo from Upwork alone is possible from his own run. Self-reported on both sides.
+month-1-retrospective-1700-and-maybe-more
+City brief
+1,186 Jobs Became 67 Leads. 20 Inboxes Had Nothing to Send.
+Emmanuel Uttams, day 2 of a 10-meetings-in-30-days recruitment guarantee. Canada scrape: 1,186 jobs, 212 after size, 124 after dedupe, 81 after relevance, 67 verified. US run added 191. 20 inboxes, about 600 sends/day of capacity; day 1 sent 246 because that was every lead. Company-size filter killed 974 jobs. Partial Antoine Miniconi: scrape more boards than LinkedIn; keep 30% of send volume paused; run daily scrapes into ongoing campaigns. Rest truncated at See more.
+day-2-of-10-meetings-in-30-days-guarantee-almost-500-emails-sent-in-two-days-only-two-replies
+City brief
+12 Ignored Calls, Then an $8,000 Roofing Meeting.
+Jack Rougeau. Last call to a roofing lead who had ignored about 12 calls and 15 texts. The buyer picked up: they are building 7 homes, still want to move, need the partner on a meeting before October. Separate pitch tomorrow on a ~$6,000 electrical job. He also got QuickBooks access on a live client. Verified Maximilian Lesek: QuickBooks shows what they actually make, which helps you build around the business. Jack: selfishly it helps me price the retainer.
+dragging-this-month-out-of-the-ashes-20260924
+City brief
+147 Apps, 20 Views, 10 Replies, 0 Closed. The Leak Is Views.
+Ray Chung, day 77/83. 2 apps today. $850 timesheet-approval scope confirmed, FoundU onboarding, target Oct 12 start. View rate 20/147 is the problem; 10 replies from 20 views is not. Harsh K: 30% view rate is a good standard; roast the CV. Nick Saraev: nice job on the $850 scope. He is on cold email, not LinkedIn outreach.
+day-7783
+City brief
+Write 10 Icebreakers by Hand. Then Change 1 or 2 Words.
+Vinay Malkani built a Claude workflow that writes their-line / our-line icebreakers from LinkedIn. Accurate, too polished, sounds researched. Verified Maximilian Lesek: write at least 10 icebreakers yourself, word by word, no AI. Then switch one or two words. The mistake is letting AI rewrite the whole sentence.
+quick-question-on-ai-personalization
+City brief
+Do Not Price $2,000 Off a Vague Klaviyo Job Post.
+Lamar Dove booked a first discovery call on a heavy Klaviyo job he does not know. He floated $2,000. Verified Maximilian Lesek: you cannot price from that document. Get on the call, boil it to one major thing, scope in phases, then see what they will pay. The PDF is too vague to bid.
+first-discovery-call-help-should-i-do-this-job
+City brief
+The Call Was an 11-Minute Interview. Max Says Take Authority.
+Kishan P. Vague AI-agent job, generic Loom, interview booked in an hour. Founder plus an agents engineer. 11 minutes of “tell me about yourself.” They would not answer his questions without an NDA. Partial Maximilian Lesek: this can be a skill issue; take rapport then more authority; an interview request is not necessarily bad. Rest truncated at See more.
+first-sales-call-was-an-interview
+City brief
+Test 2 Offers at 50/50. Do Not A/B the Opening Line First.
+David Isoka wants a roast before 13k leads. Three niches, two offers each, all or-you-don’t-pay: 20 qualified calls in 90 days, 10 in 30 days, 3 qualified viewings. Plan: split each niche 50/50 on the two offers, then optimize copy on the winner. 0 comments when captured.
+do-your-worst-nick
+City brief
+21 Appointments to Agencies Booked 1 Meeting. Volume Is Still Thin.
+Cris Morales. Unverified leads bounced the first list. Best offer so far: 21 appointments to agencies, 1 question, 1 meeting. Sequences 250 to 350. 10 mailboxes, 20/day cap but warmup eats half, so about 100 new emails/day plus one follow-up. Warmup started Aug 10. He asks whether to bump 20 to 30. 0 comments.
+cold-email-retrospective-56f86bbf
+City brief
+$5,854 Closed. 100 Applicants on His Own Job Post. 90% Slop.
+Maximilian Lesek, sprint day 16/21. $5,854 collected, $8,300 plus rev share toward a $50,000 goal. 3 Upwork apps. He posted a job about 2 weeks ago and read about 100 applications. Pattern that stood out: MVP, Loom, about 150 characters. 90% of applicants were slop. Client catch-ups every 24 hours.
+sprint-day-1621
+City brief
+First Cold-Call Day. First Website Demo Booked.
+Max Ochocinski. First day back on the phones after almost a month off. Booked a website demo. Anatoly Spektor: cold calling is still the fastest way to deals. Thread otherwise congratulations. Self-reported, no talk-time or list detail.
+win-first-day-cold-calling-booked-my-first-website-demo
+City brief
+$5,777 MRR. 50 One-Shot Lead Magnets. Onboarding Is the Lever.
+Antonio Gasso, day 259. New closed $0. MRR $5,777 plus rev shares. Goal $20k/mo. Personalized Spanish lead magnets to about 50 replies, one-shot in about 1 minute from social and site scrape. He will send a long onboarding form to new and existing cold-email clients. Partial Maximilian Lesek: add visuals, a clear CTA, social proof, book-a-meeting link. Rest truncated.
+day-259
+The Count
+Catch-up run after the 15:00 PKT fire. Captured 18:25 PKT from the dedicated Maker School Chrome profile on CDP 9223 (launched for this run). Authenticated target: 
+https://www.skool.com/makerschool?s=newest
+, title Maker School: AI Automation. Window: September 24, 18:25 to September 25, 18:25 PKT. Chronological feed 
+?s=newest
+. 6 pages, 180 observed, 110 in-window, 110 after dedupe, 0 duplicates, URL unique and fingerprint unique. Boundary evidenced on pages 5 and 6 (in_window_count 0 and newest createdAt before window start). Categories: 61 Daily Accountability, 27 General Discussion, 7 Roast Requests, 6 Introductions, 5 Wins, 3 Bugs and Automation QA, 1 Announcements and News.
+Living corpus: seed 14,430. Today 110 added, 0 overlap. Working file 15,946 rows, 15,946 unique URLs. Newest included 2026-09-25. Immutable 180-day snapshot untouched.
+Comments: 21 threads opened, 96 comments visible, 18 fully visible, 3 partial (Can I skip to cold-emailing 0 of 1; Day 69 3 of 4; Got my First gig 21 of 22 with 1 collapsed reply). Three advice comments still end at See more (Antoine on the 10-meeting guarantee; Maximilian on Day 259 and on the interview call). 68 other in-window posts with comments were not inspected.
+Coverage gap: prior capture ended September 23, 18:48 PKT. This 24-hour window starts September 24, 18:25 PKT. Posts in that ~24-hour hole were not recaptured.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: $5k Upwork
+Mathias Szegedi
+Wins. Quit Upwork, then headline change. $5,000 plus $2,500 bonus.
+https://www.skool.com/makerschool/5k-contract-on-upwork-out-of-nowhere
+€1,500 + €450/mo
+Lewis Murray
+Wins. First cold email, 3 weeks, recruitment copywriting.
+https://www.skool.com/makerschool/first-client-1500-450pm-retainer-in-less-than-a-month
+First gig
+Ronny TIburcio
+Wins. 107 apps, 5 conversations, 3 proposals, 1 yes. Partial, 21 of 22.
+https://www.skool.com/makerschool/got-my-first-gig
+Cold email in 6 hours
+Shihan Cole
+Wins. 2 campaigns, 2 replies, 1 booked call. Offer small and easy.
+https://www.skool.com/makerschool/turned-on-cold-email-for-less-than-6-hours-booked-1-call
+Already interviewing?
+Franco Ricci
+General Discussion. Apply if interviewing. Skip hired: 1.
+https://www.skool.com/makerschool/do-you-apply-when-the-client-is-already-interviewing
+Upwork blocking links
+Emre Turan
+General Discussion. LinkedIn/WhatsApp blocked. Loom fine.
+https://www.skool.com/makerschool/upwork-blocking-links
+CV character length
+Gianluca Caruso
+General Discussion. 150 to 200 characters so Loom URL shows.
+https://www.skool.com/makerschool/upwork-cv-character-length
+When to start cold email
+Christian Paulsen
+General Discussion. 21-day warmup. 100% health is not warm.
+https://www.skool.com/makerschool/when-should-i-start-cold-emailing
+Fire the client?
+Daschel Gorgenyi
+Accountability. $4,700/mo abuse. Partial, 3 of 4 comments.
+https://www.skool.com/makerschool/day-69-should-i-fire-my-client
+Baby steps $50 job
+Noah Manner
+Accountability. First $50. Max: do small reviews and high-ticket.
+https://www.skool.com/makerschool/92426-baby-steps
+Month 1 retrospective
+Swapnil Garg
+General Discussion. $1,700, 2 gigs, same client. Scale Upwork.
+https://www.skool.com/makerschool/month-1-retrospective-1700-and-maybe-more
+10 meetings in 30 days
+Emmanuel Uttams
+Roast. 1,186 jobs to 67 leads. Partial Antoine comment.
+https://www.skool.com/makerschool/day-2-of-10-meetings-in-30-days-guarantee-almost-500-emails-sent-in-two-days-only-two-replies
+Dragging the month
+Jack Rougeau
+Accountability. $8,000 roofing follow-up. QuickBooks prices retainers.
+https://www.skool.com/makerschool/dragging-this-month-out-of-the-ashes-20260924
+Day 77/83
+Ray Chung
+Accountability. 147 apps, 20 views, 10 replies, $850 pending.
+https://www.skool.com/makerschool/day-7783
+AI personalization
+Vinay Malkani
+General Discussion. Write 10 icebreakers by hand.
+https://www.skool.com/makerschool/quick-question-on-ai-personalization
+First discovery call
+Lamar Dove
+General Discussion. Do not price $2,000 off a vague JD.
+https://www.skool.com/makerschool/first-discovery-call-help-should-i-do-this-job
+Sales call was an interview
+Kishan P
+General Discussion. 11-minute interview. Max truncated at See more.
+https://www.skool.com/makerschool/first-sales-call-was-an-interview
+Roast before 13k leads
+David Isoka
+Roast. Test 2 offers at 50/50, not two openings.
+https://www.skool.com/makerschool/do-your-worst-nick
+Cold email retrospective
+Cris Morales
+Roast. 21 appointments offer. 100 new emails/day. No comments.
+https://www.skool.com/makerschool/cold-email-retrospective-56f86bbf
+Sprint day 16/21
+Maximilian Lesek
+Accountability. $5,854 closed. MVP, Loom, ~150 characters.
+https://www.skool.com/makerschool/sprint-day-1621
+First-day cold calling
+Max Ochocinski
+Wins. First website demo booked.
+https://www.skool.com/makerschool/win-first-day-cold-calling-booked-my-first-website-demo
+Day 259
+Antonio Gasso
+Accountability. $5,777 MRR. 50 lead magnets. Max truncated.
+https://www.skool.com/makerschool/day-259
+      The Leverage, Friday, September 25, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

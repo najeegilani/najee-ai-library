@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$24,000 a Quarter From the Same Leads | Actual Leverage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-forest:#0D3625; --green-deep:#0A2A1C; --green-mid:#13402B;
+      --lime:#D5FA9C; --gold-champagne:#C1A45A; --gold-bright:#E3D06B; --gold-readable:#756020;
+      --cream:#F0EAE9; --paper:#FFFFFF; --ink:#1D1B1D;
+      --on-green-92:rgba(255,255,255,.92); --on-green-72:rgba(255,255,255,.72);
+      --on-green-55:rgba(255,255,255,.55); --hair-on-green:rgba(255,255,255,.08);
+      --hair-on-cream:rgba(29,27,29,.12); --action-ink:#1A2E1F;
+      --font-display:'League Spartan',sans-serif; --font-body:'Hanken Grotesk',sans-serif; --font-accent:'Fraunces',serif;
+      --text-display-1:clamp(40px,4.8vw,62px); --text-display-2:clamp(30px,3.4vw,44px); --text-display-3:clamp(22px,2.2vw,28px);
+      --layout-max:1044px; --gutter:clamp(24px,5vw,52px);
+      --radius-pill:999px; --radius-card:14px;
+      --motion-color:120ms ease; --motion-transform:200ms ease;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;overflow-x:clip;max-width:100%}
+    body{margin:0;font-family:var(--font-body);font-size:16px;line-height:1.6;color:var(--ink);background:var(--green-forest);font-variant-numeric:tabular-nums;overflow-x:clip;max-width:100%}
+    img{max-width:100%;height:auto;display:block}
+    ::selection{background:var(--lime);color:var(--action-ink)}
+    :focus-visible{outline:2px solid var(--gold-champagne);outline-offset:2px}
+    .ac-on-cream :focus-visible{outline-color:var(--green-forest)}
+    .wrap{max-width:var(--layout-max);margin:0 auto;padding:0 var(--gutter);position:relative;z-index:1}
+    a{color:var(--gold-champagne);text-underline-offset:.2em}
+    .progress{position:fixed;top:0;left:0;height:3px;z-index:200;width:0;background:linear-gradient(90deg,var(--gold-bright),var(--lime))}
+    .nav{position:sticky;top:0;z-index:100;background:linear-gradient(180deg,rgba(19,64,43,.55),rgba(13,54,37,.75));backdrop-filter:blur(22px) saturate(160%);border-bottom:1px solid var(--hair-on-green);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 16px 32px -20px rgba(10,20,15,.35);transition:top var(--motion-transform),background var(--motion-color),box-shadow var(--motion-transform)}
+    .nav.is-scrolled{top:14px;background:transparent;border:none;box-shadow:none;backdrop-filter:none}
+    .nav .wrap{padding-left:0;padding-right:0}
+    .nav.is-scrolled .wrap{border:1px solid rgba(255,255,255,.14);border-radius:var(--radius-pill);background:#0D3625;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(10,20,15,.55);padding-left:24px;padding-right:24px}
+    .nav-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(12px,2vw,24px);min-height:72px}
+    .mark{font-family:var(--font-display);font-weight:800;font-size:22px;color:var(--on-green-92);text-decoration:none;letter-spacing:-.005em}
+    .mark span{color:var(--gold-bright)}
+    .links{display:flex;justify-content:flex-end;gap:8px}
+    .links a{color:var(--on-green-72);text-decoration:none;font-size:15px;font-weight:500;border-radius:var(--radius-pill);padding:6px 14px}
+    .links a:hover{color:var(--on-green-92)}
+    .links a.is-here{background:var(--gold-champagne);color:#1D1B1D}
+    .links a.is-here:hover{color:#1D1B1D}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-pill);padding:16px 32px;font:inherit;font-size:16px;font-weight:600;border:1px solid transparent;cursor:pointer;text-decoration:none;line-height:1.25;transition:transform var(--motion-transform)}
+    .btn-p,.on-green a.btn-p,.on-green a.btn-p:visited{background:var(--lime);color:var(--action-ink);border-color:var(--green-forest)}
+    .btn-s{background:transparent;color:var(--on-green-92);border:2px solid var(--gold-champagne)}
+    .nav .btn-p{padding:12px 22px;justify-self:end}
+    .btn:hover{transform:translateY(-2px)}
+    .pill{display:inline-flex;border:1px solid var(--gold-champagne);border-radius:var(--radius-pill);padding:6px 14px;color:var(--gold-champagne);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+    .on-cream .pill{color:var(--gold-readable);border-color:var(--gold-readable)}
+    h1,h2,h3{font-family:var(--font-display);font-weight:700;text-transform:none;letter-spacing:-.005em;margin:0}
+    h1{font-size:var(--text-display-1);line-height:1.04;margin:16px 0}
+    h2{font-size:var(--text-display-2);line-height:1.15}
+    h3{font-size:var(--text-display-3);line-height:1.15}
+    .hi{color:var(--gold-bright)}
+    .on-cream .hi{color:var(--gold-readable)}
+    .lead{font-size:19px;max-width:66ch;color:var(--on-green-72)}
+    .on-cream .lead{color:#3A383A;font-size:16px;max-width:none}
+    .hero{padding:clamp(32px,4vw,48px) 0 clamp(56px,7vw,88px);color:var(--on-green-92)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:40px;align-items:start}
+    .impact{border:1px solid var(--gold-champagne);align-self:start;margin-top:52px;width:440px;max-width:100%;justify-self:end;position:relative;overflow:hidden;background:
+      radial-gradient(ellipse 80% 70% at 22% 18%, rgba(227,208,107,.16), transparent 58%),
+      radial-gradient(ellipse 70% 60% at 88% 92%, rgba(213,250,156,.08), transparent 55%),
+      rgba(255,255,255,.04)}
+    .impact::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 28% 24%, rgba(227,208,107,.14), transparent 42%);animation:ac-pulse 8s ease-in-out infinite}
+    .impact > *{position:relative;z-index:1}
+    .impact .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid var(--hair-on-green);font-size:16px;color:var(--on-green-92);white-space:nowrap}
+    .impact .row span{min-width:0}
+    .impact .row b{color:var(--gold-bright);font-variant-numeric:tabular-nums;flex-shrink:0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .micro{font-family:var(--font-accent);font-style:italic;color:var(--on-green-55);margin-top:22px}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+    .card{background:rgba(255,255,255,.04);border:1px solid var(--hair-on-green);border-radius:var(--radius-card);padding:28px 32px;transition:transform var(--motion-transform),border-color var(--motion-color)}
+    .card:hover{transform:translateY(-4px);border-color:var(--gold-champagne)}
+    .card.impact,.card.impact:hover{border:1px solid var(--gold-champagne)}
+    .glare{position:relative;overflow:hidden}
+    .glare::after{content:"";position:absolute;width:600px;height:600px;pointer-events:none;opacity:0;left:var(--mx,50%);top:var(--my,50%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(227,208,107,.22),transparent 60%);transition:opacity var(--motion-color)}
+    .glare:hover::after{opacity:1}
+    .kl{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-champagne);font-weight:600}
+    .kv{font-family:var(--font-display);font-size:var(--text-display-3);margin:8px 0 4px}
+    .kc{margin:0;font-size:14px;color:var(--on-green-55)}
+    .cream{background:var(--cream);background-image:radial-gradient(circle at 1px 1px,rgba(29,27,29,.03) 1px,rgba(29,27,29,.02) 1.6px,transparent 1.6px);background-size:24px 24px;color:var(--ink);padding:clamp(72px,9vw,110px) 0}
+    .grid-panel{
+      background-color:#fff;
+      background-image:linear-gradient(to right,rgba(29,27,29,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(29,27,29,.055) 1px,transparent 1px);
+      background-size:48px 48px;
+      border:1px solid var(--hair-on-cream);
+      border-radius:var(--radius-card);
+      padding:32px 28px;
+    }
+    .band-green{background:var(--green-forest);color:var(--on-green-92);padding:clamp(72px,9vw,110px) 0}
+    .band-green .lead{color:var(--on-green-72)}
+    .band-green .hi{color:var(--gold-bright)}
+    .band-green .note{color:var(--on-green-72)}
+    .cream h2{margin:16px 0 16px}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+    .paper{background:#fff;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);padding:32px}
+    .paper:hover{transform:translateY(-4px);border-color:var(--gold-readable)}
+    .paper ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+    .paper li{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:16px}
+    .paper li svg{flex-shrink:0;width:16px;height:16px;max-width:none;overflow:visible;margin-top:4px}
+    .shots{display:grid;grid-template-columns:1fr;gap:28px;margin-top:24px}
+    figure{margin:0;width:100%}
+    figure img{width:100%;border-radius:var(--radius-card);border:1px solid var(--hair-on-cream);background:#fff}
+    .shot-compact img{width:auto;max-width:min(420px,100%);max-height:520px;object-fit:contain;margin-inline:auto}
+    figcaption{font-size:16px;color:#3A383A;margin-top:10px;line-height:1.5}
+    .diagram{width:100%;margin-top:28px;background:#fff;border:1px solid var(--hair-on-cream);border-radius:var(--radius-card);padding:16px;overflow:hidden}
+    .diagram img{width:100%;height:auto}
+    .step{display:grid;grid-template-columns:auto 1fr;gap:16px 24px;margin-top:40px;padding-top:8px}
+    .idx{font-family:var(--font-display);font-size:14px;letter-spacing:.08em;color:var(--gold-readable);font-weight:700}
+    table{width:100%;border-collapse:collapse;border-radius:0}
+    th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-readable);padding:10px 8px;border-bottom:1px solid var(--hair-on-cream)}
+    td{padding:14px 8px;border-bottom:1px solid var(--hair-on-cream);color:var(--ink);font-size:16px}
+    .note{font-size:16px;line-height:1.6;color:var(--ink);max-width:none;margin-top:24px}
+    .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+    .flow button{text-align:left;background:#fff;border:1px solid var(--hair-on-cream);border-left:2px solid var(--gold-readable);border-radius:var(--radius-card);padding:20px;font:inherit;cursor:pointer;color:var(--ink)}
+    .flow button.is-on{border-color:var(--gold-readable)}
+    .flow span{display:block;font-size:16px;line-height:1.5;color:#3A383A;margin-top:6px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+    .close{padding:clamp(72px,9vw,110px) 0 48px;color:var(--on-green-92)}
+    .close-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .close-panel{border:1px solid var(--gold-champagne);border-radius:var(--radius-card);padding:32px;position:relative;overflow:hidden;background:
+      radial-gradient(ellipse 80% 70% at 22% 18%, rgba(227,208,107,.16), transparent 58%),
+      radial-gradient(ellipse 70% 60% at 88% 92%, rgba(213,250,156,.08), transparent 55%),
+      rgba(255,255,255,.04)}
+    .close-panel::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 28% 24%, rgba(227,208,107,.14), transparent 42%);animation:ac-pulse 8s ease-in-out infinite}
+    .close-panel h3,.close-panel p{position:relative;z-index:1}
+    .close-panel h3{margin-bottom:12px}
+    .close-panel p{margin:0 0 12px;color:var(--on-green-72);font-size:16px}
+    footer{padding:32px 0 40px;color:var(--on-green-72);font-size:14px;border-top:1px solid var(--hair-on-green)}
+    footer .wrap{padding-left:0;padding-right:0}
+    .foot-in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+    .foot-in a{display:block;color:var(--on-green-72);text-decoration:none;margin-bottom:8px}
+    #situation,#build,#workflow,#results,#book{scroll-margin-top:120px}
+    @media(max-width:960px){.links{display:none}.hero-grid,.kpis,.compare,.shots,.flow,.two,.close-grid,.foot-in{grid-template-columns:1fr}.impact{margin-top:0}}
+    @keyframes ac-pulse { 50% { opacity: .55 } }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+<meta property="og:title" content="Actual Leverage Fractional COO Lead Pipeline Case Study" />
+<meta property="og:description" content="A case study detailing how a fractional COO advisory increased their booked strategy calls and revenue by optimizing lead intake, verification, and outreach workflows." />
+<meta property="og:url" content="https://kindly-tassel-zhh4.here.now/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://here.now/og/kindly-tassel-zhh4.jpg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta name="twitter:image" content="https://here.now/og/kindly-tassel-zhh4.jpg" />
+<meta name="twitter:card" content="summary_large_image" /></head>
+<body>
+  <div class="progress" id="bar"></div>
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="mark" href="#">Actual<span>Leverage</span></a>
+      <nav class="links">
+        <a href="#results">Results</a>
+        <a href="#situation">Situation</a>
+        <a href="#build">Build</a>
+        <a href="#workflow">Workflow</a>
+      </nav>
+      <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+    </div>
+  </header>
+
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="pill">Client case study</p>
+        <h1>$24,000 a Quarter From Leads Already <span class="hi">There</span></h1>
+        <p class="lead">A fractional-COO advisory was already pulling in about <strong>40 leads a month</strong>. After a four-week rebuild of intake, verification, and outreach, booking rate off that outreach went from <strong>8% to 20%</strong>. Completed strategy calls went from 4 to 12 a quarter. Two more $12,000 clients. No extra spend on ads or content.</p>
+        <div class="cta-row">
+          <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+          <a class="btn btn-s" href="#results">See the numbers</a>
+        </div>
+        <p class="micro">Same inbound. A different booking rate.</p>
+      </div>
+      <article class="card impact">
+        <p class="kl">Quarterly impact</p>
+        <p class="kv">$24,000</p>
+        <p class="kc">Added recurring revenue from the same ~40 leads a month.</p>
+        <div class="row"><span>Booking rate off outreach</span><b>8% → 20%</b></div>
+        <div class="row"><span>Completed strategy calls</span><b>4 → 12 / quarter</b></div>
+        <div class="row"><span>New clients from this source</span><b>1 → 3 / quarter</b></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="results">
+    <div class="wrap">
+      <div class="grid-panel">
+      <p class="pill">The results</p>
+      <h2>Same Offer, Same Team, Three Times the <span class="hi">Booked</span> Calls</h2>
+      <p class="lead">Last quarter on the old process versus the first full quarter on the new system. Lead volume barely moved. What changed is what happened after a lead qualified.</p>
+      <div class="paper" style="margin-top:28px;padding:8px 20px 4px">
+        <table>
+          <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Total inbound leads</td><td>116 / quarter</td><td>122 / quarter</td></tr>
+            <tr><td>Leads that qualify and enter outreach</td><td>68 / quarter</td><td>73 / quarter</td></tr>
+            <tr><td>Booking rate off that outreach</td><td>8%</td><td>20%</td></tr>
+            <tr><td>Calls booked</td><td>5 / quarter</td><td>15 / quarter</td></tr>
+            <tr><td>No-show rate</td><td>25%</td><td>25%</td></tr>
+            <tr><td>No-shows ever rescheduled</td><td>0%</td><td>~35%</td></tr>
+            <tr><td>Completed strategy calls</td><td>4 / quarter</td><td>12 / quarter</td></tr>
+            <tr><td>Close rate on a completed call</td><td>25%</td><td>25%</td></tr>
+            <tr><td>New clients from this lead source</td><td>1 / quarter</td><td>3 / quarter</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Qualifying share stayed at about 59–60% of inbound in both quarters. That is who shows up to the webinars and podcast, not something the build changed. The booking-rate jump (8% to 20%) is one generic email versus three timed touches. Close rate on a completed call held at 25%, so the extra clients come from more completed calls, not a better pitch. The no-show recovery (about a third) is one reschedule email, not a chase campaign. Before-numbers were reconstructed by hand from six months of calendar and inbox history.</p>
+      <div class="two">
+        <article class="paper">
+          <p class="kl" style="color:var(--gold-readable)">Added quarterly recurring revenue</p>
+          <p class="kv" style="color:var(--ink)">$24,000</p>
+          <p>Two more closed clients a quarter, at $12,000 each, from leads the firm was already generating. About <strong>19 hours a quarter</strong> came back from manual triage and one-off emails. A lead who already replied or booked stops getting the next touch.</p>
+        </article>
+        <article class="paper">
+          <p class="pill">In progress</p>
+          <h3 style="margin:12px 0">What We're Still Refining</h3>
+          <ul>
+            <li>No-show confirmation is still a human click, not an automatic guess.</li>
+            <li>Verification checks a work email, not a full enriched profile yet.</li>
+            <li>Built for a few dozen real conversations a month, not a bulk-outreach list.</li>
+          </ul>
+          <p class="pill" style="margin-top:20px">Roadmap</p>
+          <h3 style="margin:12px 0">What's Next</h3>
+          <ul>
+            <li>Evaluating full-profile enrichment beyond a verified work email.</li>
+            <li>Extending the same domain-verification check to the referral channel.</li>
+          </ul>
+        </article>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="situation">
+    <div class="wrap">
+      <p class="pill">The situation</p>
+      <h2>A $12,000 Offer Closed on One Call, and Leaked Before It Got <span class="hi">There</span></h2>
+      <p class="lead">The firm sells a $12,000-per-quarter fractional-COO engagement, almost always closed on a 30-minute strategy call. About 40 leads a month arrive through webinars, podcast appearances, and content. Referrals are a separate channel this build does not touch.</p>
+      <div class="compare">
+        <article class="paper">
+          <h3>Before the rebuild</h3>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Leads copied into a spreadsheet by hand</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Work emails checked against LinkedIn by eye, with no way to confirm one was current</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> One generic "we'll be in touch" email, sent from a personal inbox</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> No tracking to stop a lead who'd already replied from getting the next email anyway</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> A no-show on a booked call just vanished; nobody had time to chase it</li>
+          </ul>
+        </article>
+        <article class="paper">
+          <h3>After the rebuild</h3>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 9l3 3 7-7" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Intake writes straight into HubSpot, deduplicated by email</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 9l3 3 7-7" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Every lead's work email verified live against the company domain</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 9l3 3 7-7" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Three timed touches that exit the moment a lead replies or books</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 9l3 3 7-7" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Every write uses an idempotency key, so a retried step can't double-send</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" overflow="visible" aria-hidden="true"><path d="M3 9l3 3 7-7" stroke="#0D3625" stroke-width="2" fill="none" stroke-linecap="round"/></svg> A confirmed no-show gets exactly one automatic reschedule email</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream on-cream" id="build">
+    <div class="wrap">
+      <div class="grid-panel">
+      <p class="pill">The build</p>
+      <h2>Four Weeks. Each Week Closed One <span class="hi">Hole</span>.</h2>
+      <p class="lead">One dedicated sprint. Something ran in production the same week it was built.</p>
+
+      <div class="step">
+        <div class="idx">01</div>
+        <div>
+          <h3>Capture, No Copy-Paste</h3>
+          <p>The intake form writes straight into HubSpot, <strong>deduplicated by email</strong>, and posts an instant Slack alert. No spreadsheet in the middle.</p>
+          <div class="shots">
+            <figure class="shot-compact"><img src="images/lead-intake-form.png" alt="The firm's intake form"><figcaption>The intake form every webinar and podcast lead lands on.</figcaption></figure>
+            <figure><img src="images/lead-intake-hubspot-slack-routing.png" alt="CRM routing and Slack alert workflow"><figcaption>Every submission validates, upserts to HubSpot, and posts a Slack alert.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="idx">02</div>
+        <div>
+          <h3>A Work Email That's Real, Then a Consistent Score</h3>
+          <p>Every lead's LinkedIn gets a live email lookup, checked against the company the lead claims. A match proceeds automatically; a mismatch goes to review. From there, every verified lead is <strong>scored 0 to 100</strong> and sorted into Hot, Warm, or Nurture, with a reason and a drafted opener.</p>
+          <div class="shots">
+            <figure><img src="images/enrich-layer-result-tables.png" alt="Verified-match, mismatch, and no-email routing"><figcaption>Three outcomes, three routes: a verified match goes to HubSpot, a mismatch or missing email goes to review.</figcaption></figure>
+            <figure class="shot-compact"><img src="images/lead-source-queue.png" alt="Lead source queue table structure"><figcaption>The staging table's schema, from raw LinkedIn URL to a domain-verified record.</figcaption></figure>
+          </div>
+          <div class="shots one" style="margin-top:16px">
+            <figure><img src="images/ai-qualification-routing.png" alt="AI qualification and three-tier routing"><figcaption>Every verified lead gets scored and routed. By week four, this step also runs a live, read-only HubSpot check before scoring.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="idx">03</div>
+        <div>
+          <h3>A Sequence That Knows When to Stop</h3>
+          <p>Qualified leads get three timed touches. The moment one replies or books, the sequence <strong>exits immediately</strong>. A confirmed no-show gets exactly one automatic reschedule email instead of silence.</p>
+          <div class="shots">
+            <figure><img src="images/stop-sequence-on-reply.png" alt="Stop sequence on reply workflow"><figcaption>A reply stops the sequence before the next touch can go out.</figcaption></figure>
+            <figure><img src="images/stop-sequence-on-booking.png" alt="Stop sequence on booking workflow"><figcaption>A Cal.com booking closes the loop the same way.</figcaption></figure>
+          </div>
+          <div class="shots one" style="margin-top:16px">
+            <figure><img src="images/no-show-follow-up.png" alt="No-show follow-up workflow"><figcaption>A confirmed no-show triggers exactly one reschedule email.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="idx">04</div>
+        <div>
+          <h3>One Shared View, and Nothing Breaks Twice</h3>
+          <p>A lightweight portal replaced the spreadsheet: a submission form, a pipeline dashboard, and an approval queue for anything flagged for human review. Failures alert immediately. Replay is off by default. <strong>Every write uses an idempotency key</strong>, so a retried step cannot double-send or double-create a record. This is also the week the scoring step got its live HubSpot check.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-green" id="workflow">
+    <div class="wrap">
+      <p class="pill">The workflow, mapped</p>
+      <h2>How a Lead <span class="hi">Moves</span> From Intake to a Completed Call</h2>
+      <p class="lead">Capture, verification, scoring, then a sequence that stops itself. One human checkpoint in the loop.</p>
+      <div class="diagram">
+        <img src="workflow-diagram.svg?v=4" alt="Fractional-COO advisory lead-to-call pipeline, current state after the build">
+      </div>
+      <p class="note">Figure 1. The firm's lead-to-call pipeline, current state.</p>
+    </div>
+  </section>
+
+  <section class="close wrap" id="book">
+    <div class="close-grid">
+      <div>
+        <p class="pill">Next step</p>
+        <h2>Leads You're Already Generating Are Worth More Than <span class="hi">This</span></h2>
+        <p class="lead">A short diagnostic is enough to tell whether the gap between your lead volume and your booked calls looks like this one.</p>
+        <div class="cta-row">
+          <a class="btn btn-p" href="mailto:hello@actualleverage.com">Book diagnostic</a>
+          <a class="btn btn-s" href="#workflow">See the workflow</a>
+        </div>
+        <p class="micro">Next quarter, by design.</p>
+      </div>
+      <aside class="close-panel">
+        <h3>What the diagnostic covers</h3>
+        <p>Where qualified leads stall before a booked call.</p>
+        <p>Which of the four holes (intake, verify, sequence, no-show) show up on your board.</p>
+        <p>Whether a four-week sprint is the right next move, or a narrower cut.</p>
+      </aside>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap foot-in">
+      <div>
+        <a class="mark" href="#">Actual<span>Leverage</span></a>
+        <p>Fractional-COO advisory case study. Same inbound. A different booking rate.</p>
+      </div>
+      <div>
+        <p class="kl">On this page</p>
+        <a href="#results">Results</a>
+        <a href="#situation">Situation</a>
+        <a href="#build">Build</a>
+        <a href="#workflow">Workflow</a>
+      </div>
+      <div>
+        <p class="kl">Advisory</p>
+        <a href="mailto:hello@actualleverage.com">Book diagnostic</a>
+        <a href="#workflow">See the workflow</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const nav=document.getElementById('nav'), bar=document.getElementById('bar');
+    const ids=['results','situation','build','workflow'];
+    const navLinks=[...document.querySelectorAll('.links a')];
+    let jumpTo=null, jumpTimer=0;
+    function markSection(){
+      if(jumpTo) return;
+      const y=scrollY+140;
+      let cur=null;
+      for(const id of ids){const el=document.getElementById(id); if(el && el.offsetTop<=y) cur=id;}
+      navLinks.forEach(a=>a.classList.toggle('is-here', a.getAttribute('href')==='#'+cur));
+    }
+    function endJump(){ jumpTo=null; markSection(); }
+    navLinks.forEach(a=>{
+      a.addEventListener('click',()=>{
+        jumpTo=a.getAttribute('href');
+        navLinks.forEach(x=>x.classList.toggle('is-here', x===a));
+        clearTimeout(jumpTimer);
+        jumpTimer=setTimeout(endJump, 800);
+      });
+    });
+    addEventListener('scroll',()=>{
+      nav.classList.toggle('is-scrolled',scrollY>24);
+      const m=document.documentElement.scrollHeight-innerHeight;
+      bar.style.width=(m>0?(scrollY/m)*100:0)+'%';
+      if(!jumpTo) markSection();
+      else { clearTimeout(jumpTimer); jumpTimer=setTimeout(endJump, 180); }
+    },{passive:true});
+    addEventListener('scrollend', endJump);
+    markSection();
+    document.querySelectorAll('.glare').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+  </script>
+</body>
+</html>

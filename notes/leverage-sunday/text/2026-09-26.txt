@@ -1,0 +1,187 @@
+
+The Leverage – Saturday, September 26, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 26
+Saturday, September 26, 2026
+Karachi  ·  catch-up of missed 15:00 PKT job
+88 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Wins
+$17k CAD Closed After the Pitch. $2k Closed the Same Week.
+Anthony Decaro did not get a yes on the call. The 17k project confirmed the next day. Same week: a 2k close and a boss-as-prospect who asked for an email to show the lead developer. Comments 0 of 3. Treat the dollars as self-reported.
+By the Maker School desk  ·  missed Sep 26 job  ·  Anthony Decaro
+He says 6 years of near-zero, then a switch to only important work, no excuses, long hours, and closes started stacking. The next bottleneck he named himself: delivery before the pipeline overflows. A second large prospect is his boss. That is not a repeatable Upwork motion.
+Same window, Rafael Gimenez Schwart sold a gym through Arqentia: 8k setup plus 700/mo ads and reports. 0 of 18 comments rendered. Noah Williams used Claude Code to replace a 24k CRM quote at his recycling 9-to-5. Thread was congratulations; Nick told him the universe rewards the 9-to-5 lift.
+Source: 
+skool.com/makerschool/accountability-day-1-closed-17k-cad
+Inside this edition
+8k + 700/mo
+ - gym via Arqentia
+24k CRM quote
+ - he built it
+2,000 painters
+ - Nick: manual
+1 offer, 1 campaign
+ - Nick verified
+118 apps
+ - 5 calls a day
+1,450/mo
+ - 8,700 LTV renewal
+City briefs
+The Record
+Wins
+8k Setup Plus 700/mo. First Client. He Had Not Followed the Program.
+Rafael Gimenez Schwart. Thread 0 of 18, not inspected.
+Gym: ads plus operational reports. He says he was too busy at the day job to run Nick's program. The close still happened. Self-reported. Do not treat this as proof that skipping the curriculum works; it is one deal with no thread.
+Move:
+ log the package (setup + monthly ops) as a gym offer shape. Do not copy the "I skipped the program" part.
+skool.com/makerschool/my-first-client-with-arqentia-8k
+Wins
+They Quoted 24k. He Built the CRM in Claude Code.
+Noah Williams. Verified thread, 13 of 13.
+Sales lead at a 50-year recycling shop. Reps on spreadsheets and paper. Custom CRM quotes at 24k. He imported ERP data and shipped pipeline, forecast, contacts, account health, quotes. Thread is praise. Nick: the 9-to-5 is seeing it; keep going. Jordan Collazo truncated: same pattern inside the military, then uncommon autonomy.
+Move:
+ if a buyer already priced a custom CRM, a same-week Claude build is the Loom. Use it as a case, not as unpaid work forever.
+skool.com/makerschool/day-7-built-internal-crm-for-my-current-company
+Wins
+1,450/mo Times 6 Months. The Expired Retainer Came Back.
+Bojan Tomov. 4 comments, low signal.
+Insurance agency retainer from March expired. He ran the renewal meeting, sent the proposal, signed the same week. 20-25 hours/month. 8,700 LTV. LinkedIn lead-gen pitch that day went badly. 3 Upwork apps, 0 views. Self-reported.
+Move:
+ when a 6-month retainer ends, show up with handoff docs anyway. The renewal is a meeting, not a new cold email.
+skool.com/makerschool/daily-post-39100-eoy-26-8700-secured
+Delivery
+2,000 Past Painters. Nick: Do It Manually. Tre: You Still Get Paid.
+Tanner Lueger. Partial, 9 of 11, 2 collapsed replies.
+Painting shop, ~2,000 names, no SMS opt-in. He asked if email was the compliant path.
+Verified.
+ Nicholas Rougeau: Kit on the client domain; 1,400 landscaping names, email 1 bombed to 940, next 3 emails made 24k. Nick Saraev: if the goal is re-sign, do it manually or pull from a sheet, not Kit. Tanner: then why am I on the job? Tre Heart: manual means personal, not that the owner types 2,000 texts. Clean and segment by job type, date, value; write "Hey Linda, 3 years since the exterior on Elm St"; GHL sends one-to-one from his number; you own replies, follow-ups, bookings. Tanner still asked how to get SMS opt-in from a personalized email. 2 replies uninspected.
+Move:
+ do not blast 2,000. Segment the known 500 jobs first. Personal first line, send from his number, you run the pipeline.
+skool.com/makerschool/need-help-with-a-client
+Cold email
+1 Offer, 1 Campaign. Split the Copy, Not the Offer.
+Usman Shazad. Partial, 8 of 11, 3 collapsed replies.
+Four offers. Same leads or four lists?
+Verified.
+ Nick Saraev: one campaign per offer. Inside the campaign, split-test copy that still sells the same offer. Nicholas: 500-1,000 sends per offer, new people, recycle after a month on new inboxes. Tre Heart: Instantly assigns one variant per lead; two offer campaigns on the same list at once burns it. Max: mixed offers scramble follow-ups. 3 replies uninspected.
+Move:
+ four lists, four campaigns. Variants are length and angle, not a second product.
+skool.com/makerschool/running-different-offerscampaigns-for-same-leads
+Upwork
+118 Apps, 26 Views, 12 Replies, 6 Calls, 2 Closes. Nick: 5 Calls a Day.
+Jagi Singh. Verified, 7 of 7.
+September: 118 sent, 26 viewed (22%), 12 replies, 6 booked, 2 no-shows, 2 closed. 526.26 collected vs 5k MRR goal. He wants more calls than Upwork can feed. Thinking LinkedIn. Paused cold email to apply feedback.
+Verified.
+ Max: day 11 is early; Upwork lags days to weeks; judge at a month. Nick: max outreach, 5 sales calls a day, learn while you earn. Will Powell: more outreach, have you tried cold email.
+Move:
+ keep the 7-8 apps. Add a second channel only after the pause on email is over. The lag is not a reason to abandon Upwork.
+skool.com/makerschool/accountability-day-1190-i-want-more-sales-calls
+Cold email
+Video Agencies 2.1% Reply, 33% Positive. Coaches All Said No.
+Joe Johnson. Thread 0 of 6, not inspected.
+Month 1 with a 9-to-5. Revenue: Upwork 1,200, email 0, communities 0. Leads: UW 11, email 5, communities 1. Video production 2.1% reply / 33.3% positive. Recruiting 3.2% / 18.8%. Coaches 5% reply / 0% positive. 6 proposals: 1 won, 3 pending, 2 lost. He wants to drop coaches and recruiting. Question about old active Upwork apps was cut off in the body dump. No comments captured.
+Move:
+ keep the niche with the positive rate, not the raw reply rate. Coaches who only say remove me are not a list to scale.
+skool.com/makerschool/month-1-retrospective-question-old-active-upwork-apps
+City brief
+14 Apps, 7 Views, 1 Reply, 1 Close. Then a 1k Upsell.
+Brandon Kim, day 7/83. Closed 1k with a prior client. Asks if output goals matter vs input goals. 4 comments, not pulled for tactics.
+day-783
+City brief
+11,650 Closed in September. 7 Jobs, 6 Upsells.
+Anatoly Spektor, day 46. Collected 7,700. 6 UW, 400 emails, 18 LinkedIn. 1 UW message. Self-reported.
+day-46-6-uw-apps-deliveries-on-fire
+City brief
+7,207 Collected. 3 Apps. Rebuilding the Buyer Machine.
+Josh White, day 297. Goal 20,000. 0 cold email. Self-reported.
+accountability-day-297365-2
+City brief
+150 for a Testimonial, Then 1.5k. He Stalled.
+Kyle LeBlanc. SaaS at 300/500/1k per month. Did cold email for 150 plus a review, covered software, ~500 Apollo names, 0 yeses. Now wants LinkedIn at 1.5k. Thread 0 of 10, not inspected. The 10x jump after a free-ish test is the leak.
+seeking-advice-w-first-client
+City brief
+10 Booked Meetings for Recruiters. He Does Not Know How to Deliver.
+Erick Hill. Interest on the offer. Asks if new outbound is easier to guarantee than conversion lifts. Thread 0 of 6, not inspected.
+offer-4
+City brief
+100% JSS. Still Grinding Client Work.
+Daschel Gorgenyi, day 70. One marketing-agency build he is excited to present. 8 comments, not opened. Next day he posted about dropping the 4,700 ads client.
+day-70-2
+The Count
+Catch-up of the missed 15:00 PKT job on 2026-09-26. Captured 21:29 PKT on 2026-09-28 from dedicated Chrome CDP 9223. Authenticated target: 
+https://www.skool.com/makerschool?s=newest
+. Window: September 25, 15:00 to September 26, 15:00 PKT. Shared chronological scan with the Sep 27 job, 11 pages, 330 observed. This window: 88 in-window, 88 after dedupe, URL unique and fingerprint unique. Boundary for the pair evidenced on pages 10 and 11. Categories: 51 Daily Accountability, 19 General Discussion, 6 Roast Requests, 6 Introductions, 5 Wins, 1 Bugs and Automation QA.
+Living corpus after both catch-up batches plus the Sep 28 run: seed 14,430. This file 88 source, 78 added, 10 overlap with the Sep 25 rolling capture. Working file 16,246 rows, 16,246 unique URLs. Newest included 2026-09-28. Immutable 180-day snapshot untouched.
+Comments (shared with Sep 27): 18 threads opened across both days, 81 visible, 6 fully visible. For this edition: Anthony 17k 0 of 3; Rafael 8k 0 of 18; Kyle 0 of 10; Joe 0 of 6; Erick 0 of 6; Tanner 9 of 11; Usman 8 of 11. Mathias 5k and Lewis first-client posts fall in this window but were already in the Sep 25 paper and are not repeated.
+Accountability posts with only streak or gym and no acquisition, offer, pricing, or delivery detail were omitted.
+Directory
+The Record: Every Source in This Edition
+Story
+Author
+What it is
+URL
+Lead: 17k CAD
+Anthony Decaro
+Accountability. 17k + 2k same week. Thread 0 of 3.
+https://www.skool.com/makerschool/accountability-day-1-closed-17k-cad
+8k gym
+Rafael Gimenez Schwart
+Wins. 8k + 700/mo. Thread 0 of 18.
+https://www.skool.com/makerschool/my-first-client-with-arqentia-8k
+24k CRM
+Noah Williams
+Wins. Internal Claude CRM vs 24k quote. Verified 13/13 praise.
+https://www.skool.com/makerschool/day-7-built-internal-crm-for-my-current-company
+8,700 LTV
+Bojan Tomov
+Accountability. 1,450/mo x 6 insurance renewal.
+https://www.skool.com/makerschool/daily-post-39100-eoy-26-8700-secured
+2,000 painters
+Tanner Lueger
+General. Nick: manual. Tre: personalization is the job. Partial 9/11.
+https://www.skool.com/makerschool/need-help-with-a-client
+1 offer 1 campaign
+Usman Shazad
+General. Nick verified. Partial 8/11.
+https://www.skool.com/makerschool/running-different-offerscampaigns-for-same-leads
+118 apps
+Jagi Singh
+Accountability. 22% viewed. Nick: 5 calls/day.
+https://www.skool.com/makerschool/accountability-day-1190-i-want-more-sales-calls
+Month 1 niches
+Joe Johnson
+General. 1,200 UW. Video agencies win on positive rate. 0/6.
+https://www.skool.com/makerschool/month-1-retrospective-question-old-active-upwork-apps
+1k upsell
+Brandon Kim
+Accountability. 14 apps, 50% viewed, 1 close + 1k.
+https://www.skool.com/makerschool/day-783
+11,650 closed
+Anatoly Spektor
+Accountability. 7 jobs, 6 upsells.
+https://www.skool.com/makerschool/day-46-6-uw-apps-deliveries-on-fire
+7,207 collected
+Josh White
+Accountability. 3 UW, 0 email.
+https://www.skool.com/makerschool/accountability-day-297365-2
+150 then 1.5k
+Kyle LeBlanc
+General. Testimonial job then 10x. Thread 0/10.
+https://www.skool.com/makerschool/seeking-advice-w-first-client
+10 meetings offer
+Erick Hill
+General. Delivery unknown. Thread 0/6.
+https://www.skool.com/makerschool/offer-4
+Day 70 JSS
+Daschel Gorgenyi
+Accountability. 100% JSS. Comments not opened.
+https://www.skool.com/makerschool/day-70-2
+      The Leverage, Saturday, September 26, 2026. Catch-up edition for the missed 15:00 PKT Maker School job. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

@@ -1,0 +1,237 @@
+
+The Leverage – Friday, September 18, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 18
+Friday, September 18, 2026
+Karachi  ·  15:29 PKT capture
+94 posts in 24 hours
+No earlier edition
+The Leverage archive
+Next
+Lead story  ·  Daily Accountability
+Four-Hundred-Dollar Job Becomes a Two-Thousand Monthly Retainer
+Justin Lobb took a $400 email-list posting, sold the monthly outbound system on the first call, and named the jobs most people skip: lead generation, still under-applied while generic AI posts draw fifty bids in fifteen minutes.
+By the Maker School desk  ·  13h  ·  Justin Lobb
+The posted job was $400 to help with email list building. On the first call Lobb upsold a B2B health and wellness company to a $2,000 monthly retainer. He also collected $1,000 from an ongoing Upwork job and put September revenue, self-reported, at $12,500, with what he called more than $100,000 still sitting in pipeline.
+He quoted $2,000 against a $1,000 budget on a GoHighLevel migration he did not want, and said plainly he is not a copy-paste VA. The usable rule is not a better $400 bid. Treat cheap lead-gen postings as discovery for a monthly system. Quote above budget when the work is VA-shaped.
+Source: 
+skool.com/makerschool/road-to-50k-daily-post-032-2000-retainer-signed-today
+. Visible comments were congratulations only.
+Inside this edition
+View rate
+ – 9.2 percent opens vs a 21 percent rewrite
+The video, not the email
+ – one reply in 220 became a booked call
+The ticket ladder
+ – $15 to $6,900 in seven to nine months
+How to sell retainers
+ – three tiers, one request at a time
+Matt Cruz
+ – 200 apps, then $26,750, CV details still missing
+Looms and the green bubble
+Cold email copy
+ – 50 to 75 words, timed CTA
+City briefs
+The Record
+ – every source URL
+General Discussion
+Boosting Buys a Ribbon. The First Forty-Five Words Open It.
+10h  ·  Joe Johnson, with Jagi Singh and Tre Heart
+Johnson: 119 apps, 9.2 percent view rate, 11 views, 8 messages, 50 percent of conversations booked a call, 25 percent close, one win. He boosts twenty-plus connects above first place and still is not getting views. Call and close rates are already fine. The leak is the open.
+Verified thread.
+ Jagi Singh: skip “I’d crush optimizing” and open with “I built or mapped your solution.” His own last-week view rate after that change: 21 percent. Tre Heart: first name in the first line, first 45 words matter most, replace “Quick call to align?” with a job-specific P.S. question so they message you.
+Move:
+ rewrite the live template’s first 45 words. First name, one sentence that a mockup already exists, one specific question.
+skool.com/makerschool/upwork-retro-2-4
+Wins and Accountability
+They Said They Would Not Buy. The Custom Video Booked the Call.
+21h  ·  Anatoly Spektor
+One positive reply out of about 220 emails: “We probably won't buy it but send as a video.” He built an n8n quote-with-logo workflow and they booked. Same day: a $600 feature upsell already delivered, and an hourly ERP manufacturer moved 10 hours a week to 25, about $1,400 to $3,500 a month, after he over-delivered on speed.
+He is replacing Apollo with Claude-found public-site leads, claiming 12,000 found and about 5,000 validated. The booked-call thread was praise only.
+Move:
+ for every positive-but-uncommitted reply, send a two-to-three minute artifact of their workflow before asking for a call.
+got-my-first-cold-email-call-booked
+day-39-1860-first-cold-email-call-98-of-sep-target
+General Discussion
+Big Tickets Climbed a Ladder. They Did Not Arrive as First Closes.
+20h  ·  Stuart Fong asked. Nicholas Rougeau answered.
+Stuart asked which niche lands a $10,000-a-month first deal. Rougeau’s remembered sequence: $15, $10, $25, $400, $1,400, then $4,500, $2,750, $5,850, $3,850, $5,250, $6,900 over seven to nine months. Biggest Upwork client: $2,200. Biggest overall: networked enterprise after four to five meetings.
+Verified, See-more expanded.
+ Free-value pack: Claude HTML demo, Loom walkthrough, six-agent research dossier, and a roadmap titled “if we worked together, here’s what I’d do.” Larger jobs: tree company plus a $1,000 upsell, electrician, insurance, engineering. One collapsed reply still unopened.
+Move:
+ attach that one-page roadmap to the next two discovery calls. Keep the $400 to $2,000 lead-gen jobs.
+how-do-you-land-your-first-big-ticket-client
+Offer design
+Three Ways to Price the Month: They Fix It, You Fix It, or You Keep Building
+18h  ·  Nicholas Ambrose asked. Tre Heart answered.
+Self-guided: Loom handoff, they fix it. Pitch it as fine if they have a technical person. Most owners do not. Maintenance: fix plus small tweaks to what already exists. Retainer: fix, improve, and new builds. Scope: one request at a time. Anything big gets its own quote, written in the agreement. Match compensation to how they earn. A recruiter paid per placement may prefer a cut per hire. If starting hourly, still send a monthly list of what you are building.
+Move:
+ put those three options, plus “one active request, new builds quoted separately,” on the next proposal.
+how-do-you-structure-and-sell-retainers
+Wins  ·  Treat as unverified
+Two Hundred Apps With No Close, Then Twenty-Six Thousand. The Cover Letter Changes Were Never Posted.
+23h  ·  Matt Cruz
+Self-reported: $26,750 closed, $12,200 collected in month two. Under $3,000 a month before Maker School. Two hundred Upwork apps with no close, then cover-letter adjustments and “market lag.” One large client needed four proposal versions over three weeks. Thread: 35 comments, 34 visible. Several people asked what changed in the CV. Cruz did not answer in the inspected thread.
+Move:
+ for any proposal out more than three days, send a rewritten version with a new artifact. Do not copy the $26,750 as a forecast.
+3-week-sprint-day-21-cant-believe-this
+Roast Requests and Accountability
+Never Call a Short Loom Five Minutes. Put the Mockup in the First Fifteen Seconds.
+Conor Mac Aogain, Diego Zudaire, Josh White
+Nacho: the cover letter said “5min video” but the Loom was much shorter. Overstated length causes skips. Tre Heart: get into the mockup in the first 15 to 20 seconds, two or three tabs only, first name in the cover letter. Profile roast, verified full text: green bubble on, max skills, more certs, case studies above the fold as “I helped X achieve $Y,” not a wall of bio. Jagi Singh: a spare phone keeps the green bubble on 24 hours. He thinks that, plus CV and Loom changes, lifted view and reply last week. Josh asked whether to apply early or wait so as not to be outbid. Cj Liopyros and Abhi Gawade: boost enough to hold the top ribbon if budget allows.
+roast-my-loom-upwork-application-2
+roast-my-upwork-profile-2d4a7bd3
+accountability-day-289365-2
+Cold email
+Three Hundred Sends Still Fail If the Prospect Cannot Name What You Sell
+Jose Burgos, Slade Strydom, Hannes Meyer
+Tre Heart, verified: Jose’s five emails are too similar to learn anything. “Easier” and “time back” are not outcomes. He opens on his own story, not their problem. Keep 50 to 75 words. Replace “is this a priority?” with a specific time and timezone. Slade: 300 sends in two days, one positive, and the prospect still did not know what he sells. Tre to Hannes: personalized founder mail and bulk both work once the offer is good. Mix Upwork, community, and email. Germany’s UWG is stricter than most B2B regimes.
+Move:
+ ship two unlike first lines this week. CTA names two times. The offer sentence names the deliverable in one line.
+cold-email-roast-request-48dffc4d
+my-first-cold-email-win-small-but-its-a-start
+which-way-for-cold-emails
+City brief
+Odd Numbers on a Referral Close
+Drew Knowles closed $6,084 from a referral and an in-person meeting. He adds $32 or $65 to even estimates so the quote looks computed, not rounded.
+6084-deal-closed
+City brief
+One Hundred Ninety-Nine Apps, Twelve Closes
+Brandon Kim: 199 apps, 60 views, 27 replies, 12 closed, $11,500 against an $8,000 goal. Verbal yes on about $3,000 outbound, unsigned. Asks how to productize list-building and inbox management.
+day-7273
+City brief
+Twelve Apps, Four Views, Four Replies
+Cedric Lauster. Kickoff questionnaire after signing. Old retainer moving to an in-person next-project talk. Email: 3,726 sent, 10 positive, 3 meetings, 0 closed.
+road-to-20k-1730-04089e73
+City brief
+Demo Built Live on the Dental Call
+Nicola C. generated a personalized dental demo during the call. A $3,000 voice agent plus $400 a month is pending a decision call.
+accountability-update-day-269
+City brief
+Custom Demo to Pin Next Week
+Anwar Bouilouta built a custom demo to lock a next-week call and is questioning spray-and-pray because he has not looked at the data yet.
+day-203334-accountability
+City brief
+One Hundred Dollars as a Foot in the Door
+Jagi Singh closed a new Upwork client at $100 across two Zap-fix milestones, with a stated path to project-by-project work. Foot in the door, not a model.
+accountability-day-390-3
+Advertising, not Upwork
+How Finn Writes Meta Concepts
+Avatars from real clients, mine call transcripts for language, twenty scripts per concept. Useful if Actual Leverage runs ads. Not an Upwork tactic.
+how-i-create-meta-ad-concepts-for-our-38k-per-month-ai-agency-showing-everything-works-for-any-business-running-ads
+Hourly expansion
+Ten Hours Became Twenty-Five
+Anatoly Spektor on the ERP job. Nick Saraev, verified: set timers and sprint. Speed, not a better pitch, got the hours raised.
+just-got-initial-10hw-engagement-extended-to-25hw-1260
+The Count
+Captured 15:29 PKT from the dedicated Maker School Chrome profile. Window: September 17, 15:29 to September 18, 15:29 PKT. Chronological feed 
+?s=newest
+. Six pages, 180 observed, 94 in-window, 94 after dedupe, zero duplicates. Boundary evidenced on pages 5 and 6. Categories: 45 Daily Accountability, 28 General Discussion, 7 Introductions, 6 Roast Requests, 5 Wins, 2 Projects, 1 QA.
+Living corpus: seed 14,430. Today 94 added, 0 overlap. Working file 15,517 rows, 15,517 unique URLs.
+Comments: 18 threads opened, 16 comments selected from 12 threads. Forty-one other in-window posts with comments were not inspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: $400 to $2,000 retainer
+Justin Lobb
+Daily Accountability. First-call upsell on a list-building job. Lead-gen posts under-applied.
+https://www.skool.com/makerschool/road-to-50k-daily-post-032-2000-retainer-signed-today
+View rate 9.2 percent
+Joe Johnson
+General Discussion. 119 apps. Verified CV rewrite advice from Jagi Singh and Tre Heart.
+https://www.skool.com/makerschool/upwork-retro-2-4
+First cold-email call booked
+Anatoly Spektor
+Wins. One reply in ~220. Custom video demo booked the call.
+https://www.skool.com/makerschool/got-my-first-cold-email-call-booked
+Day 39: $1,860, 98 percent of target
+Anatoly Spektor
+Accountability. Upsell, 10h to 25h, Claude vs Apollo leads.
+https://www.skool.com/makerschool/day-39-1860-first-cold-email-call-98-of-sep-target
+10h to 25h engagement
+Anatoly Spektor
+Wins. ERP manufacturer. Nick Saraev on speed.
+https://www.skool.com/makerschool/just-got-initial-10hw-engagement-extended-to-25hw-1260
+First big-ticket client
+Stuart Fong / Nicholas Rougeau
+General Discussion. Job ladder and free-value artifacts, verified after See more.
+https://www.skool.com/makerschool/how-do-you-land-your-first-big-ticket-client
+How to structure retainers
+Nicholas Ambrose / Tre Heart
+General Discussion. Self-guided, maintenance, retainer. Scope rules.
+https://www.skool.com/makerschool/how-do-you-structure-and-sell-retainers
+3-week sprint, $26,750
+Matt Cruz
+Wins. Self-reported. CV change details not in the thread.
+https://www.skool.com/makerschool/3-week-sprint-day-21-cant-believe-this
+Roast my Loom
+Conor Mac Aogain
+Roast. Do not overstate video length. Mockup in first 15 seconds.
+https://www.skool.com/makerschool/roast-my-loom-upwork-application-2
+Roast my Upwork profile
+Diego Zudaire
+Roast. Green bubble, case studies above the fold, spare-phone 24/7.
+https://www.skool.com/makerschool/roast-my-upwork-profile-2d4a7bd3
+Accountability Day 289
+Josh White
+Accountability. Early apply vs hold the top ribbon.
+https://www.skool.com/makerschool/accountability-day-289365-2
+Cold email roast
+Jose Burgos
+Roast. Variants, outcome, their problem first, 50–75 words, timed CTA.
+https://www.skool.com/makerschool/cold-email-roast-request-48dffc4d
+First cold email win
+Slade Strydom
+Wins. 300 sends, 1 positive, offer still unclear to the prospect.
+https://www.skool.com/makerschool/my-first-cold-email-win-small-but-its-a-start
+Which way for cold emails
+Hannes Meyer
+General Discussion. Personalized vs bulk. Germany UWG.
+https://www.skool.com/makerschool/which-way-for-cold-emails
+$6,084 deal closed
+Drew Knowles
+Wins. Referral plus in-person. Odd pricing.
+https://www.skool.com/makerschool/6084-deal-closed
+Day 72/73
+Brandon Kim
+Accountability. 12 closes, $11.5k. Asks how to productize cold email.
+https://www.skool.com/makerschool/day-7273
+Road to 20k, 17/30
+Cedric Lauster
+Accountability. High reply given views. Email still 0 closed.
+https://www.skool.com/makerschool/road-to-20k-1730-04089e73
+Accountability Day 269
+Nicola C.
+Accountability. Live dental demo. $3k plus $400/mo pending.
+https://www.skool.com/makerschool/accountability-update-day-269
+Day 203/334
+Anwar Bouilouta
+Accountability. Custom demo. Questions spray-and-pray without data.
+https://www.skool.com/makerschool/day-203334-accountability
+Accountability Day 3/90
+Jagi Singh
+Accountability. $100 Zap-fix engagement as foot in the door.
+https://www.skool.com/makerschool/accountability-day-390-3
+Meta ad concepts
+Finn Harris
+General Discussion. Ad process from real-client language. Not Upwork.
+https://www.skool.com/makerschool/how-i-create-meta-ad-concepts-for-our-38k-per-month-ai-agency-showing-everything-works-for-any-business-running-ads
+Discovery call with an M&A lawyer
+Nick Roland / Tre Heart
+Bring a working artifact. Walk the last deal’s painful step.
+https://www.skool.com/makerschool/would-you-approach-this-any-different-than-a-standard-discovery-call
+Script for booking a call by email
+Meeta Dani / Tre Heart
+One pain per email. Welcome sequences and offer launches.
+https://www.skool.com/makerschool/what-is-a-good-script-for-booking-a-call-with-an-email
+      The Leverage, Friday, September 18, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

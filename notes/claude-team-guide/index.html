@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Claude Code team setup</title>
+  <meta name="description" content="A checked-off walkthrough for running Fable, Opus, Sonnet, and Haiku as a team in Claude Code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Source+Sans+3:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='%23F6F1E8' stroke='%23171410' stroke-width='2'/%3E%3Cpath d='M9 16.5l5 5 10-11' fill='none' stroke='%23215640' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --paper: #efe8dc;
+      --paper-deep: #e4dccf;
+      --sheet: #f7f3eb;
+      --ink: #171410;
+      --ink-soft: #332e28;
+      --ink-faint: #5a534a;
+      --rule: #c9bfb0;
+      --rule-strong: #9e9384;
+      --accent: #9b3d22;
+      --accent-soft: #f0ddd3;
+      --ok: #215640;
+      --ok-fill: #215640;
+      --tick: #f7f3eb;
+      --focus: #9b3d22;
+      --code: #1a1612;
+      --code-ink: #f3ece1;
+      --night: #1a1612;
+      --night-sheet: #241f1a;
+      --night-ink: #f3ece1;
+      --night-soft: #d8ccbb;
+      --night-faint: #b7aa99;
+      --copper: #e08b55;
+      --shadow: 0 1px 0 rgba(23, 20, 16, 0.06);
+      --sidebar: 17.5rem;
+      --prose: 39rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 1.5rem;
+      color-scheme: light;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Source Sans 3", "Source Sans Pro", "Segoe UI", sans-serif;
+      font-size: 1.125rem;
+      font-weight: 400;
+      line-height: 1.65;
+      font-feature-settings: "kern" 1, "liga" 1;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    strong, b { font-weight: 650; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover { color: var(--ink); }
+
+    .wrap {
+      display: grid;
+      grid-template-columns: var(--sidebar) minmax(0, 1fr);
+      gap: 0;
+      max-width: 76rem;
+      margin: 0 auto;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .rail {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      padding: 2.25rem 1.5rem 1.75rem 2rem;
+      border-right: 1px solid #2e2923;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+      overflow: auto;
+      background: var(--night);
+      color: var(--night-ink);
+      color-scheme: dark;
+      box-shadow: -100vw 0 0 0 var(--night);
+      --paper: var(--night);
+      --paper-deep: #252017;
+      --sheet: var(--night-sheet);
+      --ink: var(--night-ink);
+      --ink-soft: var(--night-soft);
+      --ink-faint: var(--night-faint);
+      --rule: #3d362e;
+      --rule-strong: #5a5146;
+      --accent: var(--copper);
+      --accent-soft: #2e2218;
+      --ok: #8fbf9e;
+      --focus: var(--copper);
+    }
+
+    .rail-kicker {
+      font-size: 0.6875rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 600;
+    }
+
+    .rail-title {
+      font-family: "Newsreader", "Georgia", serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin: 0.35rem 0 0;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.8125rem;
+      color: var(--ink-soft);
+      margin-bottom: 0.45rem;
+    }
+
+    .progress-meta strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .bar {
+      height: 2px;
+      background: var(--paper-deep);
+      position: relative;
+    }
+
+    .bar > span {
+      display: block;
+      height: 100%;
+      background: var(--ok);
+      width: 0%;
+      transition: width 0.28s ease;
+    }
+
+    .nav {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .nav a {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--ink-soft);
+      padding: 0.42rem 0.4rem 0.42rem 0.15rem;
+      border-radius: 3px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .nav a:hover {
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .nav a.is-done { color: var(--ink-faint); }
+    .nav a.is-done .nav-label { text-decoration: line-through; text-decoration-color: var(--rule-strong); }
+    .nav a.is-next {
+      color: var(--ink);
+      background: var(--accent-soft);
+      font-weight: 650;
+    }
+
+    .nav-num {
+      font-family: "Source Sans 3", sans-serif;
+      font-variant-numeric: tabular-nums;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      width: 1.15rem;
+      flex: none;
+      color: inherit;
+      opacity: 0.85;
+    }
+
+    .notes-label {
+      font-size: 0.6875rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .notes {
+      width: 100%;
+      resize: vertical;
+      min-height: 5.5rem;
+      max-height: 12rem;
+      border: 1px solid var(--rule);
+      background: var(--sheet);
+      color: var(--ink);
+      font: inherit;
+      font-size: 0.875rem;
+      line-height: 1.45;
+      padding: 0.6rem 0.7rem;
+      border-radius: 2px;
+    }
+
+    .notes:focus {
+      outline: 1px solid var(--accent);
+      outline-offset: 1px;
+      border-color: var(--accent);
+    }
+
+    .notes::placeholder { color: var(--ink-faint); }
+
+    .rail-foot {
+      margin-top: auto;
+      padding-top: 0.5rem;
+    }
+
+    .reset {
+      appearance: none;
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      font-size: 0.8125rem;
+      color: var(--ink-faint);
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 0.16em;
+    }
+
+    .reset:hover { color: var(--accent); }
+
+    /* Main */
+    main {
+      padding: 3.25rem 3.5rem 6rem 3.75rem;
+      max-width: calc(var(--prose) + 7.5rem);
+    }
+
+    .masthead {
+      margin-bottom: 3rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .kicker {
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 650;
+      margin: 0 0 0.85rem;
+    }
+
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2.55rem, 5.2vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 0 0 1.15rem;
+      font-optical-sizing: auto;
+      color: var(--ink);
+    }
+
+    .lede {
+      margin: 0;
+      max-width: 37rem;
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    .callout {
+      margin: 0 0 3rem;
+      padding: 1.15rem 1.25rem 1.15rem 1.2rem;
+      border-left: 2px solid var(--accent);
+      background: var(--sheet);
+    }
+
+    .callout strong {
+      font-weight: 600;
+      color: var(--ink);
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 0.9375rem;
+    }
+
+    .callout p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.025rem;
+      line-height: 1.6;
+    }
+
+    .callout code {
+      font-size: 0.84em;
+    }
+
+    .step {
+      margin: 0 0 3.15rem;
+      padding-top: 0.4rem;
+    }
+
+    .step-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .step h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.85rem;
+      letter-spacing: -0.025em;
+      line-height: 1.22;
+      margin: 0.15rem 0 0;
+      flex: 1;
+      color: var(--ink);
+    }
+
+    .step-index {
+      font-family: "Newsreader", Georgia, serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 1.85rem;
+      color: var(--accent);
+      line-height: 1.22;
+      margin-top: 0.15rem;
+      width: 1.6rem;
+      flex: none;
+    }
+
+    .step p { margin: 0 0 0.95rem; }
+    .step p:last-child { margin-bottom: 0; }
+
+    .step ul, .step ol {
+      margin: 0 0 1rem;
+      padding-left: 1.2rem;
+    }
+
+    .step li { margin: 0 0 0.4rem; }
+    .step li:last-child { margin-bottom: 0; }
+
+    /* Checkboxes */
+    .chk {
+      position: relative;
+      flex: none;
+      width: 1.15rem;
+      height: 1.15rem;
+      margin: 0.35rem 0 0;
+    }
+
+    .chk input {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .chk i {
+      display: block;
+      width: 1.15rem;
+      height: 1.15rem;
+      border: 1px solid var(--rule-strong);
+      background: var(--sheet);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .chk input:focus-visible + i {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .chk input:checked + i {
+      background: var(--ok-fill);
+      border-color: var(--ok-fill);
+    }
+
+    .chk input:checked + i::after {
+      content: "";
+      position: absolute;
+      left: 0.32rem;
+      top: 0.12rem;
+      width: 0.32rem;
+      height: 0.62rem;
+      border: solid var(--tick);
+      border-width: 0 1.5px 1.5px 0;
+      transform: rotate(42deg);
+    }
+
+    .chk.sm {
+      width: 1rem;
+      height: 1rem;
+      margin: 0.15rem 0 0;
+    }
+
+    .chk.sm i {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    .chk.sm input:checked + i::after {
+      left: 0.28rem;
+      top: 0.08rem;
+      width: 0.26rem;
+      height: 0.52rem;
+    }
+
+    .subtasks {
+      list-style: none;
+      margin: 1.1rem 0 1.25rem;
+      padding: 0.85rem 1rem 0.75rem;
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+    }
+
+    .subtasks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      margin: 0 0 0.55rem;
+      font-size: 1.0625rem;
+      color: var(--ink);
+    }
+
+    .subtasks li:last-child { margin-bottom: 0; }
+
+    .subtasks .chk {
+      flex: none;
+    }
+
+    .subtasks label:not(.chk) {
+      cursor: pointer;
+      flex: 1;
+    }
+
+    .subtasks .is-checked {
+      color: var(--ink-soft);
+    }
+
+    .subtasks .is-checked label {
+      text-decoration: line-through;
+      text-decoration-color: var(--rule-strong);
+    }
+
+    /* Code */
+    code, kbd {
+      font-family: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--paper-deep);
+      padding: 0.08em 0.32em;
+      border-radius: 2px;
+    }
+
+    kbd {
+      border: 1px solid var(--rule);
+      background: var(--sheet);
+      font-size: 0.8em;
+      padding: 0.02em 0.28em;
+      white-space: nowrap;
+    }
+
+    .block pre {
+      white-space: pre-wrap;
+    }
+
+    .block {
+      position: relative;
+      margin: 0.9rem 0 1.25rem;
+      background: var(--code);
+      border: 1px solid #2a241e;
+      color: var(--code-ink);
+      color-scheme: dark;
+      --ink: var(--code-ink);
+      --ink-soft: #d8ccbb;
+      --ink-faint: #b7aa99;
+      --rule: #3d362e;
+      --ok: #8fbf9e;
+    }
+
+    .block pre {
+      margin: 0;
+      padding: 1.05rem 1.15rem 1.15rem;
+      overflow: auto;
+      font-family: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 1.62;
+      color: var(--code-ink);
+      tab-size: 2;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .block-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0.7rem 0.4rem 1.15rem;
+      border-bottom: 1px solid #3d362e;
+      color: #b7aa99;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .copy {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      font: inherit;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #d8ccbb;
+      cursor: pointer;
+      padding: 0.2rem 0.4rem;
+    }
+
+    .copy:hover, .copy.is-copied { color: var(--ok); }
+
+    .file-name {
+      font-family: "Source Code Pro", ui-monospace, monospace;
+      letter-spacing: 0;
+      text-transform: none;
+      font-size: 0.75rem;
+      color: var(--ink-soft);
+    }
+
+    .hint {
+      font-size: 0.9375rem;
+      color: var(--ink-soft);
+    }
+
+    .docs {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      color: var(--ink-soft);
+      font-size: 0.975rem;
+    }
+
+    .docs h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      margin: 0 0 0.6rem;
+      color: var(--ink);
+    }
+
+    .docs p { margin: 0; }
+
+    .step.is-complete h2 {
+      color: var(--ink);
+    }
+
+
+    .compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+      margin: 1.2rem 0 1.55rem;
+    }
+
+    .compare article {
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      padding: 1.05rem 1.15rem 1.1rem;
+      border-radius: 2px;
+    }
+
+    .compare .eyebrow {
+      font-size: 0.6875rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 600;
+      margin: 0 0 0.3rem;
+    }
+
+    .compare h3 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.45rem;
+      color: var(--ink);
+    }
+
+    .compare p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.025rem;
+      line-height: 1.6;
+    }
+
+    .step .actions {
+      list-style: none;
+      margin: 0.9rem 0 1.4rem;
+      padding: 0;
+    }
+
+    .step .actions li {
+      margin: 0 0 0.75rem;
+      padding: 0 0 0.75rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .step .actions li:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .step .actions strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+
+    ::selection {
+      background: #e8c4a8;
+      color: var(--ink);
+    }
+
+    .paths {
+      margin: 0 0 3rem;
+      padding-bottom: 2.4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .paths h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.85rem;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin: 0 0 0.75rem;
+      color: var(--ink);
+    }
+
+    .paths .lead {
+      margin: 0 0 1.35rem;
+      color: var(--ink);
+      font-size: 1.125rem;
+      max-width: 38rem;
+    }
+
+    .path-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin: 0 0 1.25rem;
+    }
+
+    .path-card {
+      appearance: none;
+      -webkit-appearance: none;
+      display: block;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      padding: 1.15rem 1.2rem 1.2rem;
+    }
+
+    .path-card:hover { border-color: var(--rule-strong); }
+
+    .path-card:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .path-card.is-on {
+      border-color: var(--night);
+      background: var(--night);
+      color: var(--night-ink);
+      box-shadow: inset 3px 0 0 var(--copper);
+      --ink: var(--night-ink);
+      --ink-soft: var(--night-soft);
+      --ink-faint: var(--night-faint);
+      --rule: #3d362e;
+      --accent: var(--copper);
+      --paper-deep: #252017;
+    }
+
+    .path-card.is-on code,
+    .path-card.is-on kbd {
+      background: #2a241e;
+      color: var(--night-ink);
+      border-color: #3d362e;
+    }
+
+    .path-card .eyebrow {
+      font-size: 0.6875rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 650;
+      margin: 0 0 0.3rem;
+    }
+
+    .path-card.is-on .eyebrow { color: var(--accent); }
+
+    .path-card h3 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.55rem;
+    }
+
+    .path-card ul {
+      margin: 0.15rem 0 0.9rem;
+      padding-left: 1.15rem;
+      color: var(--ink);
+      font-size: 1.025rem;
+      line-height: 1.55;
+    }
+
+    .path-card li { margin: 0 0 0.4rem; }
+    .path-card li:last-child { margin-bottom: 0; }
+
+    .path-do {
+      margin: 0;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--rule);
+      color: var(--ink);
+      font-size: 1.025rem;
+      line-height: 1.55;
+    }
+
+    .path-do strong { color: var(--ink); font-weight: 600; }
+
+    .path-ex {
+      margin: 0.95rem 0 0;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--rule);
+      text-align: left;
+    }
+
+    .path-ex-label {
+      font-size: 0.6875rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 650;
+      margin: 0 0 0.45rem;
+    }
+
+    .path-ex ul {
+      margin: 0;
+      padding-left: 1.15rem;
+      color: var(--ink);
+      font-size: 1.025rem;
+      line-height: 1.55;
+    }
+
+    .path-ex li { margin: 0 0 0.45rem; }
+    .path-ex li:last-child { margin-bottom: 0; }
+
+
+    .switch-note {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.0625rem;
+    }
+
+    .weight {
+      display: inline-block;
+      margin-left: 0.55rem;
+      font-family: "Source Sans 3", sans-serif;
+      font-size: 0.6875rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      vertical-align: 0.15em;
+    }
+
+    body.is-light .step[data-weight="full"] { display: none; }
+
+    [data-for="light"] { display: none; }
+    body.is-light [data-for="light"] { display: block; }
+    body.is-light [data-for="full"] { display: none; }
+    body.is-light span[data-for="light"],
+    body.is-light label[data-for="light"] { display: inline; }
+
+    .nav a.is-skip {
+      opacity: 0.42;
+    }
+
+    .nav a.is-skip .nav-label::after {
+      content: " skip";
+      font-family: "Source Sans 3", sans-serif;
+      font-style: normal;
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+
+    .nav a.is-skip.is-next { opacity: 1; }
+
+    @media (max-width: 700px) {
+      .compare, .path-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 860px) {
+      .wrap { display: block; }
+      .rail {
+        position: sticky;
+        top: 0;
+        height: auto;
+        max-height: none;
+        z-index: 8;
+        background: rgba(18, 16, 14, 0.94);
+        backdrop-filter: blur(8px);
+        border-right: 0;
+        border-bottom: 1px solid var(--rule);
+        padding: 0.9rem 1.15rem 0.95rem;
+        gap: 0.7rem;
+      }
+      .rail-title { font-size: 1.15rem; margin-top: 0.15rem; }
+      .notes-wrap, .rail-foot, .nav { display: none; }
+      .rail.is-open .nav { display: flex; margin-top: 0.4rem; }
+      .rail.is-open .notes-wrap, .rail.is-open .rail-foot { display: block; }
+      .toggle {
+        display: inline-block;
+        font-size: 0.8125rem;
+        color: var(--accent);
+        background: none;
+        border: 0;
+        font: inherit;
+        padding: 0;
+        cursor: pointer;
+        text-decoration: underline;
+        text-underline-offset: 0.16em;
+      }
+      main { padding: 2rem 1.25rem 4.5rem; }
+    }
+
+    @media (min-width: 861px) {
+      .toggle { display: none; }
+    }
+
+    @media print {
+      :root {
+        --paper: #fff;
+        --paper-deep: #f0ebe3;
+        --sheet: #fff;
+        --ink: #1a1612;
+        --ink-soft: #3f3a34;
+        --ink-faint: #5e574d;
+        --rule: #cfc6b8;
+        --accent: #8a4a2c;
+        --accent-soft: #f3e6dc;
+        --ok: #2d4a3c;
+        --ok-fill: #2d4a3c;
+        --tick: #fff;
+        --code: #f4efe6;
+      }
+      html { color-scheme: light; }
+      body { background: white; color: #1a1612; overflow: visible; }
+      .rail, .copy, .toggle, .path-card { display: none !important; }
+      .wrap { display: block; }
+      main { padding: 0; max-width: none; }
+      .block {
+        break-inside: avoid;
+        background: #f4efe6;
+        border-color: #cfc6b8;
+        color: #1a1612;
+        color-scheme: light;
+        --ink: #1a1612;
+        --ink-soft: #3f3a34;
+        --ink-faint: #5e574d;
+        --rule: #cfc6b8;
+        --ok: #2d4a3c;
+      }
+      .block pre { color: #1a1612; }
+      .block-top { color: #5e574d; border-bottom-color: #cfc6b8; }
+      a { color: inherit; }
+      body.is-light .step[data-weight="full"] { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <aside class="rail" id="rail">
+      <div>
+        <div class="rail-kicker">A working guide</div>
+        <h1 class="rail-title">Team setup</h1>
+      </div>
+
+      <div>
+        <div class="progress-meta">
+          <span><strong id="done-count">0</strong> of <strong id="done-total">8</strong> steps</span>
+          <span id="done-pct">0%</span>
+        </div>
+        <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
+        <button class="toggle" type="button" id="toggle-nav" aria-expanded="false">Show steps</button>
+      </div>
+
+      <ol class="nav" id="nav">
+        <li><a href="#step-1" data-step="1"><span class="nav-num">1</span><span class="nav-label">Open the folder</span></a></li>
+        <li><a href="#step-2" data-step="2"><span class="nav-num">2</span><span class="nav-label">Stop Fable copying</span></a></li>
+        <li><a href="#step-3" data-step="3"><span class="nav-num">3</span><span class="nav-label">Model and effort</span></a></li>
+        <li><a href="#step-4" data-step="4"><span class="nav-num">4</span><span class="nav-label">Plan mode</span></a></li>
+        <li><a href="#step-5" data-step="5"><span class="nav-num">5</span><span class="nav-label">Run /init</span></a></li>
+        <li><a href="#step-6" data-step="6"><span class="nav-num">6</span><span class="nav-label">Save the three agents</span></a></li>
+        <li><a href="#step-7" data-step="7"><span class="nav-num">7</span><span class="nav-label">Give it the job</span></a></li>
+        <li><a href="#step-8" data-step="8"><span class="nav-num">8</span><span class="nav-label">Nested sessions</span></a></li>
+      </ol>
+
+      <div class="notes-wrap">
+        <label class="notes-label" for="notes">Where I left off</label>
+        <textarea class="notes" id="notes" placeholder="A short note for the next time you sit down."></textarea>
+      </div>
+
+      <div class="rail-foot">
+        <button class="reset" type="button" id="reset">Clear all checks</button>
+      </div>
+    </aside>
+
+    <main>
+      <header class="masthead">
+        <p class="kicker">Claude Code</p>
+        <h1>The team setup</h1>
+        <p class="lede">Fable plans, Opus builds, Sonnet handles small fixes and tests, and Haiku searches. That full team is not for every job. Pick a path first, then check off the steps that belong to it. Your choice, progress, and notes stay in this browser.</p>
+      </header>
+
+      <section class="paths" id="paths" aria-label="Choose a path">
+        <p class="kicker">Before you start</p>
+        <h2>Pick the weight that fits the job</h2>
+        <p class="lead">The eight-step team is for a large job. A small, clear change should stay on one model in one session. Pick a card to set your checklist. You can switch later if the work grows.</p>
+        <div class="path-grid">
+          <button class="path-card" type="button" data-path="light" aria-pressed="false">
+            <p class="eyebrow">Most everyday work</p>
+            <h3>Go light</h3>
+            <ul>
+              <li>A bug or change you can describe in a few sentences, in a part of the code you already know</li>
+              <li>One feature against a clear spec, touching a handful of files</li>
+              <li>You don’t need parallel work, or a reusable agent team</li>
+            </ul>
+            <p class="path-do"><strong>What you do.</strong> Open the folder. Put the session on Opus 5.5 at medium effort, or on Sonnet 5.5 if it’s a well-scoped everyday fix. You don’t need Fable here. Turn on Plan mode only if the approach isn’t obvious. Run <code>/init</code> if the folder is new. Skip the environment variable, the three agent files, and nested sessions. Just give it the job.</p>
+            <div class="path-ex">
+              <p class="path-ex-label">For example</p>
+              <ul>
+                <li>The movie watchlist already works, and you want a filter for unwatched films, in files you already know.</li>
+                <li>Body text on a page is hard to read, so you restyle the colors and type in the CSS.</li>
+                <li>A form submits twice. You find the double event listener and remove it.</li>
+                <li>A test fails after a one-line API change, and you update the assertion.</li>
+              </ul>
+            </div>
+          </button>
+          <button class="path-card" type="button" data-path="full" aria-pressed="false">
+            <p class="eyebrow">Large or many-sided work</p>
+            <h3>Use the full team</h3>
+            <ul>
+              <li>A new project, or a large job with several moving parts</li>
+              <li>Work that would flood the main chat with searches, logs, or test output</li>
+              <li>You want cheaper models for fetching, a stronger model for the build, and maybe a parallel piece you can open and steer yourself</li>
+            </ul>
+            <p class="path-do"><strong>What you do.</strong> Follow all eight steps. Fable stays on the main session and does the planning. New agents default to Opus. Haiku searches, Sonnet handles scoped fixes and tests, and nested sessions take any piece you want to sit with.</p>
+            <div class="path-ex">
+              <p class="path-ex-label">For example</p>
+              <ul>
+                <li>You are starting the watchlist from an empty folder: add a film, mark it watched, leave a note, and cover it with tests.</li>
+                <li>A refactor that touches many files, with a lot of searching, and maybe a parallel piece you want to open and steer yourself.</li>
+                <li>A new automation with several moving parts (research, the build, and tests), which would flood one chat if you did it all in the main session.</li>
+                <li>You will keep coming back to this repo, so you want the searcher, fixer, and builder ready for the next job.</li>
+              </ul>
+            </div>
+          </button>
+        </div>
+        <p class="switch-note">If a light job starts to sprawl (lots of searching, several moving parts, or work you want to run in parallel), switch to the full team. Don’t force the full setup onto a one-line fix.</p>
+      </section>
+
+      <aside class="callout">
+        <strong>One correction to the original post</strong>
+        <p>Do not set <code>CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1</code>. That would put every agent on Opus and overwrite the cheaper models on your Haiku and Sonnet agents. Set the default to Opus only, then pin each agent’s model in its own file. Also, Shift+Tab does not switch modes in the desktop app. Use the mode selector, type <code>/plan</code>, or press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (that’s <kbd>Ctrl</kbd> on Windows).</p>
+      </aside>
+
+      <!-- 1 -->
+      <section class="step" id="step-1">
+        <div class="step-head">
+          <span class="step-index">1</span>
+          <h2>Open a project folder</h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="1" aria-label="Mark step 1 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Create an empty folder on your computer, or pick an existing project. A fine example for a first run is a personal movie watchlist web app. Name the folder something like <code>watchlist</code>.</p>
+        <p>Start a new session and point it at that folder. If Fable 5.2 is missing from the model list, update the app first. Fable 5.2 needs Claude Code v2.1.321 or later.</p>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="1-a" id="sub-1-a"><i></i></label>
+            <label for="sub-1-a">Folder created or chosen</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="1-b" id="sub-1-b"><i></i></label>
+            <label for="sub-1-b">New session is pointed at that folder</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="1-c" id="sub-1-c"><i></i></label>
+            <label for="sub-1-c">Fable 5.2 is available in the model picker</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 2 -->
+      <section class="step" id="step-2" data-weight="full">
+        <div class="step-head">
+          <span class="step-index">2</span>
+          <h2>Stop subagents from copying Fable <span class="weight">Full team</span></h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="2" aria-label="Mark step 2 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Without this, every subagent inherits Fable, which is expensive and wasteful for search and small fixes. Open the environment selector under the prompt box, hover your computer under Local, and click the gear. Open <strong>Environment variables</strong>, add this line, and save:</p>
+        <div class="block">
+          <div class="block-top">
+            <span>Environment variable</span>
+            <button class="copy" type="button" data-copy="CLAUDE_CODE_SUBAGENT_MODEL=opus">Copy</button>
+          </div>
+          <pre>CLAUDE_CODE_SUBAGENT_MODEL=opus</pre>
+        </div>
+        <p>Do not add <code>CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1</code>. Start a new session after you save, so the variable is picked up. New agents with no <code>model</code> line will now default to Opus, not Fable. Agents that name a model in their file still keep that model.</p>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="2-a" id="sub-2-a"><i></i></label>
+            <label for="sub-2-a">Variable saved as <code>CLAUDE_CODE_SUBAGENT_MODEL=opus</code></label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="2-b" id="sub-2-b"><i></i></label>
+            <label for="sub-2-b">Confirmed FORCE is not set</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="2-c" id="sub-2-c"><i></i></label>
+            <label for="sub-2-c">New session started after saving</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 3 -->
+      <section class="step" id="step-3">
+        <div class="step-head">
+          <span class="step-index">3</span>
+          <h2><span data-for="full">Set Fable 5.2 and medium effort</span><span data-for="light">Set Opus or Sonnet, at medium effort</span></h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="3" aria-label="Mark step 3 done">
+            <i></i>
+          </label>
+        </div>
+        <p data-for="full">Open the model picker in the row under the prompt box, or type <code>/model</code>, or press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> on Windows). Choose <strong>Fable 5.2</strong>.</p>
+        <p data-for="full">On a normal Claude account, <code>/model fable</code> is the same thing. If your company routes Claude through a Claude apps gateway, pick <code>claude-fable-5-2</code> by its full name, because <code>fable</code> can still mean Fable 5 there.</p>
+        <p data-for="light">Open the model picker in the row under the prompt box, or type <code>/model</code>, or press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> on Windows). Choose <strong>Opus 5.5</strong>. That’s the right starting model for most coding work. If the change is a well-scoped everyday fix, <strong>Sonnet 5.5</strong> is enough. You don’t need Fable for this job.</p>
+        <p data-for="full">Then set effort to medium with <code>/effort medium</code>, or with <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> on Windows). Fable 5.2 already defaults to medium, so only go to high later if it’s struggling. Subagents inherit this session’s effort by default, so a jump to high applies to them too and the cost adds up quickly. Type <code>/usage</code> if you want to see where a session’s tokens went.</p>
+        <p data-for="light">Then set effort to medium with <code>/effort medium</code>, or with <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> on Windows). Only go to high later if it’s struggling. Type <code>/usage</code> if you want to see where a session’s tokens went.</p>
+        <div class="block" data-for="full">
+          <div class="block-top">
+            <span>Commands</span>
+            <button class="copy" type="button" data-copy="/model fable
+/effort medium">Copy</button>
+          </div>
+          <pre>/model fable
+/effort medium</pre>
+        </div>
+        <div class="block" data-for="light">
+          <div class="block-top">
+            <span>Commands</span>
+            <button class="copy" type="button" data-copy="/model opus
+/effort medium">Copy</button>
+          </div>
+          <pre>/model opus
+/effort medium</pre>
+        </div>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="3-a" id="sub-3-a"><i></i></label>
+            <label for="sub-3-a" data-for="full">Session is on Fable 5.2</label>
+            <label for="sub-3-a" data-for="light">Session is on Opus 5.5, or Sonnet 5.5</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="3-b" id="sub-3-b"><i></i></label>
+            <label for="sub-3-b">Effort is set to medium</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 4 -->
+      <section class="step" id="step-4">
+        <div class="step-head">
+          <span class="step-index">4</span>
+          <h2>Turn on Plan mode</h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="4" aria-label="Mark step 4 done">
+            <i></i>
+          </label>
+        </div>
+        <p data-for="full">Do this before a large job, and before Claude touches source files. In the desktop app, Shift+Tab does not cycle modes the way it does in the terminal. Use the mode selector under the prompt box, type <code>/plan</code>, or press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> on Windows), and choose <strong>Plan</strong>.</p>
+        <p data-for="light">Turn on Plan mode only if the approach isn’t obvious. Skip it for a tiny, obvious fix. In the desktop app, Shift+Tab does not cycle modes the way it does in the terminal. Use the mode selector under the prompt box, type <code>/plan</code>, or press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> on Windows), and choose <strong>Plan</strong>.</p>
+        <p data-for="full">Claude will explore and propose a plan. It will not edit your source files until you leave Plan mode. The built-in Plan subagent inherits Fable, which is what you want: Fable should do the planning.</p>
+        <p data-for="light">Claude will explore and propose a plan. It will not edit your source files until you leave Plan mode.</p>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="4-a" id="sub-4-a"><i></i></label>
+            <label for="sub-4-a">Mode selector is on Plan</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 5 -->
+      <section class="step" id="step-5">
+        <div class="step-head">
+          <span class="step-index">5</span>
+          <h2>Run /init, even on an empty folder</h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="5" aria-label="Mark step 5 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Type <code>/init</code> and, in the same message, tell it what the project is. The file will be thin on a brand new folder, which is fine. Run <code>/init</code> again, or use <code>/memory</code>, after some real code exists.</p>
+        <div class="block">
+          <div class="block-top">
+            <span>First message</span>
+            <button class="copy" type="button" data-copy="This is a new personal movie watchlist web app. I want to add films, mark them watched, and leave short notes. Write a CLAUDE.md for that, then stop.">Copy</button>
+          </div>
+          <pre>/init
+
+This is a new personal movie watchlist web app. I want to add films, mark them watched, and leave short notes. Write a CLAUDE.md for that, then stop.</pre>
+        </div>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="5-a" id="sub-5-a"><i></i></label>
+            <label for="sub-5-a"><code>CLAUDE.md</code> exists at the project root</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 6 -->
+      <section class="step" id="step-6" data-weight="full">
+        <div class="step-head">
+          <span class="step-index">6</span>
+          <h2>Save the three subagents <span class="weight">Full team</span></h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="6" aria-label="Mark step 6 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Ask Claude to create these files in <code>.claude/agents/</code>, or paste them yourself. The <code>model:</code> line in each file beats the default, so searcher stays on Haiku and fixer stays on Sonnet. After you create that folder for the first time, start a new session so Claude Code actually loads the agents.</p>
+
+        <div class="block">
+          <div class="block-top">
+            <span class="file-name">.claude/agents/searcher.md</span>
+            <button class="copy" type="button" data-copy="---
+name: searcher
+description: Use this agent to search the codebase, read logs, and find files. Fast read-only exploration. Do not use it to edit files or make design decisions.
+tools: Read, Glob, Grep
+model: haiku
+---
+
+You search and report. You do not edit files. Return exact file paths, line numbers, and relevant snippets.">Copy</button>
+          </div>
+          <pre>---
+name: searcher
+description: Use this agent to search the codebase, read logs, and find files. Fast read-only exploration. Do not use it to edit files or make design decisions.
+tools: Read, Glob, Grep
+model: haiku
+---
+
+You search and report. You do not edit files. Return exact file paths, line numbers, and relevant snippets.</pre>
+        </div>
+
+        <div class="block">
+          <div class="block-top">
+            <span class="file-name">.claude/agents/fixer.md</span>
+            <button class="copy" type="button" data-copy="---
+name: fixer
+description: Use this agent for small, scoped bug fixes in a specific file or function, and for writing or updating tests for that change.
+tools: Read, Edit, Write, Grep, Glob, Bash
+model: sonnet
+---
+
+You make the smallest correct fix and add or update tests for it. Do not refactor unrelated code. Do not make architecture decisions.">Copy</button>
+          </div>
+          <pre>---
+name: fixer
+description: Use this agent for small, scoped bug fixes in a specific file or function, and for writing or updating tests for that change.
+tools: Read, Edit, Write, Grep, Glob, Bash
+model: sonnet
+---
+
+You make the smallest correct fix and add or update tests for it. Do not refactor unrelated code. Do not make architecture decisions.</pre>
+        </div>
+
+        <div class="block">
+          <div class="block-top">
+            <span class="file-name">.claude/agents/builder.md</span>
+            <button class="copy" type="button" data-copy="---
+name: builder
+description: Use this agent to implement an already-approved plan. Write and edit application code to match the plan exactly. Do not change the plan or make product decisions.
+tools: Read, Edit, Write, Grep, Glob, Bash
+model: opus
+---
+
+You implement the approved plan as written. If something is ambiguous, stop and report it instead of inventing a new approach.">Copy</button>
+          </div>
+          <pre>---
+name: builder
+description: Use this agent to implement an already-approved plan. Write and edit application code to match the plan exactly. Do not change the plan or make product decisions.
+tools: Read, Edit, Write, Grep, Glob, Bash
+model: opus
+---
+
+You implement the approved plan as written. If something is ambiguous, stop and report it instead of inventing a new approach.</pre>
+        </div>
+
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="6-a" id="sub-6-a"><i></i></label>
+            <label for="sub-6-a"><code>searcher.md</code> saved, model is haiku</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="6-b" id="sub-6-b"><i></i></label>
+            <label for="sub-6-b"><code>fixer.md</code> saved, model is sonnet</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="6-c" id="sub-6-c"><i></i></label>
+            <label for="sub-6-c"><code>builder.md</code> saved, model is opus</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="6-d" id="sub-6-d"><i></i></label>
+            <label for="sub-6-d">New session started so the agents load</label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 7 -->
+      <section class="step" id="step-7">
+        <div class="step-head">
+          <span class="step-index">7</span>
+          <h2>Give it the job</h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="7" aria-label="Mark step 7 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Stay in Plan mode, if you turned it on, and send the brief. Adjust the example if you’re building something else.</p>
+        <div class="block" data-for="full">
+          <div class="block-top">
+            <span>Plan-mode prompt</span>
+            <button class="copy" type="button" data-copy="Build a simple personal movie watchlist I can run locally. I want to add a film, mark it watched, and leave a short note. Use the searcher to look around, keep planning and judgment on this session, and do not edit files until I approve the plan.">Copy</button>
+          </div>
+          <pre>Build a simple personal movie watchlist I can run locally. I want to add a film, mark it watched, and leave a short note. Use the searcher to look around, keep planning and judgment on this session, and do not edit files until I approve the plan.</pre>
+        </div>
+        <div class="block" data-for="light">
+          <div class="block-top">
+            <span>Plan-mode prompt</span>
+            <button class="copy" type="button" data-copy="Build a simple personal movie watchlist I can run locally. I want to add a film, mark it watched, and leave a short note. Do not edit files until I approve the plan.">Copy</button>
+          </div>
+          <pre>Build a simple personal movie watchlist I can run locally. I want to add a film, mark it watched, and leave a short note. Do not edit files until I approve the plan.</pre>
+        </div>
+        <p>Read the plan. If it’s right, switch the mode selector from Plan to <strong>Accept edits</strong> (or <strong>Manual</strong> if you want to approve each change), and send this:</p>
+        <div class="block" data-for="full">
+          <div class="block-top">
+            <span>Once you approve the plan</span>
+            <button class="copy" type="button" data-copy="Implement this plan. Hand the actual coding to the builder. Use the fixer for tests. Leave judgment calls to me on Fable.">Copy</button>
+          </div>
+          <pre>Implement this plan. Hand the actual coding to the builder. Use the fixer for tests. Leave judgment calls to me on Fable.</pre>
+        </div>
+        <div class="block" data-for="light">
+          <div class="block-top">
+            <span>Once you approve the plan</span>
+            <button class="copy" type="button" data-copy="Implement this plan. Leave judgment calls to me.">Copy</button>
+          </div>
+          <pre>Implement this plan. Leave judgment calls to me.</pre>
+        </div>
+        <p data-for="full">Type <code>/tasks</code> to confirm each subagent is on the right model, and do this before you launch parallel work. Use <code>/compact</code> when the conversation gets heavy, and <code>/clear</code> when you start a new job. Leave judgment calls on Fable. Don’t let the searcher or the fixer make design decisions. The builder implements the plan you already approved.</p>
+        <p data-for="light">Use <code>/compact</code> when the conversation gets heavy, and <code>/clear</code> when you start a new job. If the work starts to sprawl, switch this page to the full team and pick up from the steps you skipped.</p>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="7-a" id="sub-7-a"><i></i></label>
+            <label for="sub-7-a">Plan reviewed and approved</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="7-b" id="sub-7-b"><i></i></label>
+            <label for="sub-7-b">Mode switched off Plan, implementation started</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="7-c" id="sub-7-c"><i></i></label>
+            <label for="sub-7-c"><code>/tasks</code> shows the right model on each agent</label>
+          </li>
+        </ul>
+      </section>
+
+      <section class="step" id="step-8" data-weight="full">
+        <div class="step-head">
+          <span class="step-index">8</span>
+          <h2>Use nested sessions alongside the agents <span class="weight">Full team</span></h2>
+          <label class="chk" title="Mark this step done">
+            <input type="checkbox" data-step="8" aria-label="Mark step 8 done">
+            <i></i>
+          </label>
+        </div>
+        <p>Nested sessions do not replace your subagents. They give you another option, and both can run in the same project.</p>
+
+        <div class="compare">
+          <article>
+            <p class="eyebrow">Inside this session</p>
+            <h3>A subagent</h3>
+            <p>Stays inside this conversation, works in its own context, and comes back with a summary. You watch it in the background tasks pane. Use the searcher, fixer, and builder this way when you want the work done and a report, not another conversation to manage.</p>
+          </article>
+          <article>
+            <p class="eyebrow">A session of its own</p>
+            <h3>A nested session</h3>
+            <p>Claude starts the task in a separate session. It appears under this one in the sidebar and reports back when it finishes. You can open that child, talk to it, correct it, and send it back to work. This works in local and SSH sessions.</p>
+          </article>
+        </div>
+
+        <p>When you ask Claude to run tasks in parallel, it starts a nested session for each one. Each reports its result back into this session when it is done, so this thread stays readable.</p>
+        <p>Claude also suggests follow-up work as a card in the chat while it is working. You can start that as its own session with one click.</p>
+        <ul class="actions">
+          <li><strong>Start</strong> opens it as a nested session, in this session’s environment by default. The card then shows that session’s state.</li>
+          <li><strong>Options</strong> lets you change the environment, model, worktree, and permissions before you start. Turn worktree on if the child might edit the same files as another session.</li>
+          <li><strong>Start all</strong>, when the card lists several tasks, starts each one in its own session at the same time.</li>
+          <li><strong>Do it here</strong> keeps the work in this session instead.</li>
+        </ul>
+        <p>In Settings, under Claude Code, you can choose what happens when you ask for something unrelated to the current task.</p>
+        <p>To talk to a child, open it from the sidebar, or tell this session in plain language, for example “tell the list-page session the note field should be optional.” If the child is mid-task, the message waits until that work finishes. A message from one session cannot approve a permission prompt or change settings on the other. Each nested session sends its own requests, so several of them add up like several sessions.</p>
+        <p>A side chat is a different thing. Press <kbd>Cmd</kbd>+<kbd>;</kbd> (that’s <kbd>Ctrl</kbd>+<kbd>;</kbd> on Windows), or type <code>/btw</code>, for a question that uses this session’s context but does not add anything back to it.</p>
+
+        <div class="block">
+          <div class="block-top">
+            <span>Once the plan is approved</span>
+            <button class="copy" type="button" data-copy="Suggest nested sessions for any piece I might want to open and steer myself. Keep search, small fixes, and approved implementation on the searcher, fixer, and builder subagents.">Copy</button>
+          </div>
+          <pre>Suggest nested sessions for any piece I might want to open and steer myself. Keep search, small fixes, and approved implementation on the searcher, fixer, and builder subagents.</pre>
+        </div>
+        <p>If you’re building the watchlist, a nested session is a good home for a slice you want to sit with, such as the page layout, while the builder and fixer handle the rest as summaries.</p>
+        <ul class="subtasks">
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="8-a" id="sub-8-a"><i></i></label>
+            <label for="sub-8-a">I can tell a nested session from a subagent</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="8-b" id="sub-8-b"><i></i></label>
+            <label for="sub-8-b">Started a suggested task, or asked Claude to suggest one</label>
+          </li>
+          <li>
+            <label class="chk sm"><input type="checkbox" data-sub="8-c" id="sub-8-c"><i></i></label>
+            <label for="sub-8-c">Opened the child from the sidebar, or told the parent to message it</label>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="docs">
+        <h2>Official pages</h2>
+        <p>
+          <a href="https://code.claude.com/docs/en/desktop/">Desktop app</a>,
+          <a href="https://code.claude.com/docs/en/sub-agents">subagents</a>,
+          <a href="https://code.claude.com/docs/en/agents">running agents in parallel</a>, and
+          <a href="https://code.claude.com/docs/en/model-config">models</a>.
+          Checks and notes are stored only in this browser, on this device. They are not sent anywhere.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var KEY = "najee-claude-team-setup-v1";
+      var STEPS = 8;
+      var LIGHT_STEPS = [1, 3, 4, 5, 7];
+      var FULL_ONLY = { 2: true, 6: true, 8: true };
+      var SUBS = {
+        1: ["1-a", "1-b", "1-c"],
+        2: ["2-a", "2-b", "2-c"],
+        3: ["3-a", "3-b"],
+        4: ["4-a"],
+        5: ["5-a"],
+        6: ["6-a", "6-b", "6-c", "6-d"],
+        7: ["7-a", "7-b", "7-c"],
+        8: ["8-a", "8-b", "8-c"]
+      };
+
+      function load() {
+        try {
+          return JSON.parse(localStorage.getItem(KEY)) || { steps: {}, subs: {}, notes: "", path: "" };
+        } catch (e) {
+          return { steps: {}, subs: {}, notes: "", path: "" };
+        }
+      }
+
+      function save(state) {
+        localStorage.setItem(KEY, JSON.stringify(state));
+      }
+
+      var state = load();
+      var notes = document.getElementById("notes");
+      notes.value = state.notes || "";
+
+      function applyChecks() {
+        document.querySelectorAll("input[data-step]").forEach(function (el) {
+          el.checked = !!state.steps[el.getAttribute("data-step")];
+        });
+        document.querySelectorAll("input[data-sub]").forEach(function (el) {
+          var id = el.getAttribute("data-sub");
+          el.checked = !!state.subs[id];
+          var li = el.closest("li");
+          if (li) li.classList.toggle("is-checked", el.checked);
+        });
+        document.querySelectorAll(".step").forEach(function (sec) {
+          var n = sec.id.replace("step-", "");
+          sec.classList.toggle("is-complete", !!state.steps[n]);
+        });
+        paintPath();
+        paintNav();
+        paintProgress();
+      }
+
+      function activeSteps() {
+        return state.path === "light" ? LIGHT_STEPS : [1, 2, 3, 4, 5, 6, 7, 8];
+      }
+
+      function paintPath() {
+        var path = state.path || "";
+        document.body.classList.toggle("is-light", path === "light");
+        document.body.classList.toggle("is-full", path === "full");
+        document.querySelectorAll(".path-card").forEach(function (btn) {
+          var on = btn.getAttribute("data-path") === path;
+          btn.classList.toggle("is-on", on);
+          btn.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      }
+
+      function paintProgress() {
+        var list = activeSteps();
+        var done = 0;
+        list.forEach(function (i) { if (state.steps[i]) done++; });
+        document.getElementById("done-count").textContent = done;
+        document.getElementById("done-total").textContent = list.length;
+        document.getElementById("done-pct").textContent = Math.round((done / list.length) * 100) + "%";
+        document.getElementById("bar-fill").style.width = (done / list.length) * 100 + "%";
+      }
+
+      function paintNav() {
+        var list = activeSteps();
+        var firstOpen = null;
+        for (var k = 0; k < list.length; k++) {
+          if (!state.steps[list[k]]) { firstOpen = list[k]; break; }
+        }
+        document.querySelectorAll("#nav a").forEach(function (a) {
+          var n = Number(a.getAttribute("data-step"));
+          var skip = state.path === "light" && FULL_ONLY[n];
+          a.classList.toggle("is-done", !skip && !!state.steps[n]);
+          a.classList.toggle("is-next", firstOpen === n);
+          a.classList.toggle("is-skip", !!skip);
+        });
+      }
+
+      function parentOf(sub) {
+        return Number(sub.split("-")[0]);
+      }
+
+      function allSubsDone(step) {
+        return SUBS[step].every(function (id) { return state.subs[id]; });
+      }
+
+      document.addEventListener("change", function (e) {
+        var t = e.target;
+        if (t.matches("input[data-step]")) {
+          var n = t.getAttribute("data-step");
+          state.steps[n] = t.checked;
+          if (t.checked) {
+            SUBS[n].forEach(function (id) { state.subs[id] = true; });
+          } else {
+            SUBS[n].forEach(function (id) { state.subs[id] = false; });
+          }
+          save(state);
+          applyChecks();
+        } else if (t.matches("input[data-sub]")) {
+          var id = t.getAttribute("data-sub");
+          state.subs[id] = t.checked;
+          var step = parentOf(id);
+          state.steps[step] = allSubsDone(step);
+          save(state);
+          applyChecks();
+        }
+      });
+
+      var noteTimer;
+      notes.addEventListener("input", function () {
+        state.notes = notes.value;
+        clearTimeout(noteTimer);
+        noteTimer = setTimeout(function () { save(state); }, 200);
+      });
+
+      document.getElementById("reset").addEventListener("click", function () {
+        if (!confirm("Clear every check? Your note will stay.")) return;
+        state.steps = {};
+        state.subs = {};
+        save(state);
+        applyChecks();
+      });
+
+      document.getElementById("toggle-nav").addEventListener("click", function () {
+        var rail = document.getElementById("rail");
+        var open = rail.classList.toggle("is-open");
+        this.setAttribute("aria-expanded", open);
+        this.textContent = open ? "Hide steps" : "Show steps";
+      });
+
+      document.querySelectorAll(".copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy");
+          navigator.clipboard.writeText(text).then(function () {
+            var prev = btn.textContent;
+            btn.textContent = "Copied";
+            btn.classList.add("is-copied");
+            setTimeout(function () {
+              btn.textContent = prev;
+              btn.classList.remove("is-copied");
+            }, 1400);
+          });
+        });
+      });
+
+      document.querySelectorAll(".path-card").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var next = btn.getAttribute("data-path");
+          state.path = state.path === next ? "" : next;
+          save(state);
+          applyChecks();
+        });
+      });
+
+      applyChecks();
+    })();
+  </script>
+</body>
+</html>

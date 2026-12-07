@@ -1,0 +1,257 @@
+
+The Leverage – Thursday, September 24, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 24
+Thursday, September 24, 2026
+Karachi  ·  catch-up for 15:00 PKT fire
+90 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Upwork
+115 Apps. Only 12 Put the Loom in the First 150 Characters.
+Anwar Bouilouta posted a throwaway job on his agency account. 115 people applied. 37 sent a Loom. 12 put the link where a client actually sees it. Quotes for the same brief ran $121 to $2,500. Two left $X and [YOUR PRICE] in the template.
+By the Maker School desk  ·  1d  ·  Anwar Bouilouta. Verified thread, 38 of 38.
+Most of the pile was AI slop talking about themselves. Median cover was 230 words. The 12 who led with a Loom sat at about 165. A few went past 1,000. 101 of 115 used the code word, so the code word is not a differentiator. Of the standouts, about 80% still pasted a fixed price. Anwar’s read: skip the sticker, ask for a call, talk about them, keep it short.
+His close: Upwork is still worth it if you put about 5% extra effort in. Maximilian Lesek ran the same experiment earlier this month and got the same shape: about 10% recorded a video, the rest templated. Tre Heart, who hires on the platform: the first line has to crush and be personal, the online bubble has to be on, and a Loom only counts if it is in the first 150 characters.
+Move:
+ put the Loom URL in the first 150 characters. Ask for the call instead of pasting $X. Do not lean on the code word.
+Source: 
+skool.com/makerschool/is-upwork-really-worth-it-2
+Inside this edition
+160 vs 59
+ – too noisy to judge CAC
+30% to 3.8%
+ – first line was about him
+11.96% views
+ – apply under 4 hours
+Proposal card
+ – they never see the MVP
+Preschools
+ – drop the AI words
+Near $10k MRR
+ – sell the same thing
+Microsoft inboxes
+ – try Airmail
+City briefs
+The Record
+ – every source URL
+Upwork
+160 Apps vs 59. Nick Says the Sample Is Too Noisy to Panic.
+1d  ·  Nathanael Valencia Ramirez. Partial thread, 10 of 14.
+All-time: 160 apps, $689 Connects, 15.63% view, 6.25% reply, 40% conversion, $229.70 CAC. Last 2 weeks: 59 apps, $409 Connects, 23.73% view, 8.47% reply, $407.40 CAC. He is boosting to stay in the top 10 and says about 95% of viewers open the Loom.
+Verified.
+ Nick Saraev: 160 vs 59 is not a fair compare. Rewrite the bio as “Currently saving over $50,000/year for an STR business” plus 3 highlights. Max: Connect refunds lag weeks, so spend is overstated. Tre: clients skim 15 to 30 seconds. Pic, case studies, online bubble, portfolio. Cut “a little about me.” Two comments still end at See more.
+Move:
+ keep volume until the samples match. Lead the profile with one dollar outcome, then case studies.
+skool.com/makerschool/did-an-upwork-retrospective-today-confused-me-even-more
+Accountability
+View Rate Fell from 30% to 3.8%. The First CV Line Talked About Him.
+1d  ·  Josh White. Verified thread.
+Top Rated Plus, 100% JSS, boosting to the top spot, hourly dropped into the posted range. August 8–28: 50 sent, 15 viewed (30%). Since August 29: 53 sent, 2 viewed (3.8%). $5,817 cash collected vs a $20,000 goal.
+Verified.
+ Nick pointed him at the new application-template modules. Josh watched and found the first CV line was about himself. He will swap it. Max asked for a full roast.
+Move:
+ if views collapsed with the same boost, change the first line to the buyer, not the bio.
+skool.com/makerschool/accountability-day-295365-2
+Roast
+$471 on 92 Apps. 11 Views. The Leak Is Views, Not Replies.
+1d  ·  Pawel Misiura. Verified thread.
+Day 14. 11.96% view rate, 2.17% reply, $235.35 per reply, 0 hires. Cover letters already lead with a 2-minute Loom, then FTSE 100 / $150M ARR proof.
+Verified.
+ Samir Khan: apply to jobs no older than 4 hours if Connects are tight; jump into “I built you this” in the first 5 seconds. Maximilian Lesek: 2x the view rate and everything 2x’s. Check Nick’s new templates.
+Move:
+ filter for jobs under 4 hours. Open the Loom on the built thing, not the resume.
+skool.com/makerschool/day-14-and-struggling-massively
+Upwork
+They Never See the Custom MVP on the Proposal Card.
+2d  ·  Mark Bartel, with Nick Saraev. Verified thread.
+Mark was skipping jobs under $50/hour and building a GPT-fed Make.com walkthrough for each bid, about 3 per hour. He asked whether posted budget is real.
+Verified.
+ Nick: you fundamentally misunderstand what clients see. None of the customizing hits the initial proposal card, so they scroll past. “I do this all the time” is what everyone writes. Show prior projects. New module: #1. Build Upwork application template. Max: effort over words.
+Move:
+ stop spending 20 minutes on a video the card does not show. Win the card first, then the Loom.
+skool.com/makerschool/upwork-limiting-beliefs-also-please-roast-my-mvp
+Cold email
+Nick: Drop “Love What You’re Doing.” Preschools May Hate the Word AI.
+1d  ·  Fahad Zaid. Verified Nick. Max truncated at See more.
+Daycare / preschool cold emails, Tulsa, Oklahoma. Offer includes sharing an owner’s number as proof.
+Verified Nick.
+ Copy is actually pretty good. “Love what you’re doing at [company]” is probably hurting. Make the parent-review proof more organic. Test a version with no AI terminology. Max liked the owner-number proof and said try it; rest of his note is truncated.
+Move:
+ rewrite the opener without the compliment template. Run one variant that never says AI.
+skool.com/makerschool/roast-my-cold-emails-be-brutal
+Delivery
+Near $10k MRR. Nick’s Advice Is Productize, Not Hire First.
+2d  ·  Jax Scott. Verified thread.
+Sales are coming in. He hired a SecArch engineer for backend and ticketing, is talking to a PM for onboarding and the AI/security assessment, and wants a part-time assistant for follow-ups. Paying people cuts into MRR and that is the scare.
+Verified.
+ Nick: stop selling different things to different people. Same flavor of offer, then SOPs, then price and margin. Module #2. Build 3 productized systems. Max, speaking from about $15k: standardized onboarding and kickoff, same service each time with a small tweak.
+Move:
+ freeze 1 offer before adding headcount. Write the kickoff SOP this week.
+skool.com/makerschool/scaling-advice-mrr-almost-to-10k-per-month-and-growing-monthly
+Cold email
+Microsoft Inboxes Are Dead. Nick and Tre Point to Airmail, Not SuperSend.
+2d  ·  George Williams. Verified thread.
+Client campaign on Instantly plus Zapmail. Authenticated, warmed, sane limits. Nothing coming back from Microsoft. Client asked about supersend.io.
+Verified.
+ Tre: has not used SuperSend; Airmail is the known Microsoft path inside the school. Nick: looks like the same SMTP Instantly was doing with Airmail. Max: stick with trusted providers; try it if you want.
+Move:
+ do not add a third ESP on a landing-page claim. Test Airmail on the Microsoft slice first.
+skool.com/makerschool/anyone-used-supersend-struggling-to-land-in-microsoft-inboxes
+City brief
+$250 Upsell, Then $8k Split 50/50. The Close Needed 4 Months.
+Anatoly Spektor. A $600 upsell got “WOW THAT IS IMPRESSIVE,” the client said we can close, then 2 hours later released a $250 milestone. September closed $10,600. Next day: a friend deal, 2 websites, $8k over 4 months, 50/50 with a delivery partner, +$1k/mo with no work from him. $11,650 September, $4.5k MRR. Verified Max: lifetime value is the real money, not the first touch.
+250-upsell
+ · 
+1k-mrr-for-next-4-months
+City brief
+£2k Off £10k. He Added Extra Days on Quotes So Mornings Stay Outbound.
+George Williams. Lost 2 retainers at the start of the month. He padded delivery quotes by a couple of days so Upwork and email outbound happen every morning. Best month ever. £2k of proposals still out, one a retainer. Self-reported. Thread is congratulations only.
+10k-13k-accountability-post
+City brief
+2 Clients Named Him to the Same Buyer. Pitch is $5,450 to $13k.
+Nicholas Rougeau. Finished a HIPAA insurance build, sent Loom plus invoice plus retainer talk. Two prior clients independently introduced the same insurance prospect. Pitch: $5,450 base (port of an existing job) up to $13k, milestones. This month collected $0 after 30 days off outreach. Partial thread, 7 of 8. Max: advertise the HIPAA system. It is a rare angle.
+client-work-retainer-meetings-sales-meeting-20260923
+City brief
+20 LinkedIn Requests a Day. 10 to 18 Accept. 65% Reply When You Ask About Them.
+Maximilian Lesek, sprint 15/21. $5,854 closed. LinkedIn accept 26% on 20/day. He says wait at least 90 days before judging. Verified Jonatan Zagury: 40 Mon–Fri, 160+/week, usually restricted Friday. Kleo is the $99 plan. Kelly Stephens: 20/day, 10 to 18 accept, at least 65% reply on the first message. Open on a real common (place, alumni, industry). Do not pitch in the DM.
+sprint-day-1521
+City brief
+$250/mo Plus 20%. Nick Would Take It. Max Distrusts the Negotiation.
+Cris Morales. Agency on $10M–$15M companies offered 20% of closed deals. He asked for $500/mo to cover costs. They split it: $250 from them, $250 of his time, 6 months, contract. Partial thread, 11 of 12, 4 comments at See more. Verified Nick: take it for the $MM exposure. Tre: define what a sourced lead is, whether 20% is first payment or LTV, and when you get paid. Max: the counterpart always negotiates, which is a warning, but the case study may still be worth it.
+should-i-take-this-small-possibly-big-deal
+City brief
+Different Name on the Call, No Face, $40/hr. Nick Says Be Wary.
+Conor Mac Aogain. Upwork job swapped from AI automation to Google Docs. Caller sounded different, joined under another name, no face, asked if Conor would join calls under a different name. Site toptalsoftware.com looks unregistered. Verified Nick: different name is weird; $40/hr is juicy; they may be ripping the TopTal name; be wary. Max: stay away until more information, even with a contract in hand.
+am-i-being-scammed
+City brief
+Do Not Restate the Title in the Bio. Put $Y Million Companies First.
+Hannes Meyer profile roast. Verified Nick: only issue is repeating the title in the first lines of the description. Lead with “I’ve worked with X ($Y million per year).” Max: keep the green online bubble on. Tre (partial, See more): one-line results, max skills, extra portfolio, certifications. Jagi (partial): more headroom in the photo so Upwork zoom does not crop the skull.
+upwork-profile-roast-f2834524
+City brief
+Test the Email in the Market. Cut the Fee from Sequence 1.
+Usman Shazad. Recruitment-website offer with a 3-conversations-in-90-days guarantee. He asked if the copy changes because Fiverr does the work. Partial thread, 6 of 9. Harsh (partial): “converting new clients” over “more placements”; tangible proof; remove “small fee” from sequence 1. Max: implement that, then send. “Test in the market, not your mind.” Abik: too much I-tone.
+ai-website-email-offer
+City brief
+Learn the Tutorials. Then Learn on Paid Work. Nick Does Not Want Theory.
+Rahul Kendale asked whether to study LLM foundations or spend the hours on outreach. Partial, 7 of 9, 2 replies collapsed. Verified Nick: most people get the language from the accelerator tutorials, then bid and send, then everything else is hands-on while you earn. Alexandru: get paid to learn. Tre: the material is under 24 hours, a week and change, leverage not a prerequisite.
+foundation-knowledge-requirement
+City brief
+Sales-Call Open Is Recorded. First 5 Minutes Are the Call.
+Nick Saraev announced Connor Kaplan training for Thursday 1PM ET: rapport that is not forced small talk, set the agenda, earn discovery. Connor: $5.75M closed, 1,000+ calls. Partial thread, 16 of 20. Connor posted the recording: https://youtu.be/Tf6lVzRZ8zQ. Late arrivals get dropped into live role play.
+starting-sales-calls-sales-training-thursday-1pm-et
+City brief
+Cheap Warmup Vendor Burned Him. Now He Will Pay More.
+Cedric Lauster, road to $20k day 23. MRR $3,500. 99 Upwork apps, 41 viewed, 19 replied, 5 meetings, 0 closed. A lead he priced out months ago hired cheap from Pakistan: 6 weeks of warmup billed, terrible copy, 65k “schools in one state,” no infra health. The lead is back. Cedric is unsure cold email fits the printer business. Self-reported. 2 comments, not inspected for advice.
+road-to-20k-2330-565c2267
+City brief
+$2,120 Deposit on a $4,240 Repeat. YNAB Funds the Next Connects.
+Dmytro Petryshchuk. Old client closed a quoting tool for a semiconductor weldment manufacturer, $2,120 deposit, $4,240 total, inside the same internal hub. Plan: Profit First via YNAB, OpEx split funds Upwork and a cold-email restart. Thread is congratulations. Self-reported.
+4240-closed-yall-accountability-12
+The Count
+Catch-up for the missed September 24, 15:00 PKT fire. Captured 18:38 PKT on September 25 from the dedicated Maker School Chrome profile on CDP 9223 (launched for this run). Authenticated target: 
+https://www.skool.com/makerschool?s=newest
+, title Maker School: AI Automation. Window: September 23, 15:00 through September 24, 15:00 PKT inclusive. Chronological feed 
+?s=newest
+. 10 pages, 300 observed, 90 in-window, 90 after dedupe, 0 duplicates, URL unique and fingerprint unique. Boundary evidenced on pages 9 and 10 (in_window_count 0 and newest createdAt before window start). Categories: 50 Daily Accountability, 20 General Discussion, 7 Introductions, 6 Roast Requests, 3 Wins, 2 Bugs and Automation QA, 1 Projects/Hiring, 1 Announcements and News.
+Living corpus: seed 14,430. This batch 90 source rows, 79 added, 11 overlap with the September 22–23 capture. Working file 16,025 rows, 16,025 unique URLs. Newest included 2026-09-25. Immutable 180-day snapshot untouched. Did not recapture September 24–25 (already merged).
+Comments: 22 threads opened, 172 comments visible, 15 fully visible, 7 partial. Advice still truncated at See more on Fahad (Max), Nathanael (Nicholas, Nathanael), Usman (Harsh), Hannes (Jagi, Tre), Cris (Jax, Tre, Semyon, Gurinder), and the partnering thread (Kelly, Nick, Vitalii, Max). 68 other in-window posts with comments were not inspected.
+Accountability posts with only streak, gym, or volume and no acquisition, offer, pricing, or delivery detail were omitted from this edition.
+Directory
+The Record: Every Source in This Edition
+Each line is the live Maker School URL. Open in the authenticated community. Descriptions match the stories above.
+Story
+Author
+What it is
+URL
+Lead: 115 apps
+Anwar Bouilouta
+General. Throwaway job. 12 of 115 put Loom in first 150 characters.
+https://www.skool.com/makerschool/is-upwork-really-worth-it-2
+160 vs 59
+Nathanael Valencia Ramirez
+General. CAC $229.70 vs $407.40. Partial, 10 of 14.
+https://www.skool.com/makerschool/did-an-upwork-retrospective-today-confused-me-even-more
+30% to 3.8%
+Josh White
+Accountability. First CV line was about him.
+https://www.skool.com/makerschool/accountability-day-295365-2
+Day 14 views
+Pawel Misiura
+Roast. 92 apps, 11 views. Apply under 4 hours.
+https://www.skool.com/makerschool/day-14-and-struggling-massively
+Proposal card
+Mark Bartel
+Roast. Custom MVP never seen on the card.
+https://www.skool.com/makerschool/upwork-limiting-beliefs-also-please-roast-my-mvp
+Daycare emails
+Fahad Zaid
+Roast. Drop AI words. Max truncated.
+https://www.skool.com/makerschool/roast-my-cold-emails-be-brutal
+Near $10k MRR
+Jax Scott
+Wins. Productize before hiring.
+https://www.skool.com/makerschool/scaling-advice-mrr-almost-to-10k-per-month-and-growing-monthly
+Microsoft inboxes
+George Williams
+General. Airmail, not SuperSend.
+https://www.skool.com/makerschool/anyone-used-supersend-struggling-to-land-in-microsoft-inboxes
+$250 upsell
+Anatoly Spektor
+Wins. $600 then $250. LTV over first touch.
+https://www.skool.com/makerschool/250-upsell
+$1k MRR split
+Anatoly Spektor
+Wins. $8k friend deal, 50/50 over 4 months.
+https://www.skool.com/makerschool/1k-mrr-for-next-4-months
+£10k stretch
+George Williams
+General. Pad quotes so mornings stay outbound.
+https://www.skool.com/makerschool/10k-13k-accountability-post
+$5,450 to $13k
+Nicholas Rougeau
+Accountability. Two referrals. Partial, 7 of 8.
+https://www.skool.com/makerschool/client-work-retainer-meetings-sales-meeting-20260923
+LinkedIn 90 days
+Maximilian Lesek
+Accountability. 26% accept. Kelly 65% reply.
+https://www.skool.com/makerschool/sprint-day-1521
+$250 plus 20%
+Cris Morales
+General. Nick would take it. Partial, 11 of 12.
+https://www.skool.com/makerschool/should-i-take-this-small-possibly-big-deal
+Possible scam
+Conor Mac Aogain
+General. Different name, no face, $40/hr.
+https://www.skool.com/makerschool/am-i-being-scammed
+Profile roast
+Hannes Meyer
+Roast. Do not restate the title. $Y million first.
+https://www.skool.com/makerschool/upwork-profile-roast-f2834524
+AI website email
+Usman Shazad
+Roast. Cut fee from sequence 1. Partial, 6 of 9.
+https://www.skool.com/makerschool/ai-website-email-offer
+Foundations
+Rahul Kendale
+General. Tutorials then paid work. Partial, 7 of 9.
+https://www.skool.com/makerschool/foundation-knowledge-requirement
+Sales training
+Nick Saraev
+Announcements. Recording posted. Partial, 16 of 20.
+https://www.skool.com/makerschool/starting-sales-calls-sales-training-thursday-1pm-et
+Cheap warmup burn
+Cedric Lauster
+Accountability. 99 apps, 5 meetings, 0 closed.
+https://www.skool.com/makerschool/road-to-20k-2330-565c2267
+$4,240 repeat
+Dmytro Petryshchuk
+Accountability. $2,120 deposit. YNAB funds Connects.
+https://www.skool.com/makerschool/4240-closed-yall-accountability-12
+      The Leverage, Thursday, September 24, 2026. Internal Actual Leverage edition drawn from the Maker School 24-hour capture. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.

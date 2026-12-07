@@ -1,0 +1,195 @@
+
+The Leverage – Sunday, September 27, 2026
+All editions
+  ·  Actual Leverage  ·  Internal
+Maker School community intelligence
+All claims self-reported unless marked verified
+The Leverage
+Evening Intelligence  ·  Client Acquisition Desk
+Vol. I  ·  No. 27
+Sunday, September 27, 2026
+Karachi  ·  catch-up of missed 15:00 PKT job
+70 posts in 24 hours
+Previous
+The Leverage archive
+Next
+Lead story  ·  Upwork
+88 Apps, 6.8% Viewed. Max: The Jobs Were 4 Days Old.
+Mustapha Bey Tchenar: 88 proposals, 6 views, 1 reply, 0 closes. The one reply was boosted, French, first in Canada morning. Partial thread, 8 of 11. Max says speed, not the Loom smile, is the leak.
+By the Maker School desk  ·  missed Sep 27 job  ·  Mustapha Bey Tchenar
+He already knew the Loom was long (6:21), over-explained, and should be 3 minutes. He wanted to lower volume and boost. The operators went at the queue instead. 
+Partial Max:
+ jobs from yesterday and 4 days ago; apply in the first 1-2 hours; older than about 12 hours is usually dead. Visible start only; rest truncated at See more.
+Verified Abhi:
+ filter payment verified and high hire rate; cheap Connects jobs often never hire. 
+Partial Nicholas:
+ first 5-7 seconds on their app with a result, proof by second 7, not 40 seconds of tabbing. Mustapha: he was thinking slow HR cycles. He will speed up.
+Source: 
+skool.com/makerschool/upwork-retrospective-dac736b3
+Inside this edition
+63 apps
+ - Nick: 100 gets the first client
+Spotify in 150 chars
+ - free as early as today
+Follow-ups cut bookings
+ - per email sent
+5,650 to 16M shop
+ - Max wants a 20k package
+Variants too similar
+ - Nick: 1/4 the words
+24k annoyance fee
+ - 20 forgotten call-asks
+City briefs
+The Record
+Upwork
+63 Apps, 14.3% Viewed, 4 Replies, 1 Call. Nick: Do 100.
+Akash Khanna. Verified, 4 of 4.
+Sep 4-25. 9 viewed, 4 replies, 3 continued, 1 call, 0 signed. Average 6 minutes to first response. Loom proof starts around minute 1; next: show the solution immediately. He posted conversation docs and a job spreadsheet.
+Verified.
+ Nick: average before first client; a little more volume; 100 apps probably would have closed one; these are the worst 63 he will ever send; rates climb. Max: first month, delay is normal, keep going.
+Move:
+ do not rebuild the profile at 63. Get to 100. Put the relevant build in the first 10 seconds of the Loom.
+skool.com/makerschool/month-1-upwork-retrospective-63-proposals-4-replies-1-call
+Upwork
+29th Applicant, 2 Hours Late. Nick: Put Spotify in the First 150 Characters.
+Kishan P. Verified, 5 of 5.
+Live proposal, 7-10 minutes. Bid 41 Connects for 2nd (1st spent 114). Cover already has a Loom. He still wrote "fairly new to Upwork" and buried Spotify.
+Verified.
+ Abhi: add a sample number or portfolio for the voice agent. Partial Max: flowchart is the proof, get to it faster. Nick: new Upwork application template plus MVP module; "I'm free as early as today" is a good angle; CV is rough; if you worked at Spotify, say it in the first 150 characters every time. Example: "Hi - this is similar to my AI receptionist work @ Spotify so I thought I'd help! Built you a quick MVP.."
+Move:
+ first 150 characters = named proof + Loom. Delete "new to Upwork."
+skool.com/makerschool/sharing-a-live-proposal-recording
+Cold email
+Follow-Ups Decrease Bookings Per Email. TAM Is Why You Still Send Them.
+Anthony Decaro. Verified, 3 of 3. Max truncated at See more.
+He asked: at 300 sends/day, is 300 first touches better than 75 first + 225 follow-ups? Claude plus Instantly 58/42 split.
+Verified Nick:
+ yes, follow-ups decrease positive reply rate per email sent, because the later email refers to a prior one. The constraint is TAM. One email per lead needs a bigger, more expensive list and squeezes less juice. Partial Max: weight the first email, but add step 3 if step 2 is converting. 
+Verified Tre:
+ start with two emails; add a third only if follow-up replies approach the first-email rate. Do not add steps because Nick said follow-ups exist.
+Move:
+ two-step default. Add a third only when step 2 nearly matches step 1. Do not go single-touch unless TAM is infinite.
+skool.com/makerschool/question-for-the-cold-email-guys-do-follow-ups-decrease-bookings
+Sales
+16M Electrician. He Pitched 5,650 to 8,350. Max Wanted a 20k Package.
+Jack Rougeau. Partial, 5 of 6.
+In-person meeting. Base 5,650, upsells to 8,350 after bundle. They opened the proposal, not the video. He was skittish after a thin August.
+Verified Max:
+ three packages: reasonable, middle that most pick, absurd (say 20k) to see who flinches. Jack: little emotion in the room; he hopes to raise LTV later with a roadmap. One comment was about the cigar.
+Move:
+ if revenue is 16M, do not anchor at 5,650. Put a high package on the same page.
+skool.com/makerschool/meeting-56k-proposal-delivery-20260925-belated
+Cold email
+Variants That Swap "Long Shot" for "Random One" Are Not a Test.
+Vinay Malkani. Partial, 7 of 8.
+Recruiting agencies. Two offers (lead gen, proposal generator), two Email 1 variants, 20 meetings in 60 days or don't pay. Icebreaker: "btw, love (company) - also in (industry)."
+Verified Nick:
+ copy is reasonable; variants should be as different as two emails can be; write the B at 1/4 the word count. Partial Callem: lead with 15M proof, not the tease. 
+Verified Max:
+ split a shorter version. Vinay rewrote B shorter after the thread.
+Move:
+ A vs B is length and structure, not synonyms. Kill "love (company) also in (industry)" as the icebreaker.
+skool.com/makerschool/roast-my-cold-email-sequences-67aa0b58
+Ops
+He Found 20 Leads Who Asked for a Call. A 24k Upwork Bid Was the Annoyance Fee.
+Antonio Gasso, day 261. Verified, 12 of 12.
+MRR 5,777 plus rev shares. Built a Twenty CRM that pulls Fathom, Gmail, Instantly, Upwork in 2-3 minutes. Then he saw ~20 people who had asked to hop on a call and been forgotten. Booked one LinkedIn inbound. Sent a 24k Upwork proposal on a job he did not want: price, then doubled it. 6 clients. Mac 48 GB RAM so Claude Code stops killing processes.
+Verified.
+ Nicholas: annoyance fee, learned from Hormozi, none of his have landed. Max asked where the inbound came from. Antonio: luck, long-term LinkedIn. Rest of the thread is congratulations.
+Move:
+ if Instantly and Upwork are live, a 2-minute CRM sweep of "said yes, no meeting" is the highest-ROI hour this week.
+skool.com/makerschool/day-261
+Sales calls
+Lost in the First 4 Minutes. She Asked Hands-On. He Said He Read the Docs.
+Alex Konoriev. Thread 0 of 4, not inspected.
+One call, ~12 minutes. Client asked if he had worked the thing hands-on. He answered with docs plus an incident review instead of "no hands-on, here is how I'd approach it." She offered 1:1 cybersecurity training instead. His own fix list: one-screen cheat sheet, one-sentence answers, ask if it is a fit at the end. No comments captured.
+Move:
+ if you lack hands-on, say so in one line and switch to approach. Do not hide in adjacent experience.
+skool.com/makerschool/calls-retro-2
+City brief
+9k Proposal Out. LinkedIn Call Booked Off Jonatan's Method.
+Abhi Gawade, day 81. Sports-agency milestone. 2 UW apps. Asks if Nick has an AI-audit video. 11 comments, not opened for this edition.
+day-81-3
+City brief
+Loom Watch Time 25%-50%. They Never Message.
+Choukri Masbaj, day 10. iPhone webcam, AirPods, shorter CTA. 3 comments, not opened.
+roast-my-loom-video-25579d95
+City brief
+Arnab Cut the Loom to Value in the First 10 Seconds.
+Day 11. 6 UW, 1 LinkedIn post, 20 connects. Treat the 10-second hook as his experiment, not a verified lift. 7 comments, not opened.
+day-11-45c89721
+City brief
+11,650 Closed. Hourly Job Extended. 7 Apps, 400 Emails.
+Anatoly Spektor, day 47. Collected 8,000. Self-reported.
+day-47-7-uw-apps-hourly-job-extended
+City brief
+Hamza 28,825 Toward 100k. Same 10 Apps + 12 Creatives Hypothesis.
+Days 314-315. Comments not opened on these two posts.
+accountability-post-day-314
+The Count
+Catch-up of the missed 15:00 PKT job on 2026-09-27. Captured 21:29 PKT on 2026-09-28 from dedicated Chrome CDP 9223. Authenticated target: 
+https://www.skool.com/makerschool?s=newest
+. Window: September 26, 15:00 to September 27, 15:00 PKT. Shared chronological scan with the Sep 26 job, 11 pages. This window: 70 in-window, 70 after dedupe, URL unique and fingerprint unique. Boundary for the pair evidenced on pages 10 and 11. Categories: 41 Daily Accountability, 11 Roast Requests, 9 General Discussion, 4 Introductions, 2 Projects, Hiring and Collabs, 2 Bugs and Automation QA, 1 Wins.
+Living corpus: this file 70 source, 70 added, 0 overlap. After Sep 26 + Sep 27 + Sep 28 merges: working 16,246 rows, 16,246 unique URLs. Newest 2026-09-28. Immutable 180-day snapshot untouched.
+Comments (shared scan with Sep 26): Mustapha 8 of 11; Jack 5 of 6; Vinay 7 of 8; Akash 4 of 4; Kishan 5 of 5; Anthony follow-ups 3 of 3; Antonio 12 of 12; Alex calls 0 of 4. Several Max/Callem/Nicholas replies still end at See more.
+Gap after this window: Sep 27 15:00 PKT to Sep 27 20:01 PKT was not in this job and not in the Sep 28 rolling capture. Not backfilled.
+Accountability posts with only streak or gym and no acquisition, offer, pricing, or delivery detail were omitted.
+Directory
+The Record: Every Source in This Edition
+Story
+Author
+What it is
+URL
+Lead: 88 apps
+Mustapha Bey Tchenar
+Roast. 6.8% views. Max: jobs too old. Partial 8/11.
+https://www.skool.com/makerschool/upwork-retrospective-dac736b3
+63 apps
+Akash Khanna
+Accountability. Nick: 100 for first client.
+https://www.skool.com/makerschool/month-1-upwork-retrospective-63-proposals-4-replies-1-call
+Live proposal
+Kishan P
+Roast. Nick: Spotify in first 150 chars.
+https://www.skool.com/makerschool/sharing-a-live-proposal-recording
+Follow-ups
+Anthony Decaro
+General. Nick: follow-ups cut per-email bookings. TAM is why.
+https://www.skool.com/makerschool/question-for-the-cold-email-guys-do-follow-ups-decrease-bookings
+5,650 electrician
+Jack Rougeau
+Accountability. 16M shop. Max: add a 20k package.
+https://www.skool.com/makerschool/meeting-56k-proposal-delivery-20260925-belated
+Sequence roast
+Vinay Malkani
+Roast. Nick: B variant at 1/4 length. Partial 7/8.
+https://www.skool.com/makerschool/roast-my-cold-email-sequences-67aa0b58
+Day 261 CRM
+Antonio Gasso
+Accountability. 20 forgotten yeses. 24k annoyance bid.
+https://www.skool.com/makerschool/day-261
+Calls retro
+Alex Konoriev
+Roast. Lost at "read the docs." Thread 0/4.
+https://www.skool.com/makerschool/calls-retro-2
+9k proposal
+Abhi Gawade
+Accountability. LinkedIn call. Comments not opened.
+https://www.skool.com/makerschool/day-81-3
+Loom 25-50%
+Choukri Masbaj
+Roast. Watch time, no messages.
+https://www.skool.com/makerschool/roast-my-loom-video-25579d95
+10-second Loom
+Arnab Poddar
+Accountability. First 10 seconds as hook.
+https://www.skool.com/makerschool/day-11-45c89721
+Day 47
+Anatoly Spektor
+Accountability. 11,650 closed, hourly extended.
+https://www.skool.com/makerschool/day-47-7-uw-apps-hourly-job-extended
+Day 314
+Hamza Od
+Accountability. 28,825 / 100k. Comments not opened.
+https://www.skool.com/makerschool/accountability-post-day-314
+      The Leverage, Sunday, September 27, 2026. Catch-up edition for the missed 15:00 PKT Maker School job. Claims are self-reported unless the thread text is marked verified. Do not redistribute the private community corpus.
