@@ -1,0 +1,214 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Actual Leverage, Cold Email Course, 20 s ad (9:16)</title>
+<style>
+@font-face{font-family:"Lora";src:url("fonts/lora-var.woff2") format("woff2");font-weight:400 700}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/jetbrains-mono-var.woff2") format("woff2");font-weight:100 800}
+:root{--cream:#FAF9F5;--ink:#141413;--ink2:#3D3C38;--terra:#D97757;--terra-ink:#7F3A1F;--sand:#E8E6DC;--panel:#FFFEFB;--line:#B9B5A8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream)}
+body{font-family:"Lora",serif;color:var(--ink)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;background:var(--cream);overflow:hidden}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+.h{position:absolute;right:100px;font-weight:500;letter-spacing:-.025em;z-index:5}
+.cap{position:absolute;left:100px;right:100px;font:500 46px/1.3 "Lora";letter-spacing:-.01em;z-index:5}
+.mask{overflow:hidden;padding-bottom:.16em;margin-bottom:-.16em}
+.ln{display:inline-block;white-space:nowrap}
+.acc{color:var(--ink)}
+.mono{font-family:"JetBrains Mono";font-weight:500}
+svg{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#inkTop{z-index:6}#inkBack{z-index:1}
+.card{position:absolute;background:var(--panel);border:2px solid var(--line);border-radius:22px;overflow:hidden;z-index:3}
+.dom{left:100px;width:880px;height:130px;font-size:44px;padding:36px 48px 36px 100px}
+</style></head><body>
+<div id="stage"><div id="cam">
+  <svg id="inkBack"></svg>
+  <div id="html"></div>
+  <svg id="inkTop"></svg>
+</div></div>
+<script>window.__init=[];</script><script src="../timeline.js"></script>
+<script src="lib.js"></script>
+<script>
+const {clamp,E,prog,spring,Ink,Headline,mix,rise,typeWords,wrapWords,linePts,svgEl}=AL;
+const T=window.TL, H=document.getElementById('html'), SB=document.getElementById('inkBack'), ST=document.getElementById('inkTop');
+const cam=document.getElementById('cam');
+const div=(html,style,cls)=>{const d=document.createElement('div');if(cls)d.className=cls;d.innerHTML=html;Object.assign(d.style,style||{});H.appendChild(d);return d};
+const vis=(el,on)=>{el.style.display=on?'':'none'};
+const C={ink:'#141413',terraInk:'#7F3A1F',terra:'#D97757'};
+const beats=[];
+
+/* B1 + B2: ceiling, rise, hero dot */
+(function(){
+  const b1=Headline(H,{lines:['Offer quality','sets your','<span class="acc">ceiling.</span>'],top:470,size:156,lh:1.02,unit:'b1 headline',min:1.5,words:5});
+  const b2=Headline(H,{lines:['Deliverability','decides whether','you <span class="acc">reach it.</span>'],top:1000,size:112,unit:'b2 headline',min:1.75,words:6});
+  const flex=t=>{const u=t-T.b2.hit;return u<=0?0:11*Math.exp(-5*u)*Math.sin(11.31*u)};
+  const bump=x=>Math.exp(-Math.pow((x-900)/160,2));
+  const base=linePts(100,320,980,316,14);
+  const ceiling=Ink(ST,{pts:t=>base.map(([x,y])=>[x,y-flex(t)*bump(x)]),seed:3,amp:5,width:9});
+  const rp=[];for(let i=0;i<=24;i++){const s=i/24,e=s*s*(3-2*s);rp.push([140+760*s,880-556*e])}
+  const riseInk=Ink(ST,{pts:rp,seed:9,amp:4,width:9});
+  const dot=svgEl(ST,'circle',{r:16,fill:C.terra});
+  const fTip=(900-100)/880;
+  beats.push(t=>{
+    b1.show(t,T.b1.h_in,T.b1.h_out);
+    b1.el.querySelector('.acc').style.color=mix(C.ink,C.terraInk,prog(t,T.b1.accent,0.25,E.inout));
+    b2.show(t,T.b2.h_in,T.b2.h_out);
+    b2.el.querySelector('.acc').style.color=mix(C.ink,C.terraInk,prog(t,T.b2.accent,0.25,E.inout));
+    // ceiling: draws -0.5..0.5, retracts into the dot at b2.retract
+    const r=prog(t,T.b2.retract[0],T.b2.retract[1]-T.b2.retract[0],E.ein);
+    ceiling.show(t,r*fTip,Math.min(prog(t,T.b1.ceiling[0],T.b1.ceiling[1]-T.b1.ceiling[0],E.inout),1-r*(1-fTip)));
+    const d=prog(t,T.b2.rise[0],T.b2.rise[1]-T.b2.rise[0],E.inout);
+    riseInk.show(t,r,d);
+    const out=prog(t,T.b2.dot_out[0],T.b2.dot_out[1]-T.b2.dot_out[0],E.ein);
+    if(t<T.b2.rise[0]||out>=1){vis(dot,false)}else{vis(dot,true);
+      const [x,y]=riseInk.at(d);const pop=t<T.b2.hit?0:spring(t-T.b2.hit);
+      dot.setAttribute('cx',x.toFixed(1));dot.setAttribute('cy',(y-(t>=T.b2.hit?flex(t)*bump(x):0)).toFixed(1));
+      dot.setAttribute('r',(16*(0.7+0.3*pop)*(1-out)+0.01).toFixed(2));}
+  });
+})();
+
+/* B3: very short emails */
+(function(){
+  const h=Headline(H,{lines:['Very short','emails.'],top:310,size:140,unit:'b3 headline',min:1.0,words:3});
+  const card=div(`<div class="inner"><div class="mono" style="font-size:36px;color:var(--ink2);margin-bottom:34px">Subject: welcome flow</div>
+    <div class="mono body" style="font-size:40px;line-height:1.5">{{first_name}}, signed up to {{company}}'s email list. <span id="issue">Noticed there's no welcome flow set up.</span><br><br>Interested in a free one for {{company}}?</div></div>`,
+    {left:'100px',top:'640px',width:'880px',height:'650px',padding:'56px'},'card');
+  card.dataset.unit='b3 email (illustration)';card.dataset.min=0;card.dataset.words=22;
+  const words=wrapWords(card.querySelector('.body'));
+  const cap=Headline(H,{lines:['Under 75 words, ideally 25 to 45.'],top:1390,size:46,lh:1.3,unit:'b3 caption',min:2.0,words:7,cls:'cap'});
+  let under=[];
+  window.__init.push(()=>{const el=document.getElementById('issue');
+    const rs=[];[...el.getClientRects()].forEach(r=>{if(r.width<2)return;const l=rs.find(q=>Math.abs(q.bottom-r.bottom)<6);if(l){l.left=Math.min(l.left,r.left);l.right=Math.max(l.right,r.right);l.width=l.right-l.left}else rs.push({left:r.left,right:r.right,bottom:r.bottom,width:r.width})});const tot=rs.reduce((a,r)=>a+r.width,0);let acc=0;
+    under=rs.map((r,i)=>{const y=r.bottom+4,x1=r.left,x2=r.right;const k=Ink(ST,{pts:linePts(x1,y,x2,y+2,Math.max(4,Math.round((x2-x1)/60))),seed:40+i,amp:3,width:8});
+      const seg={k,f0:acc/tot,f1:(acc+r.width)/tot};acc+=r.width;return seg;});});
+  const M=T.b3.morph;
+  beats.push(t=>{
+    h.show(t,T.b3.h_in,T.b3.h_out); cap.show(t,T.b3.cap_in,T.b3.cap_out);
+    // card rise, then morph into the first domain card
+    const m=prog(t,M[0],M[1]-M[0],E.inout);
+    if(t<M[0]) rise(card,t,T.b3.card,null); else {card.style.transform='none';card.style.opacity=1;}
+    card.style.top=(640+180*m).toFixed(2)+'px'; card.style.height=(650-520*m).toFixed(2)+'px';
+    vis(card,t>=T.b3.card&&t<M[1]&&card.style.opacity>0.001);
+    card.querySelector('.inner').style.opacity=(1-prog(t,M[0],0.15,E.ein)).toFixed(3);
+    typeWords(words,t,T.b3.type[0],T.b3.type[1]);
+    const u=prog(t,T.b3.underline[0],T.b3.underline[1]-T.b3.underline[0],E.inout), uo=prog(t,M[0]-0.03,0.12,E.ein);
+    under.forEach(({k,f0,f1})=>{const f=clamp((u-f0)/(f1-f0));k.show(t,0,f); k.path.style.opacity=(1-uo).toFixed(3);});
+  });
+})();
+
+/* B4: never send from your main domain */
+(function(){
+  const h=Headline(H,{lines:['Never send from','your main','domain.'],top:310,size:116,unit:'b4 headline',min:1.75,words:6});
+  const names=['getyourbrand.com','tryyourbrand.com','goyourbrand.com'];
+  const cards=names.map((n,i)=>{const c=div(`<div class="mask"><span class="ln">${n}</span></div>`,{top:(820+170*i)+'px'},'card mono dom');
+    c.dataset.unit='b4 '+n;c.dataset.min=1.0;c.dataset.words=1;return c;});
+  const main=div(`<div class="mask" style="display:flex;justify-content:space-between"><span class="ln">yourbrand.com</span><span class="ln" style="font:500 40px 'Lora'">main domain</span></div>`,
+    {left:'100px',top:'1470px',width:'880px',height:'150px',fontSize:'44px',padding:'40px 48px',background:'var(--sand)',borderColor:'var(--sand)',color:'var(--ink2)'},'card mono');
+  main.dataset.unit='b4 main domain card';main.dataset.min=1.0;main.dataset.words=3;
+  const dots=[885,1055,1225].map(y=>svgEl(ST,'circle',{cx:146,cy:y,r:14,fill:C.terra}));
+  const red=Ink(ST,{pts:[[146,885],[92,885],[82,960],[82,1420],[92,1515],[122,1545]],seed:11,amp:3,width:7});
+  const hero=svgEl(ST,'circle',{r:16,fill:C.terra});
+  window.__hero=hero;
+  beats.push(t=>{
+    h.show(t,T.b4.h_in,T.b4.h_out);
+    const out=T.b4.cards_out;
+    // card 1 is the morphed email card: it appears in place, its label rises
+    vis(cards[0],t>=T.b3.morph[1]&&t<out+0.3);
+    cards[0].style.opacity=1-prog(t,out,0.3,E.ein);
+    cards[0].style.transform=`translateY(${(80*prog(t,out,0.3,E.ein)).toFixed(2)}px)`;
+    cards[0].querySelector('.ln').style.transform=`translateY(${((1-prog(t,T.b4.label1,0.45))*120).toFixed(2)}%)`;
+    [cards[1],cards[2],main].forEach((c,i)=>{rise(c,t,T.b4.cards+0.09*i,out+0.03*(i+1),{dy:60,dur:0.6,fade:0.25});
+      c.querySelectorAll('.ln').forEach(s=>s.style.transform='none');});
+    dots.forEach((d,i)=>{const p=spring(t-(T.b4.pulse+0.08*i)),q=prog(t,out,0.25,E.ein);vis(d,p>0&&q<1);d.setAttribute('r',(14*p*(1-q)+0.01).toFixed(2));});
+    const r=prog(t,out,0.3,E.ein);
+    red.show(t,r,prog(t,T.b4.redirect[0],T.b4.redirect[1]-T.b4.redirect[0],E.inout));
+    // hero dot: rides the redirect tip, then travels on an arc to the top of the ring
+    const DT=T.b4.dot_travel, d=prog(t,T.b4.redirect[0],T.b4.redirect[1]-T.b4.redirect[0],E.inout);
+    if(t<T.b4.redirect[0]||t>=T.b5.track[0]){vis(hero,false);return}
+    vis(hero,true);
+    let [x,y]=red.at(d);
+    if(t>=DT[0]){const s=prog(t,DT[0],DT[1]-DT[0],E.inout),P0=[122,1545],P1=[260,1000],P2=[540,860];
+      x=(1-s)*(1-s)*P0[0]+2*(1-s)*s*P1[0]+s*s*P2[0];y=(1-s)*(1-s)*P0[1]+2*(1-s)*s*P1[1]+s*s*P2[1];}
+    hero.setAttribute('cx',x.toFixed(1));hero.setAttribute('cy',y.toFixed(1));
+  });
+})();
+
+/* B5: answer in under five minutes */
+(function(){
+  const h=Headline(H,{lines:['Answer in','under five','minutes.'],top:310,size:128,unit:'b5 headline',min:1.5,words:5});
+  const g=svgEl(ST,'g',{});
+  const circ=(f0,f1,n)=>Array.from({length:n+1},(_,i)=>{const a=-Math.PI/2+2*Math.PI*(f0+(f1-f0)*i/n);return [540+190*Math.cos(a),1050+190*Math.sin(a)]});
+  const track=Ink(g,{pts:circ(0,1,48),seed:12,amp:0,boil:0,width:12,color:'#DEDBD0'});
+  const arc=Ink(g,{pts:circ(0,0.75,40),seed:13,amp:2,boil:1,width:14});
+  const tip=svgEl(g,'circle',{r:16,fill:C.terra});
+  const lbl=Headline(H,{lines:['5:00'],top:1002,size:96,lh:1.04,left:0,unit:'b5 5:00',min:1.0,words:1,cls:'h mono'});
+  lbl.el.style.right='0';lbl.el.style.textAlign='center';lbl.el.style.letterSpacing='0';lbl.el.style.fontWeight=500;
+  const reply=div(`<div style="font:500 44px/1.2 Lora;display:flex;align-items:center;gap:20px"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--terra)"></span>I'm interested</div>
+    <div style="font:400 46px/1.35 Lora;margin-top:24px">Does Tuesday or Wednesday at 3pm work?</div>`,
+    {left:'100px',top:'1330px',width:'880px',height:'290px',padding:'40px 48px'},'card');
+  reply.dataset.unit='b5 reply card';reply.dataset.min=2.0;reply.dataset.words=9;
+  const HO=T.b5.handoff;
+  beats.push(t=>{
+    h.show(t,T.b5.h_in,T.b5.h_out); lbl.show(t,T.b5.label,T.b5.label_out);
+    rise(reply,t,T.b5.reply,T.b5.reply_out);
+    const on=t>=T.b5.track[0]&&t<HO[1]; vis(g,on); if(!on) return;
+    track.show(t,0,prog(t,T.b5.track[0],T.b5.track[1]-T.b5.track[0],E.inout));
+    const s=prog(t,T.b5.sweep[0],T.b5.sweep[1]-T.b5.sweep[0],E.lin);
+    arc.show(t,0,s); const [x,y]=s>0?arc.at(s):[540,860];
+    tip.setAttribute('cx',x.toFixed(1));tip.setAttribute('cy',y.toFixed(1));
+    // handoff: the ring shrinks along an arc into node 1 of the course map
+    const k=prog(t,HO[0],HO[1]-HO[0],E.inout), sc=1-k*(1-34/190);
+    const cx=540+(186-540)*k, cy=1050+(790-1050)*k+70*Math.sin(Math.PI*k);
+    g.setAttribute('transform',`translate(${cx.toFixed(2)} ${cy.toFixed(2)}) scale(${sc.toFixed(4)}) translate(-540 -1050)`);
+    g.style.opacity=(1-prog(t,HO[1]-0.12,0.12,E.lin)).toFixed(3);
+  });
+})();
+
+/* B6: seven modules (hero beat) */
+(function(){
+  const h=Headline(H,{lines:['Seven modules','and a worked','example.'],top:300,size:104,unit:'b6 headline',min:1.75,words:6});
+  const names=['Strategy and offer','List building','Copy','Infrastructure','Sending','Replies and the close','Measuring and scaling'];
+  const x=190,y0=790,gap=120,pts=names.map((n,i)=>[x+(i%2?5:-4),y0+gap*i]);
+  const line=Ink(SB,{pts,seed:21,amp:6,width:9});
+  const last=pts[6],first=pts[0];
+  const back=Ink(SB,{pts:[[last[0]+6,last[1]+34],[300,1606],[860,1604],[960,1540],[975,1150],[960,820],[900,712],[500,712],[first[0]+4,first[1]-40]],seed:23,amp:3,width:9});
+  const nodes=pts.map(([nx,ny],i)=>{const g=svgEl(ST,'g',{});svgEl(g,'circle',{cx:0,cy:0,r:34,fill:C.terra});
+    const tx=svgEl(g,'text',{x:0,y:12,'text-anchor':'middle','font-family':'Lora','font-weight':600,'font-size':36,fill:C.ink});tx.textContent=i+1;return {g,nx,ny};});
+  const labels=names.map((n,i)=>{const l=Headline(H,{lines:[n],top:pts[i][1]-40,size:54,lh:1.3,left:x+82,unit:'b6 label '+(i+1),min:1.0+0.25*Math.max(0,n.split(' ').length-3),words:n.split(' ').length,cls:'cap'});
+    l.el.style.right='60px';l.el.style.letterSpacing='-.01em';l.el.style.lineHeight='1.3';return l;});
+  // node i pops when the drawing line reaches it
+  let nodeT=[];window.__init.push(()=>{line.show(14.4,0,1);const L=line.L;const P=line.path;
+    const fr=pts.map(([px,py])=>{let best=0,bd=1e9;for(let s=0;s<=400;s++){const q=P.getPointAtLength(L*s/400);const dd=(q.x-px)**2+(q.y-py)**2;if(dd<bd){bd=dd;best=s/400}}return best});
+    const [a,b]=T.b6.line;nodeT=fr.map((f,i)=>{if(i==0)return T.b5.handoff[1]-0.1;for(let k=0;k<=1000;k++){const tt=a+(b-a)*k/1000;if(E.sine((tt-a)/(b-a))>=f)return tt}return b});window.__nodeT=nodeT;});
+  const MO=T.b6.map_out;
+  beats.push(t=>{
+    h.show(t,T.b6.h_in,T.b6.h_out);
+    const r=prog(t,MO,0.3,E.ein);
+    line.show(t,r,prog(t,T.b6.line[0],T.b6.line[1]-T.b6.line[0],E.sine));
+    back.show(t,r,prog(t,T.b6.back[0],T.b6.back[1]-T.b6.back[0],E.inout));
+    nodes.forEach(({g,nx,ny},i)=>{const p=spring(t-nodeT[i]),q=prog(t,MO+0.03*i,0.25,E.ein);
+      const pulse=1+0.06*Math.sin(Math.PI*clamp((t-T.b6.peak-0.04*i)/0.35));
+      const s=p*(1-q)*pulse; vis(g,s>0.001); g.setAttribute('transform',`translate(${nx} ${ny}) scale(${s.toFixed(4)})`);});
+    labels.forEach((l,i)=>l.show(t,nodeT[i]+0.12,MO+0.03*i,{dur:0.45}));
+  });
+})();
+
+/* B7: end card */
+(function(){
+  const h=Headline(H,{lines:['Actual','Leverage','<span style="font-size:96px;letter-spacing:-.02em">Cold Email Course</span>'],top:640,size:132,lh:1.05,unit:'b7 title',min:2.0,words:5});
+  let ul=null,by=null;
+  window.__init.push(()=>{const r=h.spans[2].getBoundingClientRect();const y=Math.round(r.bottom+26);const xr=Math.round(Math.max(...h.spans.map(s=>s.getBoundingClientRect().right))+24);
+    ul=Ink(ST,{pts:linePts(100,y,xr,y-4,14),seed:31,amp:5,width:10});
+    by=Headline(H,{lines:['by Najee'],top:y+64,size:46,lh:1.3,unit:'b7 byline',min:1.5,words:2,cls:'cap'});by.el.style.color='var(--ink2)';window.__ulY=y;});
+  beats.push(t=>{h.show(t,T.b7.h_in,99);
+    if(ul){ul.show(t,0,prog(t,T.b7.underline[0],T.b7.underline[1]-T.b7.underline[0],E.inout));by.show(t,T.b7.byline,99,{dur:0.45});}});
+})();
+
+window.seek=t=>{
+  const c=T.cam.from+(T.cam.to-T.cam.from)*E.sine(clamp(t/T.duration));
+  cam.style.transform=`scale(${c.toFixed(5)})`;
+  beats.forEach(f=>f(t));
+};
+</script>
+<script>
+document.fonts.ready.then(()=>{window.__init.forEach(f=>f());window.seek(0);window.__ready=true;});
+</script>
+</body></html>
