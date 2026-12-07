@@ -1,0 +1,17 @@
+{
+  "name": "najee-design-system",
+  "version": "0.1.0",
+  "description": "Najee Gilani personal design system v0",
+  "scripts": {
+    "tokens": "node scripts/tokens.mjs",
+    "render": "node scripts/render.mjs",
+    "critic": "node scripts/critic.mjs",
+    "check": "node scripts/tokens.mjs && node scripts/critic.mjs && node scripts/render.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.59.1",
+    "yaml": "^2.9.1"
+  },
+  "private": true,
+  "type": "module"
+}
