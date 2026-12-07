@@ -1,0 +1,604 @@
+{
+  "outfit": "Outfit 1: men's winter smart-casual",
+  "for": "Najee, Muzaffarabad AJK",
+  "checked_at": "2026-10-28 (Asia/Karachi, PKT)",
+  "items": {
+    "1. Dark-wash straight-leg jeans": [
+      {
+        "category": "jeans",
+        "name": "Straight Fit Jeans FMBP6-021 (Indigo)",
+        "brand_store": "Furor",
+        "url": "https://furorjeans.com/products/straight-jeans-fmbp6-021",
+        "price_pkr": 1500,
+        "original_price_pkr": 5491,
+        "material": "Denim (store says only 'durable denim', blend not stated)",
+        "sizes_in_stock": "30, 32, 34, 36, 38, 40",
+        "image": "https://cdn.shopify.com/s/files/1/0733/3432/5537/files/FMBP6-021_4_thumbnail.jpg",
+        "fit_note": "Best value: very dark indigo, true straight leg, 73% off.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "jeans",
+        "name": "Men Straight Fit Denim FD6060-DBU (Dark Blue)",
+        "brand_store": "Engine",
+        "url": "https://engine.com.pk/products/fd6060-dbu",
+        "price_pkr": 2850,
+        "original_price_pkr": 5699,
+        "material": "Denim (blend not stated)",
+        "sizes_in_stock": "30, 32, 34, 36, 38",
+        "image": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/FD6060-DBU_1.jpg",
+        "fit_note": "Clean dark wash, 50% off.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "jeans",
+        "name": "Blue Straight Fit Jeans BJ3381",
+        "brand_store": "Diners",
+        "url": "https://diners.com.pk/products/bj3381-blue",
+        "price_pkr": 3143,
+        "original_price_pkr": 4490,
+        "material": "99% cotton, 1% spandex",
+        "sizes_in_stock": "32, 36 only",
+        "image": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/BJ3381-BLUE-01.webp",
+        "fit_note": "Dark rinse with slight stretch, but only 32 and 36 are left.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "jeans",
+        "name": "Original Straight Fit Denim 26FMD203-BLU",
+        "brand_store": "Breakout",
+        "url": "https://breakout.com.pk/products/26fmd203-blu",
+        "price_pkr": 5299,
+        "original_price_pkr": null,
+        "material": "100% cotton (rigid)",
+        "sizes_in_stock": "30, 32, 34, 36, 38",
+        "image": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26FMD203-BLU_1.jpg",
+        "fit_note": "Dark rinse, rigid cotton. The size chart runs about 2 in. big (size 30 = 32 in. waist), so consider sizing down.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "jeans",
+        "name": "Men Straight Fit Denim MD6035-DBU (Dark Blue)",
+        "brand_store": "Engine",
+        "url": "https://engine.com.pk/products/md6035-dbu",
+        "price_pkr": 5499,
+        "original_price_pkr": null,
+        "material": "Denim (blend not stated)",
+        "sizes_in_stock": "30, 32, 34, 36, 38",
+        "image": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/MD6035-DBU_3.jpg",
+        "fit_note": "Darkest, most 'raw' look. Full price.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "2. Plain brown leather belt": [
+      {
+        "category": "belt",
+        "name": "Belt 902-4501 (Brown)",
+        "brand_store": "Bata",
+        "url": "https://bata.com.pk/products/902-4501",
+        "price_pkr": 1749,
+        "original_price_pkr": 2499,
+        "material": "Not stated on page (likely leather; unconfirmed)",
+        "sizes_in_stock": "34, 38, 40, 42",
+        "image": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/902-4501-_3.webp",
+        "fit_note": "Cheapest plain brown with a simple buckle. Material isn't confirmed.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "belt",
+        "name": "Leather Belt 26FBL151-BRO",
+        "brand_store": "Breakout",
+        "url": "https://breakout.com.pk/products/26fbl151-bro",
+        "price_pkr": 2999,
+        "original_price_pkr": null,
+        "material": "100% leather",
+        "sizes_in_stock": "S/M, L/XL",
+        "image": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26FBL15-BRO_1.jpg",
+        "fit_note": "Dark brown, genuine leather, simple buckle. Best value leather pick.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "belt",
+        "name": "Brown Plain Casual Belt BTC2606",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/brown-plain-casual-belt-btc2606",
+        "price_pkr": 4495,
+        "original_price_pkr": null,
+        "material": "Pure leather; silver pin buckle",
+        "sizes_in_stock": "34, 36, 38, 40, 42, 44, 46",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/BTC2606..jpg",
+        "fit_note": "Most size options. The classic, clean one. (BTC2607 is the same at 4,495 with a gunmetal buckle.)",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "3. Grey or cream crewneck sweater": [
+      {
+        "category": "sweater",
+        "name": "Crew Neck Sweater 25WFS248-OFW (Off-white)",
+        "brand_store": "Breakout",
+        "url": "https://breakout.com.pk/products/25wfs248-ofw",
+        "price_pkr": 3249,
+        "original_price_pkr": 6499,
+        "material": "100% acrylic",
+        "sizes_in_stock": "M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/25WFS248-OFW_1.jpg",
+        "fit_note": "Cream with a chunky vertical rib. Looks good, but it's acrylic, not wool.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sweater",
+        "name": "Crew Neck Knitted Sweater FMTSWT5-005 (Grey)",
+        "brand_store": "Furor",
+        "url": "https://furorjeans.com/products/regular-fit-knitted-sweater-fmtswt5-005",
+        "price_pkr": 3495,
+        "original_price_pkr": 6990,
+        "material": "Knit; fiber not stated",
+        "sizes_in_stock": "M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/0733/3432/5537/files/FMTSWT5-005_8_thumbnail.jpg",
+        "fit_note": "Plain grey crew, regular fit, 50% off. Fiber unknown.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sweater",
+        "name": "Classic Knitted Sweater FMTSWT6-014 (Grey)",
+        "brand_store": "Furor",
+        "url": "https://furorjeans.com/products/full-sleeves-sweater-fmtswt6-014",
+        "price_pkr": 6950,
+        "original_price_pkr": null,
+        "material": "Knit; fiber not stated",
+        "sizes_in_stock": "S, M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/0733/3432/5537/files/FMTSWT6-014-_4.jpg",
+        "fit_note": "New-season plain grey crewneck. Full price.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sweater",
+        "name": "Classic Knitted Sweater FMTSWT6-012 (Cream)",
+        "brand_store": "Furor",
+        "url": "https://furorjeans.com/products/knitted-sweater-fmtswt6-012",
+        "price_pkr": 6950,
+        "original_price_pkr": null,
+        "material": "Knit; fiber not stated",
+        "sizes_in_stock": "S, M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/0733/3432/5537/files/FMTSWT6-012-_6.jpg",
+        "fit_note": "The same sweater in cream. Looks great on camera under the overshirt.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "4. Plain white crewneck tee (thick cotton)": [
+      {
+        "category": "tee",
+        "name": "Crew Neck T-Shirt F2092-106 (White)",
+        "brand_store": "Outfitters",
+        "url": "https://outfitters.com.pk/products/f2092-106",
+        "price_pkr": 1190,
+        "original_price_pkr": 2490,
+        "material": "100% cotton (GSM not stated)",
+        "sizes_in_stock": "White: L, XL, XXL",
+        "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2092106001..jpg",
+        "fit_note": "Regular fit, 52% off. No S or M in white.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "tee",
+        "name": "White Plain Basic Tee TEE2601",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/white-plain-basic-tee-tee2601",
+        "price_pkr": 1695,
+        "original_price_pkr": null,
+        "material": "Cotton (GSM not stated)",
+        "sizes_in_stock": "S, M, L, XL, XXL",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/TEE2501-1_894523fc-1399-44af-997c-b7c707638194.jpg",
+        "fit_note": "Has a small chest logo, so it isn't fully plain.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "tee",
+        "name": "Crew Neck T-Shirt F2239-106 (White)",
+        "brand_store": "Outfitters",
+        "url": "https://outfitters.com.pk/products/f2239-106",
+        "price_pkr": 2490,
+        "original_price_pkr": null,
+        "material": "100% cotton (GSM not stated)",
+        "sizes_in_stock": "White: S, M, L, XL, XXL",
+        "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2239106805.jpg",
+        "fit_note": "Plain regular fit, full size run.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "tee",
+        "name": "Crew Neck T-Shirt F2235-106 (White)",
+        "brand_store": "Outfitters",
+        "url": "https://outfitters.com.pk/products/f2235-106",
+        "price_pkr": 2490,
+        "original_price_pkr": null,
+        "material": "100% cotton (GSM not stated)",
+        "sizes_in_stock": "White: S, M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2235106001.jpg",
+        "fit_note": "Plain regular fit, an alternative to F2239.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "5. Olive overshirt / shacket": [
+      {
+        "category": "overshirt",
+        "name": "Camp Collar Twill Shacket (Olive)",
+        "brand_store": "Attir",
+        "url": "https://attirstore.com/products/camp-collar-twill-shacketfw26menolive",
+        "price_pkr": 3992,
+        "original_price_pkr": 4990,
+        "material": "95% cotton, 5% spandex twill",
+        "sizes_in_stock": "S, M, L, XL",
+        "image": "https://cdn.shopify.com/s/files/1/0580/4353/1459/files/5_432535c7-1e1a-4591-850d-0d51d4834d5a.webp",
+        "fit_note": "Best match: true olive cotton twill with flap pockets. Camp collar, not a point collar.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "overshirt",
+        "name": "Camp Collar Brushed Shacket (Green)",
+        "brand_store": "Attir",
+        "url": "https://attirstore.com/products/camp-collar-brushed-shacketfw26mengreen",
+        "price_pkr": 3592,
+        "original_price_pkr": 4490,
+        "material": "Brushed cotton",
+        "sizes_in_stock": "S, M only",
+        "image": "https://cdn.shopify.com/s/files/1/0580/4353/1459/files/2_e115c3a8-6beb-47ce-b2c3-e95c370ba99d.webp",
+        "fit_note": "Darker green than olive, and only S or M are left.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "overshirt",
+        "name": "Men Regular Fit Casual Shirt MC7003-DOV (Dark Olive)",
+        "brand_store": "Engine",
+        "url": "https://engine.com.pk/products/mc7003-dov",
+        "price_pkr": 4999,
+        "original_price_pkr": null,
+        "material": "Not stated",
+        "sizes_in_stock": "S, M, L, XL, XXL",
+        "image": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/MC7003-DOV_1.jpg",
+        "fit_note": "Shirt-weight, not a true overshirt. Works open over the tee.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "overshirt",
+        "name": "Regular Fit Full Sleeve Shacket (Olive)",
+        "brand_store": "Charcoal",
+        "url": "https://charcoal.com.pk/products/regular-fit-full-sleeve-shacket-olive",
+        "price_pkr": 10495,
+        "original_price_pkr": null,
+        "material": "Linen blend",
+        "sizes_in_stock": "S, M, L, XL, XXL",
+        "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02839.webp",
+        "fit_note": "Premium cut, but a lighter sage-olive linen blend, so it's lighter weight for winter.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "6. Minimal white sneakers": [
+      {
+        "category": "sneakers",
+        "name": "Men's Monochrome Sneakers M-SC-URB-0014 (White)",
+        "brand_store": "Ndure",
+        "url": "https://ndure.com/products/mens-monochrome-sneakers-m-sc-urb-0014-white",
+        "price_pkr": 4999,
+        "original_price_pkr": null,
+        "material": "PU (synthetic), not leather",
+        "sizes_in_stock": "39, 40, 41, 42, 43, 44",
+        "image": "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/1_25d90869-23ab-4599-a096-1bdbf06f2ad0.jpg",
+        "fit_note": "Cleanest all-white budget pick. Synthetic.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sneakers",
+        "name": "Men's Chunky Sneakers M-PR-ORI-0001 (White)",
+        "brand_store": "Ndure",
+        "url": "https://ndure.com/products/mens-chunky-sneakers-m-pr-ori-0001-white",
+        "price_pkr": 5499,
+        "original_price_pkr": null,
+        "material": "PU (synthetic)",
+        "sizes_in_stock": "40, 41, 42, 43, 44, 45",
+        "image": "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/1_24f77602-c02d-4eac-a36a-f17e2f2d96eb.jpg",
+        "fit_note": "Chunkier sole with a black heel tab. Synthetic.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sneakers",
+        "name": "Retro Leather Trainers MFS26SK010 (White)",
+        "brand_store": "Lama",
+        "url": "https://pk.lamaretail.com/products/retro-leather-trainers-mfs26sk010-white",
+        "price_pkr": 9950,
+        "original_price_pkr": null,
+        "material": "Genuine leather",
+        "sizes_in_stock": "41, 42, 43, 44",
+        "image": "https://cdn.shopify.com/s/files/1/0537/9771/6146/files/MFS26SK010-WHITE-RETRO-LEATHER-TRAINERS-FFFFFF_3.jpg",
+        "fit_note": "Real leather, but it has light-blue suede panels and a gum sole, so it's not fully minimal.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "sneakers",
+        "name": "Men Sneakers MS6039-WHT",
+        "brand_store": "Engine",
+        "url": "https://engine.com.pk/products/ms6039-wht",
+        "price_pkr": 11999,
+        "original_price_pkr": null,
+        "material": "Smooth white leather",
+        "sizes_in_stock": "41, 42, 43, 44, 45",
+        "image": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/9_3e0806e2-902c-4827-8dac-9d232737d3bd.jpg",
+        "fit_note": "Closest to a minimal white leather court shoe. Small navy heel tab.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "7. Dark brown leather chelsea boots": [
+      {
+        "category": "boots",
+        "name": "SKU 8010 Oily Cow Leather Chelsea Boots (Brown)",
+        "brand_store": "DeVogue",
+        "url": "https://www.devoguestore.com/products/sku-8010-brown-cow-leather-chelsea-boots",
+        "price_pkr": 4999,
+        "original_price_pkr": 6500,
+        "material": "Genuine oily/pull-up cow leather",
+        "sizes_in_stock": "US/PAK 6, 7, 8, 9, 10, 11",
+        "image": "https://cdn.shopify.com/s/files/1/0319/9739/5079/files/9270C555-3381-4659-BC13-DCE289C1926D.jpg",
+        "fit_note": "Medium brown rather than very dark. 19 reviews, 89% five-star. Best value.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "boots",
+        "name": "Premium Brown Cow Leather Chelsea Boots",
+        "brand_store": "Mears",
+        "url": "https://mearsshoes.com/products/brown-cow-leather-chelsea-boots",
+        "price_pkr": 5499,
+        "original_price_pkr": 9500,
+        "material": "100% calf leather",
+        "sizes_in_stock": "6/39, 7/40, 8/41, 9/42",
+        "image": "https://cdn.shopify.com/s/files/1/0745/3029/1897/files/5.png",
+        "fit_note": "Medium brown from a small brand. No size above 9/42.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "boots",
+        "name": "Grained Leather Chelsea Boots MFW26BT001 (Dark Brown)",
+        "brand_store": "Lama",
+        "url": "https://pk.lamaretail.com/products/grained-leather-chelsea-boots-mfw26bt001-dark-brown",
+        "price_pkr": 12950,
+        "original_price_pkr": null,
+        "material": "Genuine grained leather, TPR sole",
+        "sizes_in_stock": "40, 41, 42, 43, 44, 45",
+        "image": "https://cdn.shopify.com/s/files/1/0537/9771/6146/files/MFW26BT001-DARKBROWN-GRAINED-LEATHER-CHELSEA-BOOTS-281e1d_9.jpg",
+        "fit_note": "True dark brown, the closest to the brief.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "boots",
+        "name": "Men Formal Boots MF9000 (Brown, chelsea style)",
+        "brand_store": "Insignia",
+        "url": "https://insignia.com.pk/products/men-formal-boots-mf9000-brown",
+        "price_pkr": 15950,
+        "original_price_pkr": null,
+        "material": "Not stated",
+        "sizes_in_stock": "40, 41, 42, 43, 44, 45",
+        "image": "https://cdn.shopify.com/s/files/1/0490/2443/4341/files/2_99ca1198-121d-4e63-a30e-a37dfff5dd47.jpg",
+        "fit_note": "Sleek, dressy chelsea. Most expensive, and the material isn't stated.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "8a. Socks: mid-rise ankle (white/grey)": [
+      {
+        "category": "socks_ankle",
+        "name": "White Plain Ankle Socks SKA2609",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/white-plain-ankle-socks-ska2609",
+        "price_pkr": 795,
+        "original_price_pkr": null,
+        "material": "Cotton",
+        "sizes_in_stock": "Free size",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/SKA2609.jpg",
+        "fit_note": "Plain white with a tiny 'U' logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_ankle",
+        "name": "Grey Plain Ankle Socks SKA2606",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/grey-plain-ankle-socks-ska2606",
+        "price_pkr": 795,
+        "original_price_pkr": null,
+        "material": "Cotton",
+        "sizes_in_stock": "Free size",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/SKA2606.jpg",
+        "fit_note": "Plain grey with a tiny 'U' logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_ankle",
+        "name": "Pack of 3 Ankle Socks F0190-119",
+        "brand_store": "Outfitters",
+        "url": "https://outfitters.com.pk/products/f0190-119",
+        "price_pkr": 890,
+        "original_price_pkr": null,
+        "material": "100% cotton",
+        "sizes_in_stock": "39-42, 43-46",
+        "image": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0190119999_2.jpg",
+        "fit_note": "Three white pairs for 890, but each has coloured cuff stripes, so they look sporty.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_ankle",
+        "name": "Men Socks MA2565 (White)",
+        "brand_store": "Borjan",
+        "url": "https://borjan.com.pk/products/ma2565-white-men-socks",
+        "price_pkr": 300,
+        "original_price_pkr": null,
+        "material": "Not stated",
+        "sizes_in_stock": "40-45",
+        "image": "https://cdn.shopify.com/s/files/1/0083/8405/3305/files/1_e6f5a1fe-2c80-4603-ac65-a06298570bc6.png",
+        "fit_note": "Cheapest, but low-cut/no-show rather than mid-rise. Fallback only.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ],
+    "8b. Socks: wool (grey/navy)": [
+      {
+        "category": "socks_wool",
+        "name": "Grey Plain Wool Socks SKC2541-1",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/grey-plain-wool-socks-skc2541-1",
+        "price_pkr": 795,
+        "original_price_pkr": null,
+        "material": "Wool (blend % not stated)",
+        "sizes_in_stock": "Free size",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/9fe95dff020d10a98f43e581f4007a3a.jpg",
+        "fit_note": "Photo reads blue-grey. Small 'U' logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_wool",
+        "name": "Charcoal Plain Wool Socks SKC2540-1",
+        "brand_store": "Uniworth",
+        "url": "https://uniworthshop.com/products/charcoal-plain-wool-socks-skc2540-1",
+        "price_pkr": 795,
+        "original_price_pkr": null,
+        "material": "Wool (blend % not stated)",
+        "sizes_in_stock": "Free size",
+        "image": "https://cdn.shopify.com/s/files/1/0689/7978/5818/files/d0c83a385182e5197983e8210b0e3761.jpg",
+        "fit_note": "Dark charcoal with a white heel line and a small 'U' logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_wool",
+        "name": "Ribbed Wool Blended Socks (Navy)",
+        "brand_store": "Charcoal",
+        "url": "https://charcoal.com.pk/products/woolen-sock-navy",
+        "price_pkr": 1195,
+        "original_price_pkr": null,
+        "material": "Polyester-wool blend",
+        "sizes_in_stock": "One size",
+        "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02469_9c8d08dc-3307-4f42-95dc-195f254767b4.jpg",
+        "fit_note": "Plain chunky rib, no logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      },
+      {
+        "category": "socks_wool",
+        "name": "Ribbed Wool Blended Socks (Grey)",
+        "brand_store": "Charcoal",
+        "url": "https://charcoal.com.pk/products/woolen-sock-grey",
+        "price_pkr": 1195,
+        "original_price_pkr": null,
+        "material": "Polyester-wool blend",
+        "sizes_in_stock": "One size",
+        "image": "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02457_7c71f126-5ff1-4655-b636-668f1e415b91.jpg",
+        "fit_note": "Plain heather-grey rib, no logo.",
+        "verified_live": "2026-10-28 (PKT)"
+      }
+    ]
+  },
+  "shipping": {
+    "note": "No store mentions AJK or Muzaffarabad specifically. All of them say they ship nationwide/across Pakistan. Courier coverage to Muzaffarabad is normal for TCS/Leopards/PostEx, but confirm at checkout.",
+    "Furor": "PKR 199 on COD; free on prepaid; 4-5 working days outside Karachi",
+    "Engine": "PKR 250 per order; 3-4 business days",
+    "Diners": "Flat PKR 275; 4-5 working days",
+    "Breakout": "Shipping fee not found on site",
+    "Bata": "PKR 149 (+Rs 1 POS fee) on orders under PKR 4,000; 1-2 days dispatch + 3-4 working days",
+    "Uniworth": "Free delivery above PKR 1,500 (policy says no shipping charges); 4-5 working days",
+    "Outfitters": "Flat PKR 298 + Rs 1 POS fee; 5-7 working days",
+    "Attir": "PKR 250 under PKR 4,999, free above; 3-6 working days (product page estimated Oct 30-Nov 2)",
+    "Charcoal": "Shipping fee not found on site",
+    "Ndure": "PKR 250 on COD; free on prepaid above PKR 1,099; 3-5 days",
+    "Lama": "PKR 100 under PKR 2,500, free above; nationwide; 3-5 working days",
+    "DeVogue": "Free nationwide above PKR 5,000 (the 4,999 boot is just under, so a fee applies; amount not stated); dispatch 3-7 working days; orders above PKR 10,000 need PKR 1,000 paid in advance",
+    "Mears": "Ships all across Pakistan, 3-5 working days; fee not stated",
+    "Insignia": "Free above PKR 5,000; all over Pakistan; 5-7 business days",
+    "Borjan": "Shipping policy page returned 404"
+  },
+  "totals": {
+    "cheapest_sensible": {
+      "picks": [
+        [
+          "Furor FMBP6-021 jeans",
+          1500
+        ],
+        [
+          "Bata 902-4501 belt",
+          1749
+        ],
+        [
+          "Breakout 25WFS248 cream sweater",
+          3249
+        ],
+        [
+          "Outfitters F2092-106 tee",
+          1190
+        ],
+        [
+          "Attir olive twill shacket",
+          3992
+        ],
+        [
+          "Ndure monochrome sneakers",
+          4999
+        ],
+        [
+          "DeVogue 8010 chelsea",
+          4999
+        ],
+        [
+          "Uniworth SKA2609 ankle socks",
+          795
+        ],
+        [
+          "Uniworth SKC2541 wool socks",
+          795
+        ]
+      ],
+      "total_pkr": 23268
+    },
+    "mid_range": {
+      "picks": [
+        [
+          "Engine MD6035-DBU jeans",
+          5499
+        ],
+        [
+          "Uniworth BTC2606 leather belt",
+          4495
+        ],
+        [
+          "Furor FMTSWT6-014 grey sweater",
+          6950
+        ],
+        [
+          "Outfitters F2239-106 tee",
+          2490
+        ],
+        [
+          "Attir olive twill shacket",
+          3992
+        ],
+        [
+          "Engine MS6039 leather sneakers",
+          11999
+        ],
+        [
+          "Lama dark-brown grained chelsea",
+          12950
+        ],
+        [
+          "Uniworth SKA2609 ankle socks",
+          795
+        ],
+        [
+          "Charcoal ribbed wool socks",
+          1195
+        ]
+      ],
+      "total_pkr": 50365
+    },
+    "note": "Product prices only, excluding shipping. Totals use one pair of each sock type."
+  },
+  "caveats": [
+    "No plain 100% wool crewneck found in stock. Breakout's is acrylic; Furor doesn't state fiber; Diners merino blends are V-neck only.",
+    "No tee lists GSM/thickness.",
+    "Budget white sneakers (Ndure) are PU synthetic.",
+    "Sweater/tee picks were image-checked for no big logos or patterns.",
+    "Some store catalogs were rate-limited during search, so more options may exist.",
+    "Nothing was added to a cart or purchased."
+  ]
+}
