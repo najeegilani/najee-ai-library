@@ -1,0 +1,94 @@
+comments-1uwbmqm.json n=8
+
+u/Altruistic_Bear987 | Jul 14, 2026, 8:47 PM Asia/Karachi | score=2
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxhvaer/
+Very interesting. I actually think I could use this to try generate more revenue. I do manually cancel memberships each week so I could just send an additional email. I have a question though in relation to how you track leads. What do you consider a lead that requires payment exactly? 
+
+Just someone who recieves the link, conitnues on for a week or two on the remaining membership and then either joins or leaves? 
+
+
+
+----
+
+u/Justlearningdaily | Jul 14, 2026, 11:00 PM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxirghc/
+At the moment we consider a lead someone who has been introduced by an existing client, and they claim the trail/pass! As they are now on your CRM/database ready for nurture. Open to suggestions here.
+
+----
+
+u/Altruistic_Bear987 | Jul 15, 2026, 2:27 AM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxk5iwg/
+Thanks for the reply.  how do you determine if the client becomes active on the CRM? Do you have access? If so.. how? Through API or direct User access?
+
+----
+
+u/Justlearningdaily | Jul 15, 2026, 2:48 AM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxkab5a/
+For now, we also provide a basic CRM so you can email, track and monitor sign ups etc. Once you’ve created the free gym account we guide you through it. We have developed an API but we wanted this to be as simple as possible.
+
+----
+
+u/Altruistic_Bear987 | Jul 15, 2026, 2:52 AM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxkb416/
+Ok I think you are missing the point of my question or im missing somthing. 
+
+If a person recieves membership from their friend after a cancellation and then they come into the Gym and want to use the Gym. How do you as a company know that the lead went to the Gym. What is stopping me from just not telling you... and giving them a new account with 1,2,3 weeks of membership without letting you know so I dont have to pay you anything? 
+
+----
+
+u/Justlearningdaily | Jul 15, 2026, 3:09 AM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxkexzr/
+Fair question. The £5 isn’t charged when they join your gym though, it’s charged when the pass gets claimed, and that happens on our side before they ever walk in. You get the contact details at that point. So there’s nothing for you to report back, whether they join or not is your business.
+
+And if you quietly gave someone a few free weeks off the books, that’s just a guest pass, you could always do that. We’re charging for two things you can’t do yourself. Marketplace leads, strangers who don’t know you or any of your members. And gift leads, referrals that currently never happen because the cancellation is done online at 11pm and nobody’s there to ask. That was the whole reason I built it. We provide the delivery, the link, integration that sits in the cancellation flow, friend claims it, lead lands in your dashboard. If the leaver has nobody to gift it to, the pass goes out to the wider market instead of just dying with the cancellation.
+
+If you’re already catching referrals manually at the desk, keep doing that, it’s free. The £5 is for the ones that evaporate.
+
+Appreciate this, exactly the feedback I was after, hope this answered, If not, happy to keep going.
+
+----
+
+u/Altruistic_Bear987 | Jul 15, 2026, 4:16 AM Asia/Karachi | score=1
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxks5v0/
+Yeah no worries! Yes I see now. Thats is where you might lose people though in terms of trust and early adoption. Like in order for me, a Gym Manager, to commit to this I have to trust that the link being sent out and "activated" is geniune and real. That your system cant be exploited or its not continually classifying people as Leads who really arent actually genuine leads. 
+
+Like of Tommy cancels his members and then just blasts out the link to the family group cjat or whatever. Aunt betty in Russia fills it in... even though im in Ireland as a Gym Manager. 
+
+Now stop! .... before you try to explain to me why i shouldnt be worried etc etc... 
+
+Im going to tell you that you have missed the point again. 
+
+As soon as you have to get into that level of depth of explaining you have already lost me as a customer. 
+
+Because the potential upside is not worth the time commitment to figure this out further. Id classify it as risky and then open up the next email where someone else is trying to sell me somthing. 
+
+I like your idea. I really do! Id sign up and give it a go... if you coukd figure out a way for it to work like this for me. 
+
+1. GYM Member reauests cancellation
+2. I email them back and say yes no problem. You habe 3 weeks left to gift. Here is your link.. 
+3. Someone walks in a few days later trying to redeem the link. 
+4. New lead for us. Its up to use to convert them. You get paid £5. 
+
+
+Im only being blunt because I want you to succeed! Its all just my opinion too of course it might be wrong. 
+
+But I was excited at the thought that this is wjat your software was going to do for me... 
+
+And now im less excited and losing interest. 
+
+Best wishes my friend! You got this. 
+
+
+
+----
+
+u/Justlearningdaily | Jul 15, 2026, 4:36 AM Asia/Karachi | score=2
+https://www.reddit.com/r/gymowner/comments/1uwbmqm/when_i_automated_my_cancellation_process_i_lost/oxkw13v/
+That’s fair, and the Aunt Betty point is a good one. I did completely miss the point here, apologies. So, taken on board. claims only bill if they’re local to your gym. Someone filling it in from another country isn’t a lead and doesn’t cost you anything, and if a dud ever slips through you flag it and it’s credited.
+
+On your 4 steps, that’s honestly how it works already. The link in your reply email is the whole setup. Which means you’re right about the other thing too, if it takes an essay to explain then the page isn’t doing its job yet. That one’s on me to fix, not you to figure out.
+
+Appreciate the bluntness. This thread’s been worth more than the months of guesswork!
+
+----
+
